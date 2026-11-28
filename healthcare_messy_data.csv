@@ -1,0 +1,1001 @@
+Patient Name,Age,Gender,Condition,Medication,Visit Date,Blood Pressure,Cholesterol,Email,Phone Number
+ david lee ,25,Other,Heart Disease,METFORMIN,1/15/2020,140/90,200,name@hospital.org,555-555-5555
+ david lee ,0,Female,Asthma,NONE,2/20/2020,110/70,180,, 
+ david lee ,60,Other,None,NONE,2/20/2020,0,NaN,name@hospital.org,nan
+ david lee ,70,Male,Asthma,ALBUTEROL,4/5/2018,110/70,220,name@hospital.org,nan
+ david lee ,25,Female,None,LISINOPRIL,2/20/2020,130/85,NaN,name@hospital.org,123-456-7890
+ david lee ,40,Female,Hypertension,METFORMIN,4/5/2018,140/90,180,contact@domain.com,nan
+ david lee ,70,Other,Heart Disease,NONE,1/15/2020,110/70,220,name@hospital.org,nan
+ david lee ,35,Female,None,NONE,3/25/2019,120/80,NaN,, 
+ david lee ,70,Male,Diabetes,LISINOPRIL,3/25/2019,0,180,nan, 
+ david lee ,25,Other,Hypertension,ATORVASTATIN,4/5/2018,130/85,220,name@hospital.org,123-456-7890
+ david lee ,70,Other,Heart Disease,METFORMIN,2/20/2020,120/80,200,nan,123-456-7890
+ david lee ,35,Other,Asthma,METFORMIN,4/5/2018,0,160,nan,555-555-5555
+ david lee ,40,Male,Asthma,NONE,1/15/2020,140/90,220,,123-456-7890
+ david lee ,40,Male,Diabetes,ATORVASTATIN,1/12/2019,140/90,220,, 
+ david lee ,0,Female,Diabetes,ATORVASTATIN,1/12/2019,110/70,180,patient@example.com,nan
+ david lee ,35,Female,Asthma,METFORMIN,3/25/2019,0,NaN,,555-555-5555
+ david lee ,35,Other,Asthma,ALBUTEROL,4/5/2018,130/85,180,contact@domain.com,123-456-7890
+ david lee ,70,Other,Diabetes,ATORVASTATIN,2/20/2020,120/80,NaN,nan, 
+ david lee ,70,Female,None,ATORVASTATIN,2/20/2020,120/80,NaN,name@hospital.org,nan
+ david lee ,0,Other,Asthma,LISINOPRIL,1/15/2020,130/85,220,contact@domain.com, 
+ david lee ,25,Other,None,NONE,1/15/2020,130/85,160,contact@domain.com,123-456-7890
+ david lee ,0,Male,Asthma,ALBUTEROL,2/20/2020,140/90,200,nan,123-456-7890
+ david lee ,40,Male,Hypertension,ATORVASTATIN,3/25/2019,110/70,180,contact@domain.com,nan
+ david lee ,40,Female,Asthma,ATORVASTATIN,3/25/2019,110/70,220,contact@domain.com,nan
+ david lee ,25,Other,Heart Disease,NONE,2/20/2020,0,200,contact@domain.com, 
+ david lee ,60,Other,Diabetes,ALBUTEROL,4/5/2018,140/90,180,contact@domain.com,nan
+ david lee ,40,Female,Hypertension,ATORVASTATIN,3/25/2019,130/85,220,nan,123-456-7890
+ david lee ,60,Female,Diabetes,NONE,1/12/2019,120/80,160,name@hospital.org,nan
+ david lee ,60,Other,Heart Disease,LISINOPRIL,4/5/2018,0,180,,098-765-4321
+ david lee ,60,Female,Asthma,METFORMIN,1/15/2020,120/80,220,patient@example.com,555-555-5555
+ david lee ,35,Other,None,NONE,2/20/2020,120/80,NaN,name@hospital.org, 
+ david lee ,35,Male,None,LISINOPRIL,3/25/2019,110/70,160,, 
+ david lee ,60,Female,None,METFORMIN,4/5/2018,120/80,180,nan,nan
+ david lee ,60,Other,Heart Disease,ALBUTEROL,4/5/2018,110/70,NaN,nan,098-765-4321
+ david lee ,40,Female,Diabetes,METFORMIN,1/15/2020,110/70,160,nan,098-765-4321
+ david lee ,60,Other,Asthma,ALBUTEROL,2/20/2020,130/85,160,patient@example.com,555-555-5555
+ david lee ,40,Female,Heart Disease,LISINOPRIL,1/12/2019,0,160,,555-555-5555
+ david lee ,60,Female,Heart Disease,LISINOPRIL,1/15/2020,0,180,name@hospital.org,123-456-7890
+ david lee ,0,Male,Diabetes,LISINOPRIL,4/5/2018,140/90,180,patient@example.com,098-765-4321
+ david lee ,60,Male,Heart Disease,METFORMIN,2/20/2020,120/80,160,,123-456-7890
+ david lee ,25,Male,Heart Disease,METFORMIN,1/15/2020,110/70,160,name@hospital.org, 
+ david lee ,35,Female,None,ATORVASTATIN,2/20/2020,140/90,200,contact@domain.com,123-456-7890
+ david lee ,35,Male,Diabetes,ALBUTEROL,1/15/2020,140/90,160,name@hospital.org,nan
+ david lee ,40,Other,None,ALBUTEROL,1/12/2019,120/80,NaN,,555-555-5555
+ david lee ,0,Other,None,METFORMIN,2/20/2020,0,200,nan,098-765-4321
+ david lee ,25,Other,Heart Disease,ATORVASTATIN,3/25/2019,110/70,220,name@hospital.org, 
+ david lee ,25,Other,Asthma,METFORMIN,2/20/2020,120/80,180,contact@domain.com,555-555-5555
+ david lee ,40,Other,None,METFORMIN,2/20/2020,130/85,180,nan,nan
+ david lee ,35,Male,Hypertension,NONE,3/25/2019,120/80,NaN,patient@example.com,123-456-7890
+ david lee ,25,Female,Asthma,METFORMIN,4/5/2018,120/80,220,, 
+ david lee ,25,Male,Diabetes,ALBUTEROL,3/25/2019,120/80,160,nan, 
+ david lee ,35,Female,Diabetes,ALBUTEROL,3/25/2019,120/80,220,,123-456-7890
+ david lee ,35,Other,Heart Disease,METFORMIN,1/12/2019,0,220,name@hospital.org,098-765-4321
+ david lee ,40,Male,Diabetes,ALBUTEROL,3/25/2019,130/85,180,,123-456-7890
+ david lee ,70,Female,None,ALBUTEROL,1/12/2019,130/85,220,patient@example.com,555-555-5555
+ david lee ,35,Other,None,LISINOPRIL,1/12/2019,110/70,180,,nan
+ david lee ,70,Male,Hypertension,NONE,1/15/2020,130/85,160,patient@example.com,555-555-5555
+ david lee ,60,Other,None,ALBUTEROL,3/25/2019,130/85,NaN,,098-765-4321
+ david lee ,40,Other,Asthma,LISINOPRIL,3/25/2019,0,NaN,,123-456-7890
+ david lee ,40,Male,Diabetes,METFORMIN,4/5/2018,130/85,NaN,patient@example.com,555-555-5555
+ david lee ,0,Other,None,ALBUTEROL,3/25/2019,0,180,contact@domain.com,555-555-5555
+ david lee ,25,Male,Hypertension,LISINOPRIL,1/15/2020,0,NaN,, 
+ david lee ,25,Other,Hypertension,NONE,1/15/2020,0,200,contact@domain.com,555-555-5555
+ david lee ,35,Other,Hypertension,ATORVASTATIN,4/5/2018,130/85,180,contact@domain.com,123-456-7890
+ david lee ,0,Female,Heart Disease,LISINOPRIL,2/20/2020,110/70,180,patient@example.com,123-456-7890
+ david lee ,70,Male,None,LISINOPRIL,4/5/2018,0,160,nan, 
+ david lee ,70,Male,None,METFORMIN,4/5/2018,0,160,patient@example.com, 
+ david lee ,0,Male,Diabetes,ATORVASTATIN,2/20/2020,110/70,180,name@hospital.org,123-456-7890
+ david lee ,70,Male,None,ALBUTEROL,1/15/2020,0,200,nan, 
+ david lee ,70,Female,Hypertension,ALBUTEROL,2/20/2020,140/90,220,contact@domain.com,123-456-7890
+ david lee ,70,Female,Diabetes,ALBUTEROL,1/15/2020,110/70,180,patient@example.com, 
+ david lee ,40,Male,Hypertension,NONE,1/12/2019,130/85,180,contact@domain.com,nan
+ david lee ,40,Female,Hypertension,ALBUTEROL,2/20/2020,140/90,160,nan, 
+ david lee ,0,Male,Heart Disease,METFORMIN,3/25/2019,110/70,160,name@hospital.org,098-765-4321
+ david lee ,70,Other,Asthma,METFORMIN,1/15/2020,0,NaN,patient@example.com,123-456-7890
+ david lee ,0,Female,Asthma,LISINOPRIL,1/12/2019,140/90,220,patient@example.com, 
+ david lee ,70,Female,Heart Disease,METFORMIN,3/25/2019,140/90,160,nan,nan
+ david lee ,0,Female,Diabetes,METFORMIN,1/12/2019,140/90,200,name@hospital.org,nan
+ david lee ,0,Female,None,METFORMIN,2/20/2020,110/70,200,,555-555-5555
+ david lee ,0,Male,Heart Disease,LISINOPRIL,1/15/2020,110/70,NaN,nan,nan
+ david lee ,0,Other,Diabetes,LISINOPRIL,1/12/2019,120/80,160,contact@domain.com,555-555-5555
+ david lee ,70,Male,Asthma,NONE,1/12/2019,130/85,160,nan,123-456-7890
+ david lee ,35,Female,Hypertension,ATORVASTATIN,2/20/2020,120/80,160,name@hospital.org, 
+ emily davis ,0,Male,Diabetes,NONE,4/5/2018,120/80,200,nan,nan
+ emily davis ,25,Male,Asthma,ATORVASTATIN,4/5/2018,120/80,200,nan, 
+ emily davis ,25,Other,Hypertension,NONE,4/5/2018,130/85,160,name@hospital.org, 
+ emily davis ,25,Male,Heart Disease,ATORVASTATIN,4/5/2018,120/80,NaN,name@hospital.org,123-456-7890
+ emily davis ,35,Female,Heart Disease,NONE,4/5/2018,140/90,220,nan, 
+ emily davis ,40,Male,None,ATORVASTATIN,1/12/2019,110/70,180,name@hospital.org,123-456-7890
+ emily davis ,35,Other,Heart Disease,METFORMIN,4/5/2018,120/80,220,nan,555-555-5555
+ emily davis ,70,Male,Diabetes,NONE,4/5/2018,110/70,200,,nan
+ emily davis ,25,Other,Heart Disease,NONE,4/5/2018,130/85,180,name@hospital.org,nan
+ emily davis ,60,Male,Diabetes,ALBUTEROL,1/12/2019,140/90,220,contact@domain.com,nan
+ emily davis ,25,Female,Asthma,ALBUTEROL,1/15/2020,110/70,NaN,contact@domain.com,123-456-7890
+ emily davis ,60,Other,Hypertension,NONE,1/12/2019,0,180,nan, 
+ emily davis ,35,Female,Hypertension,ALBUTEROL,3/25/2019,110/70,NaN,nan,098-765-4321
+ emily davis ,70,Other,None,LISINOPRIL,3/25/2019,110/70,180,name@hospital.org,nan
+ emily davis ,0,Male,Hypertension,LISINOPRIL,2/20/2020,110/70,220,nan,123-456-7890
+ emily davis ,35,Other,Heart Disease,NONE,1/12/2019,140/90,220,contact@domain.com, 
+ emily davis ,35,Male,Hypertension,ATORVASTATIN,2/20/2020,120/80,160,patient@example.com,nan
+ emily davis ,25,Female,None,ATORVASTATIN,2/20/2020,130/85,NaN,,123-456-7890
+ emily davis ,60,Other,None,LISINOPRIL,1/12/2019,120/80,180,name@hospital.org,555-555-5555
+ emily davis ,60,Male,None,METFORMIN,2/20/2020,0,160,nan, 
+ emily davis ,40,Male,Asthma,ATORVASTATIN,2/20/2020,110/70,180,contact@domain.com,555-555-5555
+ emily davis ,40,Male,Hypertension,LISINOPRIL,3/25/2019,120/80,160,patient@example.com,123-456-7890
+ emily davis ,70,Other,Heart Disease,ALBUTEROL,3/25/2019,110/70,200,contact@domain.com,123-456-7890
+ emily davis ,0,Other,Asthma,METFORMIN,2/20/2020,0,160,,nan
+ emily davis ,70,Female,Hypertension,ATORVASTATIN,4/5/2018,130/85,NaN,patient@example.com, 
+ emily davis ,35,Female,Heart Disease,ALBUTEROL,1/15/2020,140/90,NaN,nan,555-555-5555
+ emily davis ,35,Other,Asthma,METFORMIN,1/15/2020,110/70,160,patient@example.com,123-456-7890
+ emily davis ,70,Female,Diabetes,METFORMIN,1/12/2019,140/90,NaN,,123-456-7890
+ emily davis ,40,Male,Heart Disease,ALBUTEROL,4/5/2018,140/90,180,nan,555-555-5555
+ emily davis ,60,Male,Heart Disease,ATORVASTATIN,2/20/2020,120/80,160,,nan
+ emily davis ,0,Other,Diabetes,ALBUTEROL,2/20/2020,140/90,220,nan, 
+ emily davis ,60,Female,Hypertension,METFORMIN,1/12/2019,110/70,220,name@hospital.org,098-765-4321
+ emily davis ,25,Other,Asthma,NONE,4/5/2018,130/85,160,,123-456-7890
+ emily davis ,60,Male,Hypertension,ALBUTEROL,1/12/2019,0,NaN,patient@example.com,098-765-4321
+ emily davis ,70,Female,Heart Disease,NONE,4/5/2018,130/85,160,contact@domain.com,123-456-7890
+ emily davis ,60,Other,Heart Disease,ALBUTEROL,2/20/2020,0,160,contact@domain.com,555-555-5555
+ emily davis ,40,Female,None,LISINOPRIL,1/12/2019,140/90,200,patient@example.com,nan
+ emily davis ,40,Male,Diabetes,LISINOPRIL,1/12/2019,140/90,NaN,nan,098-765-4321
+ emily davis ,35,Other,Heart Disease,LISINOPRIL,1/12/2019,0,200,nan,098-765-4321
+ emily davis ,60,Female,Heart Disease,METFORMIN,4/5/2018,120/80,180,patient@example.com,098-765-4321
+ emily davis ,0,Female,Diabetes,NONE,1/15/2020,110/70,200,patient@example.com,123-456-7890
+ emily davis ,60,Female,Heart Disease,NONE,4/5/2018,110/70,220,patient@example.com,098-765-4321
+ emily davis ,40,Male,Heart Disease,ATORVASTATIN,2/20/2020,140/90,160,,nan
+ emily davis ,35,Male,None,ATORVASTATIN,4/5/2018,140/90,220,contact@domain.com,nan
+ emily davis ,60,Male,Diabetes,LISINOPRIL,4/5/2018,120/80,180,patient@example.com,nan
+ emily davis ,25,Male,Heart Disease,ALBUTEROL,4/5/2018,110/70,NaN,,nan
+ emily davis ,0,Male,Asthma,ATORVASTATIN,1/12/2019,120/80,NaN,contact@domain.com, 
+ emily davis ,40,Other,Heart Disease,ATORVASTATIN,3/25/2019,130/85,200,nan,555-555-5555
+ emily davis ,60,Male,Asthma,ATORVASTATIN,1/12/2019,120/80,180,contact@domain.com,nan
+ emily davis ,40,Female,None,METFORMIN,4/5/2018,130/85,NaN,name@hospital.org,nan
+ emily davis ,35,Female,Heart Disease,LISINOPRIL,3/25/2019,130/85,NaN,, 
+ emily davis ,60,Male,Heart Disease,NONE,4/5/2018,110/70,160,nan,123-456-7890
+ emily davis ,35,Female,Diabetes,METFORMIN,1/12/2019,110/70,NaN,patient@example.com,123-456-7890
+ emily davis ,70,Other,Hypertension,ATORVASTATIN,4/5/2018,0,160,nan, 
+ emily davis ,35,Female,Asthma,ATORVASTATIN,1/12/2019,130/85,NaN,nan,nan
+ emily davis ,40,Female,Diabetes,NONE,1/12/2019,0,220,contact@domain.com,123-456-7890
+ emily davis ,70,Other,Diabetes,ATORVASTATIN,4/5/2018,120/80,NaN,contact@domain.com,098-765-4321
+ emily davis ,60,Other,Hypertension,ALBUTEROL,1/15/2020,140/90,200,contact@domain.com,123-456-7890
+ emily davis ,70,Female,None,NONE,2/20/2020,0,200,patient@example.com, 
+ emily davis ,70,Female,Hypertension,ALBUTEROL,2/20/2020,110/70,180,,555-555-5555
+ emily davis ,0,Other,Hypertension,ATORVASTATIN,3/25/2019,140/90,160,name@hospital.org,nan
+ emily davis ,40,Other,None,NONE,1/12/2019,140/90,180,patient@example.com,098-765-4321
+ emily davis ,70,Female,Asthma,ALBUTEROL,2/20/2020,130/85,180,patient@example.com,098-765-4321
+ emily davis ,40,Male,Hypertension,ATORVASTATIN,4/5/2018,110/70,180,contact@domain.com,098-765-4321
+ emily davis ,0,Male,Hypertension,NONE,4/5/2018,140/90,220,nan,555-555-5555
+ emily davis ,60,Female,Hypertension,LISINOPRIL,1/12/2019,140/90,160,contact@domain.com,098-765-4321
+ emily davis ,70,Other,Heart Disease,NONE,1/15/2020,120/80,180,nan,123-456-7890
+ emily davis ,35,Other,None,ALBUTEROL,2/20/2020,140/90,200,patient@example.com,555-555-5555
+ emily davis ,0,Other,Asthma,ATORVASTATIN,1/12/2019,140/90,160,patient@example.com,555-555-5555
+ emily davis ,0,Female,Heart Disease,ATORVASTATIN,4/5/2018,110/70,160,patient@example.com,123-456-7890
+ emily davis ,0,Other,Heart Disease,ALBUTEROL,3/25/2019,130/85,NaN,nan,098-765-4321
+ emily davis ,40,Other,Hypertension,ATORVASTATIN,1/15/2020,130/85,200,contact@domain.com, 
+ emily davis ,35,Male,Hypertension,METFORMIN,2/20/2020,120/80,220,contact@domain.com,123-456-7890
+ emily davis ,0,Female,Diabetes,LISINOPRIL,1/12/2019,140/90,NaN,patient@example.com, 
+ emily davis ,40,Male,Diabetes,ALBUTEROL,4/5/2018,0,200,nan,098-765-4321
+ emily davis ,60,Other,Diabetes,ALBUTEROL,3/25/2019,120/80,200,contact@domain.com,123-456-7890
+ emily davis ,70,Other,Asthma,ALBUTEROL,1/12/2019,110/70,NaN,patient@example.com,098-765-4321
+ emily davis ,60,Other,None,METFORMIN,1/15/2020,120/80,220,patient@example.com,098-765-4321
+ emily davis ,25,Female,Asthma,ATORVASTATIN,1/15/2020,0,200,nan, 
+ emily davis ,70,Female,Heart Disease,METFORMIN,2/20/2020,130/85,NaN,contact@domain.com, 
+ emily davis ,35,Female,Asthma,METFORMIN,2/20/2020,0,200,name@hospital.org, 
+ emily davis ,0,Female,Asthma,METFORMIN,1/12/2019,140/90,200,contact@domain.com, 
+ emily davis ,0,Female,Heart Disease,ALBUTEROL,3/25/2019,110/70,160,contact@domain.com,555-555-5555
+ emily davis ,40,Other,None,LISINOPRIL,1/12/2019,110/70,200,name@hospital.org,123-456-7890
+ emily davis ,60,Other,None,ALBUTEROL,2/20/2020,0,160,nan,123-456-7890
+ emily davis ,60,Male,Hypertension,ATORVASTATIN,3/25/2019,110/70,NaN,name@hospital.org,555-555-5555
+ james taylor ,60,Male,None,ATORVASTATIN,2/20/2020,0,220,nan,123-456-7890
+ james taylor ,25,Female,None,NONE,1/15/2020,140/90,200,nan,098-765-4321
+ james taylor ,25,Female,Asthma,LISINOPRIL,1/15/2020,110/70,200,contact@domain.com, 
+ james taylor ,60,Male,Hypertension,LISINOPRIL,1/12/2019,0,200,patient@example.com, 
+ james taylor ,35,Male,Diabetes,ALBUTEROL,4/5/2018,0,200,nan,123-456-7890
+ james taylor ,70,Female,None,ALBUTEROL,1/12/2019,110/70,180,contact@domain.com,123-456-7890
+ james taylor ,0,Female,Asthma,NONE,1/12/2019,0,NaN,contact@domain.com,123-456-7890
+ james taylor ,25,Female,None,METFORMIN,1/12/2019,140/90,220,name@hospital.org,123-456-7890
+ james taylor ,0,Male,Heart Disease,ATORVASTATIN,1/15/2020,140/90,200,nan,123-456-7890
+ james taylor ,70,Female,Heart Disease,ALBUTEROL,2/20/2020,130/85,200,, 
+ james taylor ,60,Male,Heart Disease,ATORVASTATIN,1/15/2020,120/80,220,contact@domain.com,555-555-5555
+ james taylor ,35,Other,Heart Disease,METFORMIN,1/12/2019,0,200,nan,555-555-5555
+ james taylor ,70,Other,Diabetes,NONE,1/15/2020,140/90,NaN,nan, 
+ james taylor ,25,Other,Asthma,METFORMIN,1/12/2019,0,160,contact@domain.com,nan
+ james taylor ,35,Female,None,METFORMIN,4/5/2018,0,200,nan,123-456-7890
+ james taylor ,70,Male,Asthma,NONE,4/5/2018,0,NaN,name@hospital.org,nan
+ james taylor ,60,Female,Diabetes,ATORVASTATIN,3/25/2019,140/90,200,nan,098-765-4321
+ james taylor ,40,Other,None,ALBUTEROL,4/5/2018,120/80,160,name@hospital.org, 
+ james taylor ,60,Male,Heart Disease,NONE,4/5/2018,0,180,contact@domain.com,123-456-7890
+ james taylor ,0,Male,None,LISINOPRIL,1/12/2019,110/70,180,name@hospital.org,nan
+ james taylor ,0,Male,None,NONE,3/25/2019,120/80,160,name@hospital.org,nan
+ james taylor ,70,Female,None,NONE,1/15/2020,120/80,200,nan, 
+ james taylor ,40,Other,Diabetes,ATORVASTATIN,1/15/2020,110/70,220,contact@domain.com,098-765-4321
+ james taylor ,25,Male,None,NONE,1/12/2019,140/90,220,nan,098-765-4321
+ james taylor ,40,Male,Heart Disease,ALBUTEROL,2/20/2020,130/85,200,patient@example.com,098-765-4321
+ james taylor ,60,Other,Asthma,ATORVASTATIN,1/15/2020,130/85,NaN,nan,555-555-5555
+ james taylor ,60,Other,Hypertension,ALBUTEROL,1/15/2020,110/70,180,patient@example.com,123-456-7890
+ james taylor ,35,Female,Asthma,ATORVASTATIN,3/25/2019,110/70,220,name@hospital.org,555-555-5555
+ james taylor ,70,Other,Asthma,METFORMIN,3/25/2019,0,NaN,patient@example.com,123-456-7890
+ james taylor ,60,Male,Diabetes,LISINOPRIL,3/25/2019,130/85,200,,123-456-7890
+ james taylor ,25,Other,Heart Disease,ATORVASTATIN,2/20/2020,120/80,160,patient@example.com,555-555-5555
+ james taylor ,0,Female,Asthma,ATORVASTATIN,1/12/2019,130/85,160,contact@domain.com, 
+ james taylor ,40,Other,Diabetes,ALBUTEROL,1/12/2019,0,160,name@hospital.org,123-456-7890
+ james taylor ,70,Other,None,METFORMIN,3/25/2019,130/85,180,patient@example.com,123-456-7890
+ james taylor ,35,Male,Hypertension,ALBUTEROL,1/15/2020,110/70,200,nan,098-765-4321
+ james taylor ,70,Other,Diabetes,ATORVASTATIN,3/25/2019,140/90,NaN,,098-765-4321
+ james taylor ,0,Male,None,METFORMIN,3/25/2019,140/90,200,contact@domain.com,123-456-7890
+ james taylor ,60,Other,None,ALBUTEROL,2/20/2020,130/85,NaN,name@hospital.org,555-555-5555
+ james taylor ,40,Male,Hypertension,METFORMIN,1/12/2019,130/85,200,contact@domain.com,555-555-5555
+ james taylor ,70,Male,Hypertension,METFORMIN,2/20/2020,130/85,200,contact@domain.com, 
+ james taylor ,35,Female,Heart Disease,ATORVASTATIN,4/5/2018,120/80,180,name@hospital.org,123-456-7890
+ james taylor ,60,Male,Asthma,NONE,1/12/2019,120/80,NaN,,098-765-4321
+ james taylor ,0,Female,None,LISINOPRIL,1/15/2020,0,NaN,patient@example.com,nan
+ james taylor ,60,Other,Heart Disease,NONE,1/15/2020,130/85,160,name@hospital.org, 
+ james taylor ,70,Other,Hypertension,ATORVASTATIN,1/12/2019,140/90,160,patient@example.com,098-765-4321
+ james taylor ,60,Male,Diabetes,ATORVASTATIN,3/25/2019,140/90,200,contact@domain.com,098-765-4321
+ james taylor ,0,Female,Heart Disease,ALBUTEROL,4/5/2018,110/70,180,nan, 
+ james taylor ,25,Female,None,ALBUTEROL,1/15/2020,140/90,160,,555-555-5555
+ james taylor ,40,Female,Hypertension,ALBUTEROL,1/12/2019,140/90,200,nan, 
+ james taylor ,25,Male,Diabetes,LISINOPRIL,4/5/2018,110/70,NaN,contact@domain.com,nan
+ james taylor ,60,Female,Asthma,LISINOPRIL,1/12/2019,0,NaN,name@hospital.org,555-555-5555
+ james taylor ,70,Female,Hypertension,METFORMIN,3/25/2019,110/70,200,patient@example.com,098-765-4321
+ james taylor ,40,Other,Asthma,ALBUTEROL,3/25/2019,140/90,200,contact@domain.com,555-555-5555
+ james taylor ,35,Male,Diabetes,LISINOPRIL,2/20/2020,130/85,NaN,contact@domain.com,555-555-5555
+ james taylor ,60,Other,Asthma,NONE,3/25/2019,140/90,220,nan, 
+ james taylor ,35,Other,Heart Disease,ATORVASTATIN,1/15/2020,140/90,160,name@hospital.org,nan
+ james taylor ,25,Other,Hypertension,NONE,2/20/2020,0,180,contact@domain.com,nan
+ james taylor ,25,Other,Diabetes,ALBUTEROL,3/25/2019,130/85,180,nan,098-765-4321
+ james taylor ,70,Female,Diabetes,ALBUTEROL,4/5/2018,140/90,NaN,,nan
+ james taylor ,40,Female,Diabetes,LISINOPRIL,2/20/2020,130/85,NaN,name@hospital.org, 
+ james taylor ,25,Other,Heart Disease,METFORMIN,2/20/2020,110/70,180,contact@domain.com,123-456-7890
+ james taylor ,0,Male,Diabetes,ATORVASTATIN,1/12/2019,130/85,NaN,,123-456-7890
+ james taylor ,70,Male,Heart Disease,ATORVASTATIN,4/5/2018,0,220,nan,nan
+ james taylor ,0,Other,None,LISINOPRIL,3/25/2019,110/70,160,,123-456-7890
+ james taylor ,35,Other,Hypertension,ATORVASTATIN,4/5/2018,140/90,220,,nan
+ james taylor ,60,Male,Asthma,ALBUTEROL,1/15/2020,130/85,160,name@hospital.org,555-555-5555
+ james taylor ,35,Other,None,LISINOPRIL,3/25/2019,120/80,180,nan,555-555-5555
+ james taylor ,60,Female,Diabetes,METFORMIN,4/5/2018,130/85,200,nan, 
+ james taylor ,35,Other,Diabetes,LISINOPRIL,2/20/2020,140/90,180,contact@domain.com,nan
+ james taylor ,0,Other,Asthma,METFORMIN,1/12/2019,130/85,NaN,nan, 
+ james taylor ,0,Female,None,NONE,1/12/2019,110/70,160,contact@domain.com,123-456-7890
+ james taylor ,25,Female,Asthma,ALBUTEROL,1/15/2020,130/85,220,patient@example.com,nan
+ james taylor ,0,Male,Heart Disease,ALBUTEROL,2/20/2020,120/80,160,,555-555-5555
+ james taylor ,40,Male,None,ATORVASTATIN,3/25/2019,0,180,,555-555-5555
+ james taylor ,25,Female,Diabetes,NONE,1/15/2020,130/85,220,,123-456-7890
+ james taylor ,40,Female,Heart Disease,METFORMIN,4/5/2018,110/70,NaN,name@hospital.org,555-555-5555
+ james taylor ,35,Female,Diabetes,LISINOPRIL,1/12/2019,110/70,NaN,contact@domain.com,555-555-5555
+ james taylor ,0,Female,Asthma,ALBUTEROL,4/5/2018,130/85,180,contact@domain.com,555-555-5555
+ james taylor ,40,Other,None,ATORVASTATIN,3/25/2019,130/85,220,nan,098-765-4321
+ james taylor ,40,Male,Diabetes,ATORVASTATIN,2/20/2020,120/80,220,nan,123-456-7890
+ jane smith ,60,Female,Asthma,ALBUTEROL,2/20/2020,120/80,200,, 
+ jane smith ,70,Male,Heart Disease,NONE,3/25/2019,110/70,160,contact@domain.com, 
+ jane smith ,0,Female,Diabetes,METFORMIN,1/15/2020,110/70,220,contact@domain.com,123-456-7890
+ jane smith ,40,Other,Hypertension,METFORMIN,1/12/2019,120/80,180,name@hospital.org,555-555-5555
+ jane smith ,40,Female,Asthma,ATORVASTATIN,2/20/2020,110/70,200,,555-555-5555
+ jane smith ,35,Female,Hypertension,ALBUTEROL,1/15/2020,140/90,160,name@hospital.org,555-555-5555
+ jane smith ,35,Male,Asthma,LISINOPRIL,4/5/2018,130/85,200,nan,123-456-7890
+ jane smith ,0,Male,Asthma,METFORMIN,25/3/2019,0,180,nan, 
+ jane smith ,60,Female,Diabetes,ATORVASTATIN,2/20/2020,120/80,220,patient@example.com,098-765-4321
+ jane smith ,25,Other,Heart Disease,ATORVASTATIN,4/5/2018,130/85,220,name@hospital.org,123-456-7890
+ jane smith ,35,Male,None,ALBUTEROL,2/20/2020,110/70,160,nan,nan
+ jane smith ,0,Male,None,METFORMIN,1/12/2019,110/70,220,name@hospital.org,098-765-4321
+ jane smith ,35,Other,Heart Disease,ALBUTEROL,2/20/2020,130/85,220,,123-456-7890
+ jane smith ,70,Male,Diabetes,LISINOPRIL,3/25/2019,110/70,220,name@hospital.org,555-555-5555
+ jane smith ,70,Male,None,ALBUTEROL,3/25/2019,110/70,200,nan,098-765-4321
+ jane smith ,25,Other,Heart Disease,LISINOPRIL,1/15/2020,0,200,contact@domain.com,nan
+ jane smith ,0,Male,Diabetes,ATORVASTATIN,3/25/2019,140/90,200,name@hospital.org,123-456-7890
+ jane smith ,40,Male,Heart Disease,METFORMIN,3/25/2019,120/80,200,patient@example.com,098-765-4321
+ jane smith ,35,Female,Diabetes,METFORMIN,4/5/2018,0,160,nan,098-765-4321
+ jane smith ,0,Male,Asthma,ATORVASTATIN,2/20/2020,110/70,160,contact@domain.com,098-765-4321
+ jane smith ,25,Male,Hypertension,LISINOPRIL,2/20/2020,140/90,220,patient@example.com,098-765-4321
+ jane smith ,60,Female,Heart Disease,ATORVASTATIN,2/20/2020,0,180,name@hospital.org,098-765-4321
+ jane smith ,35,Female,Asthma,LISINOPRIL,1/12/2019,0,220,name@hospital.org, 
+ jane smith ,70,Male,Hypertension,ALBUTEROL,3/25/2019,130/85,160,,nan
+ jane smith ,25,Male,Asthma,LISINOPRIL,3/25/2019,110/70,220,name@hospital.org, 
+ jane smith ,70,Female,Diabetes,ATORVASTATIN,2/20/2020,0,160,name@hospital.org,nan
+ jane smith ,25,Male,None,ALBUTEROL,4/5/2018,140/90,NaN,nan,123-456-7890
+ jane smith ,40,Male,Heart Disease,ALBUTEROL,3/25/2019,140/90,NaN,, 
+ jane smith ,70,Female,Heart Disease,NONE,3/25/2019,140/90,NaN,,555-555-5555
+ jane smith ,0,Female,Hypertension,METFORMIN,3/25/2019,140/90,200,nan, 
+ jane smith ,70,Other,None,ALBUTEROL,1/15/2020,140/90,NaN,nan,555-555-5555
+ jane smith ,40,Female,Asthma,LISINOPRIL,2/20/2020,110/70,180,,nan
+ jane smith ,25,Male,Asthma,NONE,3/25/2019,120/80,200,name@hospital.org, 
+ jane smith ,40,Male,None,METFORMIN,4/5/2018,130/85,NaN,,123-456-7890
+ jane smith ,25,Male,Asthma,METFORMIN,2/20/2020,110/70,200,contact@domain.com, 
+ jane smith ,35,Male,Asthma,METFORMIN,1/12/2019,130/85,160,,555-555-5555
+ jane smith ,35,Other,Heart Disease,ATORVASTATIN,2/20/2020,110/70,220,name@hospital.org,123-456-7890
+ jane smith ,60,Other,Heart Disease,METFORMIN,2/20/2020,120/80,160,nan,098-765-4321
+ jane smith ,0,Other,Hypertension,NONE,1/15/2020,120/80,200,nan, 
+ jane smith ,60,Other,None,ALBUTEROL,1/12/2019,130/85,180,name@hospital.org, 
+ jane smith ,0,Female,Diabetes,ALBUTEROL,2/20/2020,130/85,180,contact@domain.com,098-765-4321
+ jane smith ,60,Male,Heart Disease,ATORVASTATIN,4/5/2018,110/70,200,contact@domain.com, 
+ jane smith ,40,Male,None,NONE,4/5/2018,120/80,200,nan, 
+ jane smith ,35,Female,None,NONE,3/25/2019,130/85,160,patient@example.com, 
+ jane smith ,60,Male,Heart Disease,ALBUTEROL,1/12/2019,140/90,200,, 
+ jane smith ,70,Female,None,NONE,1/12/2019,110/70,220,name@hospital.org,098-765-4321
+ jane smith ,60,Female,None,ATORVASTATIN,4/5/2018,120/80,160,contact@domain.com,555-555-5555
+ jane smith ,60,Female,None,ALBUTEROL,4/5/2018,140/90,200,,555-555-5555
+ jane smith ,35,Male,Asthma,ATORVASTATIN,4/5/2018,130/85,NaN,contact@domain.com,123-456-7890
+ jane smith ,0,Female,Asthma,ATORVASTATIN,1/12/2019,140/90,220,name@hospital.org,123-456-7890
+ jane smith ,70,Female,Heart Disease,METFORMIN,3/25/2019,110/70,180,nan,555-555-5555
+ jane smith ,25,Other,Hypertension,ALBUTEROL,4/5/2018,110/70,NaN,nan, 
+ jane smith ,25,Male,Asthma,ALBUTEROL,3/25/2019,130/85,NaN,name@hospital.org,123-456-7890
+ jane smith ,0,Female,None,LISINOPRIL,3/25/2019,120/80,160,contact@domain.com, 
+ jane smith ,70,Other,Hypertension,METFORMIN,3/25/2019,0,200,nan,nan
+ jane smith ,60,Female,None,LISINOPRIL,1/12/2019,140/90,200,contact@domain.com,098-765-4321
+ jane smith ,70,Other,Asthma,ALBUTEROL,3/25/2019,120/80,160,nan, 
+ jane smith ,25,Other,Hypertension,NONE,1/12/2019,110/70,NaN,patient@example.com,098-765-4321
+ jane smith ,25,Male,Diabetes,NONE,1/12/2019,110/70,NaN,,098-765-4321
+ jane smith ,40,Male,Heart Disease,LISINOPRIL,2/20/2020,130/85,200,nan,nan
+ jane smith ,35,Other,Hypertension,ALBUTEROL,1/12/2019,0,200,name@hospital.org,123-456-7890
+ jane smith ,35,Male,Heart Disease,LISINOPRIL,3/25/2019,120/80,180,patient@example.com,123-456-7890
+ jane smith ,40,Other,Diabetes,LISINOPRIL,3/25/2019,110/70,220,nan, 
+ jane smith ,35,Female,Hypertension,METFORMIN,1/12/2019,110/70,220,contact@domain.com,555-555-5555
+ jane smith ,40,Male,Hypertension,ATORVASTATIN,3/25/2019,140/90,200,name@hospital.org, 
+ jane smith ,70,Male,Hypertension,ATORVASTATIN,2/20/2020,0,160,,098-765-4321
+ jane smith ,0,Female,Hypertension,LISINOPRIL,2/20/2020,140/90,200,, 
+ jane smith ,70,Female,Hypertension,NONE,4/5/2018,120/80,200,,123-456-7890
+ jane smith ,60,Other,Heart Disease,NONE,3/25/2019,110/70,200,,098-765-4321
+ jane smith ,70,Other,Diabetes,NONE,4/5/2018,140/90,160,contact@domain.com,nan
+ jane smith ,35,Female,Heart Disease,ATORVASTATIN,1/12/2019,110/70,160,name@hospital.org,nan
+ jane smith ,40,Other,Diabetes,ATORVASTATIN,1/12/2019,120/80,220,,nan
+ jane smith ,40,Female,Asthma,ALBUTEROL,1/12/2019,130/85,200,patient@example.com, 
+ jane smith ,40,Female,Diabetes,METFORMIN,1/15/2020,0,NaN,nan, 
+ john doe ,25,Male,Asthma,LISINOPRIL,1/15/2020,140/90,200,contact@domain.com,098-765-4321
+ john doe ,40,Male,Hypertension,ATORVASTATIN,2/20/2020,120/80,200,contact@domain.com, 
+ john doe ,35,Other,Asthma,METFORMIN,2/20/2020,130/85,180,contact@domain.com, 
+ john doe ,25,Female,Hypertension,METFORMIN,1/12/2019,0,180,nan,098-765-4321
+ john doe ,60,Male,Heart Disease,LISINOPRIL,4/5/2018,0,180,contact@domain.com, 
+ john doe ,70,Other,None,ALBUTEROL,4/5/2018,120/80,220,nan,555-555-5555
+ john doe ,70,Female,Asthma,LISINOPRIL,3/25/2019,0,220,contact@domain.com,098-765-4321
+ john doe ,70,Male,Diabetes,NONE,1/15/2020,130/85,NaN,nan, 
+ john doe ,70,Other,Heart Disease,ATORVASTATIN,1/12/2019,130/85,NaN,contact@domain.com,555-555-5555
+ john doe ,60,Male,Asthma,ALBUTEROL,1/15/2020,120/80,220,contact@domain.com,098-765-4321
+ john doe ,40,Male,Heart Disease,LISINOPRIL,3/25/2019,0,NaN,patient@example.com,123-456-7890
+ john doe ,0,Female,None,METFORMIN,1/15/2020,120/80,180,contact@domain.com,nan
+ john doe ,60,Male,Heart Disease,ATORVASTATIN,1/12/2019,0,160,nan,555-555-5555
+ john doe ,0,Male,Hypertension,NONE,3/25/2019,0,220,name@hospital.org,123-456-7890
+ john doe ,35,Female,Asthma,METFORMIN,1/15/2020,120/80,160,patient@example.com,123-456-7890
+ john doe ,40,Male,None,LISINOPRIL,3/25/2019,130/85,180,name@hospital.org,555-555-5555
+ john doe ,60,Other,Heart Disease,LISINOPRIL,3/25/2019,140/90,200,nan,123-456-7890
+ john doe ,70,Male,Asthma,ALBUTEROL,4/5/2018,0,200,name@hospital.org,123-456-7890
+ john doe ,40,Other,Asthma,METFORMIN,2/20/2020,120/80,220,contact@domain.com,123-456-7890
+ john doe ,60,Female,Asthma,ATORVASTATIN,4/5/2018,140/90,NaN,name@hospital.org,098-765-4321
+ john doe ,0,Male,Heart Disease,LISINOPRIL,1/12/2019,140/90,180,contact@domain.com,555-555-5555
+ john doe ,25,Other,Diabetes,METFORMIN,2/20/2020,130/85,180,nan,098-765-4321
+ john doe ,25,Other,Asthma,ATORVASTATIN,1/12/2019,120/80,160,patient@example.com, 
+ john doe ,70,Female,Heart Disease,NONE,2/20/2020,0,180,, 
+ john doe ,25,Other,None,ALBUTEROL,2/20/2020,110/70,NaN,contact@domain.com,nan
+ john doe ,25,Female,Diabetes,LISINOPRIL,4/5/2018,110/70,NaN,name@hospital.org, 
+ john doe ,35,Female,Heart Disease,METFORMIN,2/20/2020,0,220,nan,098-765-4321
+ john doe ,0,Other,None,NONE,1/15/2020,140/90,160,patient@example.com, 
+ john doe ,40,Other,Hypertension,LISINOPRIL,4/5/2018,140/90,180,contact@domain.com, 
+ john doe ,35,Female,None,LISINOPRIL,2/20/2020,130/85,200,, 
+ john doe ,70,Other,Diabetes,METFORMIN,1/12/2019,140/90,180,nan,123-456-7890
+ john doe ,60,Female,Asthma,LISINOPRIL,1/15/2020,130/85,NaN,contact@domain.com, 
+ john doe ,0,Male,Hypertension,METFORMIN,3/25/2019,120/80,NaN,nan,098-765-4321
+ john doe ,35,Other,Hypertension,METFORMIN,1/15/2020,130/85,180,name@hospital.org,123-456-7890
+ john doe ,25,Male,Heart Disease,LISINOPRIL,4/5/2018,130/85,NaN,contact@domain.com,555-555-5555
+ john doe ,25,Male,None,LISINOPRIL,1/12/2019,0,180,patient@example.com,nan
+ john doe ,40,Male,Diabetes,ATORVASTATIN,3/25/2019,120/80,180,nan,098-765-4321
+ john doe ,25,Other,Diabetes,LISINOPRIL,3/25/2019,130/85,220,patient@example.com,098-765-4321
+ john doe ,35,Other,None,NONE,1/15/2020,120/80,220,nan,555-555-5555
+ john doe ,40,Male,Diabetes,METFORMIN,1/12/2019,120/80,180,patient@example.com, 
+ john doe ,0,Other,Heart Disease,NONE,1/12/2019,120/80,NaN,,555-555-5555
+ john doe ,25,Male,Hypertension,ALBUTEROL,1/12/2019,0,200,name@hospital.org, 
+ john doe ,35,Female,Hypertension,NONE,4/5/2018,140/90,180,contact@domain.com, 
+ john doe ,0,Female,None,ALBUTEROL,3/25/2019,140/90,NaN,nan,nan
+ john doe ,40,Male,None,NONE,2/20/2020,110/70,NaN,nan,nan
+ john doe ,35,Female,None,NONE,3/25/2019,140/90,160,name@hospital.org, 
+ john doe ,60,Female,None,METFORMIN,4/5/2018,120/80,220,contact@domain.com,555-555-5555
+ john doe ,60,Female,Diabetes,NONE,4/5/2018,130/85,NaN,name@hospital.org,123-456-7890
+ john doe ,25,Male,Diabetes,NONE,4/5/2018,130/85,200,patient@example.com,098-765-4321
+ john doe ,70,Other,Hypertension,ALBUTEROL,3/25/2019,0,NaN,name@hospital.org,555-555-5555
+ john doe ,60,Other,Heart Disease,ATORVASTATIN,2/20/2020,130/85,200,patient@example.com,123-456-7890
+ john doe ,70,Male,Hypertension,NONE,2/20/2020,120/80,200,contact@domain.com,098-765-4321
+ john doe ,0,Female,None,NONE,3/25/2019,120/80,180,patient@example.com,123-456-7890
+ john doe ,70,Other,Heart Disease,NONE,2/20/2020,110/70,NaN,patient@example.com, 
+ john doe ,60,Female,None,LISINOPRIL,4/5/2018,110/70,180,patient@example.com,555-555-5555
+ john doe ,40,Male,Asthma,METFORMIN,1/15/2020,110/70,180,nan,123-456-7890
+ john doe ,35,Male,None,NONE,2/20/2020,120/80,160,patient@example.com,123-456-7890
+ john doe ,70,Male,Asthma,ATORVASTATIN,4/5/2018,120/80,180,nan,123-456-7890
+ john doe ,0,Male,None,NONE,1/15/2020,0,160,,123-456-7890
+ john doe ,35,Male,None,LISINOPRIL,2/20/2020,0,220,nan,098-765-4321
+ john doe ,60,Male,Heart Disease,ALBUTEROL,1/12/2019,120/80,220,contact@domain.com,nan
+ john doe ,40,Male,Hypertension,NONE,1/12/2019,130/85,200,name@hospital.org,123-456-7890
+ john doe ,25,Other,None,NONE,1/12/2019,130/85,NaN,name@hospital.org,123-456-7890
+ john doe ,35,Other,Asthma,NONE,1/12/2019,140/90,NaN,,nan
+ john doe ,60,Male,Hypertension,ALBUTEROL,3/25/2019,0,200,nan,nan
+ john doe ,40,Other,Hypertension,ALBUTEROL,4/5/2018,110/70,NaN,name@hospital.org,555-555-5555
+ john doe ,35,Male,Asthma,LISINOPRIL,1/12/2019,140/90,200,name@hospital.org, 
+ john doe ,70,Female,Asthma,ATORVASTATIN,4/5/2018,110/70,220,nan,098-765-4321
+ john doe ,0,Female,Hypertension,ALBUTEROL,3/25/2019,120/80,160,nan,123-456-7890
+ john doe ,40,Male,None,ATORVASTATIN,1/15/2020,110/70,NaN,contact@domain.com,555-555-5555
+ john doe ,0,Other,None,ALBUTEROL,1/15/2020,130/85,NaN,name@hospital.org,098-765-4321
+ john doe ,35,Female,Diabetes,ATORVASTATIN,3/25/2019,140/90,200,name@hospital.org,123-456-7890
+ john doe ,0,Other,Diabetes,LISINOPRIL,1/15/2020,130/85,NaN,patient@example.com,nan
+ john doe ,0,Female,Diabetes,ATORVASTATIN,3/25/2019,120/80,NaN,contact@domain.com,123-456-7890
+ john doe ,35,Female,Heart Disease,NONE,1/15/2020,130/85,220,nan,555-555-5555
+ john doe ,25,Other,Diabetes,ALBUTEROL,1/12/2019,120/80,180,contact@domain.com,nan
+ john doe ,0,Female,None,LISINOPRIL,2/20/2020,130/85,180,,nan
+ john doe ,35,Male,Hypertension,ATORVASTATIN,1/15/2020,0,180,nan,555-555-5555
+ john doe ,25,Other,Heart Disease,NONE,1/12/2019,130/85,160,patient@example.com,123-456-7890
+ john doe ,40,Male,Asthma,LISINOPRIL,3/25/2019,140/90,160,name@hospital.org,123-456-7890
+ john doe ,25,Other,Asthma,NONE,2/20/2020,130/85,160,,123-456-7890
+ john doe ,60,Female,Hypertension,ATORVASTATIN,4/5/2018,110/70,NaN,,555-555-5555
+ john doe ,40,Male,Asthma,ALBUTEROL,4/5/2018,140/90,220,nan,nan
+ john doe ,25,Male,Asthma,NONE,1/15/2020,120/80,NaN,patient@example.com,098-765-4321
+ john doe ,0,Female,Asthma,LISINOPRIL,2/20/2020,140/90,180,nan, 
+ john doe ,70,Male,Diabetes,LISINOPRIL,2/20/2020,110/70,180,patient@example.com,098-765-4321
+ john doe ,40,Female,None,LISINOPRIL,3/25/2019,110/70,180,,123-456-7890
+ john doe ,70,Female,Asthma,ALBUTEROL,2/20/2020,110/70,160,contact@domain.com,098-765-4321
+ john doe ,25,Male,Hypertension,ATORVASTATIN,1/15/2020,0,220,nan, 
+ john doe ,40,Male,None,METFORMIN,1/12/2019,140/90,NaN,patient@example.com,098-765-4321
+ john doe ,25,Male,Diabetes,LISINOPRIL,1/12/2019,130/85,200,,123-456-7890
+ john doe ,70,Male,Hypertension,METFORMIN,4/5/2018,110/70,220,nan,555-555-5555
+ john doe ,25,Female,None,ATORVASTATIN,2/20/2020,0,200,contact@domain.com,098-765-4321
+ john doe ,70,Male,Diabetes,ATORVASTATIN,1/15/2020,140/90,180,contact@domain.com,123-456-7890
+ john doe ,70,Male,Asthma,NONE,1/15/2020,140/90,200,name@hospital.org,123-456-7890
+ john doe ,70,Other,Heart Disease,ALBUTEROL,2/20/2020,120/80,160,nan,555-555-5555
+ john doe ,0,Male,Heart Disease,NONE,1/12/2019,0,180,contact@domain.com,098-765-4321
+ john doe ,60,Other,Hypertension,NONE,2/20/2020,0,220,name@hospital.org,555-555-5555
+ john doe ,0,Other,Asthma,LISINOPRIL,1/12/2019,120/80,NaN,nan,123-456-7890
+ john doe ,60,Male,Heart Disease,NONE,4/5/2018,130/85,NaN,patient@example.com,098-765-4321
+ john doe ,70,Other,Asthma,ATORVASTATIN,2/20/2020,120/80,180,patient@example.com, 
+ john doe ,25,Female,Heart Disease,ATORVASTATIN,2/20/2020,110/70,180,contact@domain.com, 
+ john doe ,35,Other,None,ATORVASTATIN,3/25/2019,140/90,220,contact@domain.com,123-456-7890
+ john doe ,25,Male,None,ALBUTEROL,2/20/2020,130/85,180,nan,nan
+ laura martinez ,35,Other,Asthma,METFORMIN,1/12/2019,110/70,160,contact@domain.com,nan
+ laura martinez ,60,Other,Heart Disease,NONE,1/15/2020,140/90,180,name@hospital.org,nan
+ laura martinez ,0,Male,None,ATORVASTATIN,2/20/2020,130/85,200,name@hospital.org, 
+ laura martinez ,40,Male,Diabetes,ALBUTEROL,3/25/2019,140/90,180,nan,123-456-7890
+ laura martinez ,70,Female,Asthma,METFORMIN,3/25/2019,130/85,160,contact@domain.com,098-765-4321
+ laura martinez ,40,Male,Heart Disease,METFORMIN,1/12/2019,130/85,160,patient@example.com,nan
+ laura martinez ,25,Other,Hypertension,METFORMIN,3/25/2019,130/85,220,,123-456-7890
+ laura martinez ,60,Other,Diabetes,METFORMIN,1/15/2020,130/85,220,,555-555-5555
+ laura martinez ,40,Female,Asthma,ALBUTEROL,1/12/2019,140/90,200,contact@domain.com,nan
+ laura martinez ,25,Other,Diabetes,METFORMIN,1/12/2019,130/85,NaN,patient@example.com,nan
+ laura martinez ,0,Male,Heart Disease,ALBUTEROL,1/15/2020,110/70,180,contact@domain.com,123-456-7890
+ laura martinez ,25,Female,Heart Disease,METFORMIN,3/25/2019,0,NaN,,nan
+ laura martinez ,25,Male,Hypertension,ATORVASTATIN,3/25/2019,130/85,160,patient@example.com, 
+ laura martinez ,35,Other,Heart Disease,ATORVASTATIN,4/5/2018,130/85,220,patient@example.com,nan
+ laura martinez ,40,Other,Hypertension,METFORMIN,2/20/2020,140/90,200,patient@example.com,555-555-5555
+ laura martinez ,40,Other,None,ATORVASTATIN,1/12/2019,120/80,NaN,contact@domain.com, 
+ laura martinez ,25,Male,Asthma,ATORVASTATIN,1/15/2020,0,220,name@hospital.org,nan
+ laura martinez ,35,Female,Asthma,ATORVASTATIN,3/25/2019,120/80,180,name@hospital.org, 
+ laura martinez ,40,Other,Asthma,METFORMIN,1/12/2019,130/85,180,,555-555-5555
+ laura martinez ,25,Female,Diabetes,LISINOPRIL,1/15/2020,130/85,200,patient@example.com,123-456-7890
+ laura martinez ,25,Female,Asthma,METFORMIN,1/12/2019,110/70,160,patient@example.com,098-765-4321
+ laura martinez ,70,Other,Heart Disease,ALBUTEROL,2/20/2020,140/90,200,,098-765-4321
+ laura martinez ,60,Female,Diabetes,ALBUTEROL,1/12/2019,120/80,220,contact@domain.com,nan
+ laura martinez ,70,Other,Diabetes,METFORMIN,3/25/2019,110/70,200,,123-456-7890
+ laura martinez ,60,Female,Diabetes,METFORMIN,4/5/2018,120/80,NaN,patient@example.com,098-765-4321
+ laura martinez ,70,Female,None,NONE,3/25/2019,0,180,contact@domain.com,nan
+ laura martinez ,70,Female,None,METFORMIN,1/12/2019,130/85,NaN,,098-765-4321
+ laura martinez ,0,Female,Asthma,LISINOPRIL,1/15/2020,120/80,220,name@hospital.org,nan
+ laura martinez ,25,Other,Diabetes,ATORVASTATIN,1/12/2019,140/90,180,patient@example.com,nan
+ laura martinez ,0,Male,Diabetes,NONE,2/20/2020,120/80,NaN,contact@domain.com,098-765-4321
+ laura martinez ,0,Other,Diabetes,NONE,1/15/2020,140/90,160,,555-555-5555
+ laura martinez ,0,Male,Hypertension,METFORMIN,2/20/2020,140/90,220,nan,123-456-7890
+ laura martinez ,40,Female,Asthma,METFORMIN,3/25/2019,140/90,220,nan, 
+ laura martinez ,0,Female,Hypertension,METFORMIN,1/12/2019,0,180,contact@domain.com, 
+ laura martinez ,25,Other,Asthma,ATORVASTATIN,1/12/2019,110/70,NaN,contact@domain.com,nan
+ laura martinez ,0,Female,Asthma,ATORVASTATIN,1/12/2019,120/80,220,name@hospital.org,098-765-4321
+ laura martinez ,40,Other,Heart Disease,LISINOPRIL,3/25/2019,110/70,180,, 
+ laura martinez ,60,Male,Diabetes,METFORMIN,3/25/2019,120/80,180,nan,098-765-4321
+ laura martinez ,40,Female,Asthma,NONE,4/5/2018,110/70,160,nan,555-555-5555
+ laura martinez ,0,Male,Asthma,NONE,1/12/2019,130/85,160,name@hospital.org,555-555-5555
+ laura martinez ,60,Other,None,LISINOPRIL,1/12/2019,110/70,200,contact@domain.com,555-555-5555
+ laura martinez ,40,Male,None,METFORMIN,4/5/2018,0,NaN,nan,123-456-7890
+ laura martinez ,25,Other,None,NONE,4/5/2018,130/85,160,contact@domain.com,098-765-4321
+ laura martinez ,70,Female,Diabetes,METFORMIN,1/12/2019,140/90,NaN,,098-765-4321
+ laura martinez ,60,Female,None,NONE,4/5/2018,120/80,220,contact@domain.com, 
+ laura martinez ,35,Other,None,LISINOPRIL,2/20/2020,140/90,NaN,nan,123-456-7890
+ laura martinez ,40,Female,Heart Disease,METFORMIN,1/15/2020,140/90,NaN,contact@domain.com,123-456-7890
+ laura martinez ,25,Male,Heart Disease,ATORVASTATIN,4/5/2018,140/90,180,contact@domain.com,555-555-5555
+ laura martinez ,35,Female,Diabetes,METFORMIN,1/12/2019,130/85,160,name@hospital.org,098-765-4321
+ laura martinez ,35,Male,Hypertension,NONE,4/5/2018,130/85,180,patient@example.com,123-456-7890
+ laura martinez ,35,Male,Asthma,LISINOPRIL,1/12/2019,0,NaN,contact@domain.com,nan
+ laura martinez ,25,Other,Diabetes,LISINOPRIL,1/12/2019,0,160,,555-555-5555
+ laura martinez ,35,Female,Hypertension,METFORMIN,3/25/2019,110/70,160,name@hospital.org, 
+ laura martinez ,40,Other,None,ALBUTEROL,3/25/2019,140/90,200,contact@domain.com,098-765-4321
+ laura martinez ,60,Female,Heart Disease,METFORMIN,3/25/2019,140/90,160,patient@example.com,123-456-7890
+ laura martinez ,35,Female,Heart Disease,LISINOPRIL,4/5/2018,130/85,NaN,,nan
+ laura martinez ,0,Other,None,NONE,3/25/2019,130/85,220,nan,nan
+ laura martinez ,60,Other,Asthma,LISINOPRIL,2/20/2020,140/90,200,nan,555-555-5555
+ laura martinez ,35,Other,None,METFORMIN,1/15/2020,120/80,180,name@hospital.org,123-456-7890
+ laura martinez ,25,Female,Heart Disease,ATORVASTATIN,3/25/2019,120/80,NaN,contact@domain.com,098-765-4321
+ laura martinez ,60,Female,Diabetes,LISINOPRIL,1/12/2019,0,NaN,patient@example.com,123-456-7890
+ laura martinez ,25,Male,Diabetes,LISINOPRIL,1/12/2019,120/80,NaN,name@hospital.org, 
+ laura martinez ,25,Other,None,ATORVASTATIN,1/15/2020,130/85,NaN,,nan
+ laura martinez ,40,Other,Diabetes,METFORMIN,4/5/2018,0,NaN,name@hospital.org, 
+ laura martinez ,35,Female,Asthma,LISINOPRIL,1/12/2019,130/85,NaN,patient@example.com,123-456-7890
+ laura martinez ,25,Other,Diabetes,NONE,1/15/2020,130/85,180,name@hospital.org,555-555-5555
+ laura martinez ,0,Other,Heart Disease,NONE,4/5/2018,110/70,220,patient@example.com,123-456-7890
+ laura martinez ,35,Female,Heart Disease,METFORMIN,2/20/2020,120/80,NaN,nan,555-555-5555
+ laura martinez ,0,Male,Hypertension,NONE,1/12/2019,0,NaN,,123-456-7890
+ laura martinez ,70,Female,Heart Disease,ALBUTEROL,1/12/2019,0,NaN,, 
+ laura martinez ,60,Other,Hypertension,LISINOPRIL,1/15/2020,140/90,160,,nan
+ laura martinez ,70,Other,Asthma,METFORMIN,1/15/2020,140/90,160,,098-765-4321
+ laura martinez ,35,Male,Diabetes,METFORMIN,2/20/2020,110/70,160,name@hospital.org,123-456-7890
+ laura martinez ,40,Male,None,ALBUTEROL,1/15/2020,140/90,220,contact@domain.com,nan
+ laura martinez ,40,Other,Heart Disease,METFORMIN,4/5/2018,120/80,180,patient@example.com,nan
+ laura martinez ,60,Male,Diabetes,ALBUTEROL,1/12/2019,0,160,name@hospital.org,123-456-7890
+ laura martinez ,70,Male,Asthma,METFORMIN,1/15/2020,130/85,220,contact@domain.com,555-555-5555
+ laura martinez ,40,Male,Asthma,ATORVASTATIN,4/5/2018,130/85,220,contact@domain.com,555-555-5555
+ laura martinez ,35,Female,Asthma,ALBUTEROL,3/25/2019,130/85,220,name@hospital.org,123-456-7890
+ laura martinez ,40,Other,Heart Disease,NONE,3/25/2019,0,220,patient@example.com, 
+ laura martinez ,70,Female,None,ALBUTEROL,1/12/2019,110/70,160,nan,555-555-5555
+ laura martinez ,60,Male,Hypertension,ATORVASTATIN,1/15/2020,110/70,160,contact@domain.com,123-456-7890
+ laura martinez ,60,Male,Hypertension,ALBUTEROL,4/5/2018,140/90,NaN,contact@domain.com,098-765-4321
+ laura martinez ,60,Male,Heart Disease,ATORVASTATIN,1/15/2020,120/80,180,patient@example.com, 
+ laura martinez ,70,Female,Diabetes,ATORVASTATIN,1/12/2019,120/80,160,contact@domain.com,098-765-4321
+ laura martinez ,70,Female,Asthma,LISINOPRIL,1/15/2020,0,NaN,contact@domain.com,555-555-5555
+ laura martinez ,60,Other,Hypertension,NONE,4/5/2018,120/80,160,patient@example.com,123-456-7890
+ laura martinez ,40,Male,Heart Disease,ALBUTEROL,1/15/2020,130/85,180,,123-456-7890
+ laura martinez ,35,Female,Diabetes,LISINOPRIL,1/15/2020,110/70,220,name@hospital.org, 
+ mary clark ,0,Male,Hypertension,METFORMIN,3/25/2019,140/90,180,nan,nan
+ mary clark ,70,Male,Asthma,NONE,1/12/2019,130/85,220,nan,555-555-5555
+ mary clark ,70,Male,Heart Disease,METFORMIN,2/20/2020,130/85,160,name@hospital.org, 
+ mary clark ,25,Other,Heart Disease,METFORMIN,1/15/2020,110/70,180,name@hospital.org,098-765-4321
+ mary clark ,0,Other,Diabetes,ALBUTEROL,1/12/2019,0,200,nan,555-555-5555
+ mary clark ,35,Male,Asthma,LISINOPRIL,1/12/2019,110/70,160,,098-765-4321
+ mary clark ,70,Other,Hypertension,LISINOPRIL,2/20/2020,110/70,180,patient@example.com,nan
+ mary clark ,25,Female,None,METFORMIN,1/15/2020,140/90,NaN,name@hospital.org,123-456-7890
+ mary clark ,25,Male,Heart Disease,ALBUTEROL,3/25/2019,140/90,220,name@hospital.org,123-456-7890
+ mary clark ,60,Other,Diabetes,ALBUTEROL,1/12/2019,0,180,contact@domain.com,098-765-4321
+ mary clark ,60,Male,Diabetes,NONE,2/20/2020,0,160,patient@example.com,123-456-7890
+ mary clark ,40,Other,Diabetes,LISINOPRIL,2/20/2020,0,180,contact@domain.com,555-555-5555
+ mary clark ,40,Female,Heart Disease,ATORVASTATIN,1/12/2019,130/85,NaN,name@hospital.org,nan
+ mary clark ,0,Female,None,LISINOPRIL,3/25/2019,0,160,nan,555-555-5555
+ mary clark ,35,Other,Diabetes,METFORMIN,2/20/2020,130/85,220,contact@domain.com,123-456-7890
+ mary clark ,70,Male,None,NONE,2/20/2020,0,220,,nan
+ mary clark ,0,Male,None,LISINOPRIL,4/5/2018,0,160,patient@example.com,123-456-7890
+ mary clark ,40,Female,None,LISINOPRIL,4/5/2018,130/85,200,name@hospital.org, 
+ mary clark ,70,Male,Diabetes,LISINOPRIL,1/12/2019,140/90,220,,555-555-5555
+ mary clark ,60,Other,Diabetes,METFORMIN,2/20/2020,140/90,NaN,,555-555-5555
+ mary clark ,40,Male,None,ATORVASTATIN,3/25/2019,140/90,180,name@hospital.org, 
+ mary clark ,35,Male,Diabetes,METFORMIN,3/25/2019,130/85,NaN,name@hospital.org,nan
+ mary clark ,60,Female,None,NONE,1/12/2019,130/85,NaN,,098-765-4321
+ mary clark ,40,Female,None,NONE,4/5/2018,0,200,,098-765-4321
+ mary clark ,60,Female,Asthma,ALBUTEROL,1/12/2019,120/80,220,patient@example.com,123-456-7890
+ mary clark ,70,Female,Heart Disease,NONE,1/12/2019,120/80,200,name@hospital.org,nan
+ mary clark ,25,Female,Hypertension,NONE,4/5/2018,140/90,160,name@hospital.org,123-456-7890
+ mary clark ,40,Other,None,NONE,2/20/2020,120/80,NaN,patient@example.com,098-765-4321
+ mary clark ,70,Other,Asthma,ATORVASTATIN,2/20/2020,120/80,200,contact@domain.com,555-555-5555
+ mary clark ,40,Other,Asthma,ATORVASTATIN,4/5/2018,130/85,160,nan,123-456-7890
+ mary clark ,70,Male,Diabetes,ALBUTEROL,2/20/2020,130/85,180,patient@example.com,555-555-5555
+ mary clark ,35,Female,Asthma,NONE,1/12/2019,120/80,160,patient@example.com, 
+ mary clark ,40,Other,None,ALBUTEROL,2/20/2020,140/90,200,contact@domain.com,098-765-4321
+ mary clark ,70,Male,None,METFORMIN,1/12/2019,120/80,200,,098-765-4321
+ mary clark ,70,Female,Asthma,NONE,2/20/2020,110/70,180,patient@example.com,nan
+ mary clark ,60,Other,Heart Disease,METFORMIN,4/5/2018,120/80,180,name@hospital.org,098-765-4321
+ mary clark ,40,Other,Hypertension,LISINOPRIL,1/12/2019,120/80,220,name@hospital.org,123-456-7890
+ mary clark ,70,Male,Heart Disease,NONE,2/20/2020,120/80,200,name@hospital.org,nan
+ mary clark ,25,Female,Asthma,NONE,2/20/2020,110/70,180,patient@example.com,nan
+ mary clark ,25,Male,Heart Disease,LISINOPRIL,4/5/2018,0,180,patient@example.com,nan
+ mary clark ,40,Other,Asthma,LISINOPRIL,4/5/2018,140/90,220,,123-456-7890
+ mary clark ,70,Male,None,ALBUTEROL,3/25/2019,130/85,160,nan,nan
+ mary clark ,25,Male,Heart Disease,METFORMIN,4/5/2018,140/90,160,name@hospital.org, 
+ mary clark ,60,Other,None,NONE,2/20/2020,110/70,220,nan, 
+ mary clark ,60,Male,Diabetes,LISINOPRIL,1/15/2020,120/80,160,,098-765-4321
+ mary clark ,0,Female,Asthma,ATORVASTATIN,1/15/2020,110/70,160,name@hospital.org,098-765-4321
+ mary clark ,25,Female,Asthma,METFORMIN,2/20/2020,140/90,180,patient@example.com,123-456-7890
+ mary clark ,70,Male,Heart Disease,ATORVASTATIN,2/20/2020,130/85,200,nan,098-765-4321
+ mary clark ,25,Other,Hypertension,LISINOPRIL,1/15/2020,140/90,NaN,nan,555-555-5555
+ mary clark ,25,Other,Asthma,ALBUTEROL,2/20/2020,0,200,patient@example.com,123-456-7890
+ mary clark ,35,Female,Diabetes,METFORMIN,1/12/2019,0,NaN,nan,098-765-4321
+ mary clark ,70,Female,Heart Disease,LISINOPRIL,1/12/2019,140/90,200,nan,nan
+ mary clark ,60,Male,Hypertension,ALBUTEROL,1/12/2019,0,160,patient@example.com,555-555-5555
+ mary clark ,40,Other,Diabetes,ALBUTEROL,1/12/2019,140/90,180,nan,555-555-5555
+ mary clark ,60,Other,Heart Disease,LISINOPRIL,4/5/2018,120/80,NaN,contact@domain.com,123-456-7890
+ mary clark ,25,Female,Heart Disease,METFORMIN,3/25/2019,140/90,160,,123-456-7890
+ mary clark ,35,Female,Heart Disease,ATORVASTATIN,3/25/2019,130/85,200,contact@domain.com,555-555-5555
+ mary clark ,60,Male,None,ATORVASTATIN,3/25/2019,140/90,200,contact@domain.com,nan
+ mary clark ,40,Female,Heart Disease,ALBUTEROL,1/12/2019,110/70,NaN,nan,123-456-7890
+ mary clark ,70,Male,Diabetes,NONE,1/15/2020,130/85,200,contact@domain.com,098-765-4321
+ mary clark ,60,Other,None,ATORVASTATIN,4/5/2018,0,200,nan,098-765-4321
+ mary clark ,0,Male,None,NONE,2/20/2020,120/80,160,name@hospital.org,123-456-7890
+ mary clark ,0,Male,Diabetes,ATORVASTATIN,1/12/2019,140/90,220,,098-765-4321
+ mary clark ,35,Female,Heart Disease,NONE,1/15/2020,120/80,200,name@hospital.org, 
+ mary clark ,0,Male,Diabetes,LISINOPRIL,2/20/2020,140/90,160,name@hospital.org,123-456-7890
+ mary clark ,35,Male,Heart Disease,METFORMIN,4/5/2018,110/70,NaN,nan, 
+ mary clark ,35,Female,Diabetes,ALBUTEROL,2/20/2020,140/90,160,contact@domain.com,555-555-5555
+ mary clark ,25,Male,None,ATORVASTATIN,1/15/2020,130/85,180,, 
+ mary clark ,40,Female,Hypertension,ALBUTEROL,3/25/2019,140/90,180,,nan
+ mary clark ,0,Other,Diabetes,METFORMIN,2/20/2020,120/80,200,,555-555-5555
+ mary clark ,40,Other,Heart Disease,ALBUTEROL,4/5/2018,140/90,180,contact@domain.com,098-765-4321
+ mary clark ,35,Other,Heart Disease,NONE,1/12/2019,140/90,160,contact@domain.com, 
+ mary clark ,25,Female,Hypertension,METFORMIN,2/20/2020,130/85,220,patient@example.com,123-456-7890
+ mary clark ,25,Male,Asthma,LISINOPRIL,2/20/2020,110/70,180,patient@example.com,098-765-4321
+ mary clark ,0,Other,Heart Disease,NONE,3/25/2019,130/85,220,nan,123-456-7890
+ mary clark ,40,Male,Asthma,ATORVASTATIN,3/25/2019,140/90,160,,098-765-4321
+ mary clark ,40,Female,Diabetes,ALBUTEROL,4/5/2018,120/80,220,patient@example.com,098-765-4321
+ mary clark ,25,Male,Hypertension,LISINOPRIL,2/20/2020,140/90,NaN,contact@domain.com,555-555-5555
+ mary clark ,25,Male,Hypertension,NONE,4/5/2018,120/80,160,name@hospital.org,555-555-5555
+ mary clark ,0,Other,Diabetes,LISINOPRIL,1/15/2020,110/70,200,,098-765-4321
+ mary clark ,0,Male,Asthma,NONE,1/12/2019,110/70,180,patient@example.com,555-555-5555
+ mary clark ,25,Female,None,LISINOPRIL,2/20/2020,130/85,NaN,name@hospital.org,123-456-7890
+ mary clark ,0,Male,Heart Disease,ALBUTEROL,1/12/2019,130/85,200,patient@example.com,123-456-7890
+ mary clark ,40,Male,Diabetes,NONE,3/25/2019,140/90,NaN,,nan
+ mary clark ,60,Female,None,ATORVASTATIN,3/25/2019,0,200,nan,nan
+ mary clark ,35,Male,None,LISINOPRIL,1/15/2020,110/70,180,contact@domain.com, 
+ mary clark ,60,Female,Heart Disease,ATORVASTATIN,3/25/2019,130/85,NaN,nan,123-456-7890
+ mary clark ,0,Male,Heart Disease,METFORMIN,1/12/2019,140/90,180,contact@domain.com,098-765-4321
+ mary clark ,60,Other,Hypertension,ALBUTEROL,2/20/2020,120/80,180,nan,555-555-5555
+ mary clark ,70,Male,Hypertension,LISINOPRIL,1/15/2020,120/80,160,name@hospital.org,123-456-7890
+ mary clark ,0,Female,Asthma,METFORMIN,1/15/2020,0,220,contact@domain.com,nan
+ mary clark ,0,Male,Asthma,METFORMIN,2/20/2020,140/90,220,name@hospital.org, 
+ mary clark ,35,Other,Heart Disease,METFORMIN,4/5/2018,110/70,NaN,patient@example.com,098-765-4321
+ mary clark ,60,Other,Hypertension,LISINOPRIL,2/20/2020,0,200,nan,555-555-5555
+ mary clark ,70,Female,Asthma,ATORVASTATIN,3/25/2019,110/70,160,patient@example.com,123-456-7890
+ mary clark ,70,Other,Asthma,ALBUTEROL,3/25/2019,110/70,NaN,name@hospital.org,nan
+ mary clark ,40,Other,None,LISINOPRIL,1/15/2020,0,160,,123-456-7890
+ michael wilson ,0,Male,Diabetes,ALBUTEROL,1/15/2020,110/70,NaN,name@hospital.org,555-555-5555
+ michael wilson ,40,Female,None,ALBUTEROL,2/20/2020,140/90,220,patient@example.com,555-555-5555
+ michael wilson ,35,Female,Heart Disease,ATORVASTATIN,3/25/2019,110/70,180,,123-456-7890
+ michael wilson ,35,Male,Hypertension,LISINOPRIL,4/5/2018,120/80,180,nan,nan
+ michael wilson ,35,Female,Hypertension,ATORVASTATIN,2/20/2020,110/70,180,name@hospital.org, 
+ michael wilson ,60,Other,Heart Disease,ATORVASTATIN,1/12/2019,140/90,NaN,,123-456-7890
+ michael wilson ,25,Male,None,METFORMIN,2/20/2020,110/70,220,name@hospital.org,nan
+ michael wilson ,0,Female,Asthma,NONE,2/20/2020,120/80,160,patient@example.com,123-456-7890
+ michael wilson ,60,Male,Diabetes,METFORMIN,1/12/2019,140/90,220,patient@example.com,098-765-4321
+ michael wilson ,70,Female,Diabetes,NONE,1/12/2019,120/80,NaN,,555-555-5555
+ michael wilson ,70,Other,Diabetes,NONE,1/15/2020,110/70,NaN,name@hospital.org,555-555-5555
+ michael wilson ,0,Female,None,METFORMIN,3/25/2019,140/90,NaN,name@hospital.org,098-765-4321
+ michael wilson ,35,Female,Diabetes,ALBUTEROL,1/15/2020,120/80,200,nan,098-765-4321
+ michael wilson ,25,Male,Heart Disease,METFORMIN,1/12/2019,0,160,patient@example.com,098-765-4321
+ michael wilson ,0,Other,Heart Disease,NONE,2/20/2020,0,200,nan,555-555-5555
+ michael wilson ,70,Female,Asthma,LISINOPRIL,4/5/2018,130/85,NaN,,098-765-4321
+ michael wilson ,70,Other,Hypertension,LISINOPRIL,1/15/2020,120/80,NaN,name@hospital.org, 
+ michael wilson ,35,Other,Hypertension,ALBUTEROL,2/20/2020,140/90,NaN,nan,098-765-4321
+ michael wilson ,25,Male,Diabetes,ALBUTEROL,4/5/2018,110/70,160,nan,123-456-7890
+ michael wilson ,60,Male,None,ALBUTEROL,4/5/2018,120/80,160,nan,nan
+ michael wilson ,25,Male,Diabetes,METFORMIN,4/5/2018,120/80,200,, 
+ michael wilson ,25,Female,Hypertension,LISINOPRIL,2/20/2020,0,160,patient@example.com,098-765-4321
+ michael wilson ,25,Other,Asthma,LISINOPRIL,4/5/2018,0,200,contact@domain.com,555-555-5555
+ michael wilson ,25,Female,Hypertension,ATORVASTATIN,4/5/2018,120/80,180,patient@example.com,123-456-7890
+ michael wilson ,35,Female,Asthma,METFORMIN,4/5/2018,0,180,nan,nan
+ michael wilson ,0,Male,None,METFORMIN,1/15/2020,110/70,180,,555-555-5555
+ michael wilson ,70,Male,None,ATORVASTATIN,4/5/2018,140/90,200,nan,nan
+ michael wilson ,35,Other,Asthma,ALBUTEROL,4/5/2018,140/90,180,contact@domain.com,555-555-5555
+ michael wilson ,35,Female,Heart Disease,METFORMIN,4/5/2018,140/90,NaN,name@hospital.org,123-456-7890
+ michael wilson ,25,Male,Hypertension,LISINOPRIL,2/20/2020,0,220,contact@domain.com,555-555-5555
+ michael wilson ,0,Female,Heart Disease,ALBUTEROL,1/15/2020,140/90,220,patient@example.com, 
+ michael wilson ,60,Other,Asthma,NONE,1/15/2020,120/80,220,,555-555-5555
+ michael wilson ,35,Other,Asthma,METFORMIN,3/25/2019,0,160,nan, 
+ michael wilson ,0,Other,Diabetes,LISINOPRIL,1/15/2020,110/70,180,patient@example.com,nan
+ michael wilson ,70,Male,Heart Disease,ATORVASTATIN,3/25/2019,120/80,NaN,contact@domain.com,098-765-4321
+ michael wilson ,60,Female,Asthma,ATORVASTATIN,2/20/2020,140/90,220,name@hospital.org,098-765-4321
+ michael wilson ,70,Male,Diabetes,NONE,1/15/2020,140/90,200,nan,555-555-5555
+ michael wilson ,0,Other,Hypertension,ATORVASTATIN,1/15/2020,110/70,160,contact@domain.com,555-555-5555
+ michael wilson ,35,Other,Hypertension,LISINOPRIL,1/12/2019,120/80,180,name@hospital.org,098-765-4321
+ michael wilson ,60,Male,Heart Disease,ATORVASTATIN,4/5/2018,110/70,180,,123-456-7890
+ michael wilson ,40,Female,Heart Disease,METFORMIN,1/12/2019,130/85,160,contact@domain.com,123-456-7890
+ michael wilson ,25,Female,Diabetes,NONE,2/20/2020,140/90,220,patient@example.com,123-456-7890
+ michael wilson ,60,Male,Hypertension,METFORMIN,4/5/2018,130/85,200,name@hospital.org,nan
+ michael wilson ,0,Female,Diabetes,ALBUTEROL,3/25/2019,130/85,220,,555-555-5555
+ michael wilson ,0,Male,Hypertension,ATORVASTATIN,3/25/2019,140/90,NaN,patient@example.com, 
+ michael wilson ,60,Other,Diabetes,LISINOPRIL,1/15/2020,140/90,220,patient@example.com, 
+ michael wilson ,25,Male,Diabetes,LISINOPRIL,3/25/2019,110/70,NaN,nan,555-555-5555
+ michael wilson ,60,Other,Diabetes,METFORMIN,3/25/2019,0,180,patient@example.com,123-456-7890
+ michael wilson ,40,Other,Asthma,NONE,1/15/2020,140/90,200,nan,123-456-7890
+ michael wilson ,60,Female,Hypertension,LISINOPRIL,3/25/2019,130/85,220,patient@example.com, 
+ michael wilson ,35,Male,Diabetes,LISINOPRIL,1/15/2020,130/85,200,,098-765-4321
+ michael wilson ,70,Female,Hypertension,METFORMIN,2/20/2020,140/90,200,,098-765-4321
+ michael wilson ,25,Other,None,NONE,2/20/2020,0,220,nan,098-765-4321
+ michael wilson ,0,Male,Heart Disease,ALBUTEROL,3/25/2019,140/90,220,patient@example.com,555-555-5555
+ michael wilson ,60,Female,Asthma,LISINOPRIL,4/5/2018,110/70,220,, 
+ michael wilson ,60,Female,Hypertension,NONE,1/15/2020,120/80,160,patient@example.com,nan
+ michael wilson ,70,Male,None,ALBUTEROL,2/20/2020,140/90,180,nan,098-765-4321
+ michael wilson ,70,Male,Asthma,LISINOPRIL,4/5/2018,110/70,180,patient@example.com,123-456-7890
+ michael wilson ,0,Other,Hypertension,METFORMIN,3/25/2019,0,220,patient@example.com,555-555-5555
+ michael wilson ,40,Male,Heart Disease,ATORVASTATIN,1/15/2020,0,NaN,contact@domain.com, 
+ michael wilson ,60,Female,Diabetes,ATORVASTATIN,2/20/2020,110/70,160,patient@example.com,nan
+ michael wilson ,35,Male,Asthma,LISINOPRIL,1/15/2020,110/70,220,,555-555-5555
+ michael wilson ,0,Male,Asthma,LISINOPRIL,3/25/2019,130/85,160,patient@example.com, 
+ michael wilson ,60,Other,None,NONE,4/5/2018,0,160,name@hospital.org, 
+ michael wilson ,35,Female,Asthma,NONE,2/20/2020,140/90,220,contact@domain.com, 
+ michael wilson ,40,Male,Hypertension,LISINOPRIL,1/15/2020,110/70,200,name@hospital.org,nan
+ michael wilson ,70,Female,Asthma,NONE,1/15/2020,120/80,220,contact@domain.com,098-765-4321
+ michael wilson ,40,Female,Diabetes,ATORVASTATIN,1/15/2020,120/80,200,patient@example.com,555-555-5555
+ michael wilson ,60,Female,Asthma,METFORMIN,2/20/2020,0,180,name@hospital.org,123-456-7890
+ michael wilson ,40,Male,None,ALBUTEROL,3/25/2019,130/85,NaN,, 
+ michael wilson ,0,Male,Asthma,NONE,3/25/2019,110/70,200,name@hospital.org,555-555-5555
+ michael wilson ,70,Female,Asthma,ATORVASTATIN,3/25/2019,0,220,contact@domain.com,123-456-7890
+ michael wilson ,25,Female,Heart Disease,METFORMIN,3/25/2019,140/90,200,contact@domain.com,nan
+ michael wilson ,70,Other,Asthma,LISINOPRIL,2/20/2020,110/70,NaN,name@hospital.org,555-555-5555
+ michael wilson ,35,Other,Asthma,ATORVASTATIN,4/5/2018,140/90,200,nan,nan
+ michael wilson ,25,Female,Asthma,ALBUTEROL,2/20/2020,140/90,200,nan,nan
+ michael wilson ,70,Other,Asthma,NONE,4/5/2018,110/70,180,,nan
+ michael wilson ,25,Other,None,ALBUTEROL,2/20/2020,140/90,NaN,patient@example.com,098-765-4321
+ michael wilson ,70,Other,Heart Disease,METFORMIN,4/5/2018,120/80,160,contact@domain.com, 
+ michael wilson ,40,Female,None,NONE,1/15/2020,110/70,200,contact@domain.com,098-765-4321
+ michael wilson ,70,Other,Asthma,ALBUTEROL,4/5/2018,120/80,NaN,patient@example.com,098-765-4321
+ michael wilson ,40,Male,Hypertension,METFORMIN,4/5/2018,0,180,patient@example.com, 
+ michael wilson ,0,Male,Heart Disease,LISINOPRIL,4/5/2018,120/80,220,contact@domain.com,nan
+ michael wilson ,60,Female,None,NONE,1/15/2020,0,200,contact@domain.com,555-555-5555
+ michael wilson ,25,Male,Asthma,NONE,3/25/2019,120/80,220,patient@example.com,555-555-5555
+ michael wilson ,25,Female,Heart Disease,ATORVASTATIN,3/25/2019,130/85,160,contact@domain.com,nan
+ michael wilson ,0,Female,Diabetes,METFORMIN,2/20/2020,140/90,NaN,nan,123-456-7890
+ michael wilson ,35,Female,Hypertension,LISINOPRIL,2/20/2020,110/70,NaN,contact@domain.com,098-765-4321
+ michael wilson ,25,Female,Heart Disease,ALBUTEROL,1/12/2019,120/80,200,, 
+ michael wilson ,0,Other,Heart Disease,ALBUTEROL,1/15/2020,110/70,160,contact@domain.com,555-555-5555
+ michael wilson ,35,Male,Hypertension,NONE,1/15/2020,130/85,200,patient@example.com,098-765-4321
+ michael wilson ,0,Other,Diabetes,ALBUTEROL,3/25/2019,0,200,name@hospital.org,123-456-7890
+ michael wilson ,70,Female,Diabetes,ATORVASTATIN,1/12/2019,120/80,200,name@hospital.org, 
+ michael wilson ,60,Male,Hypertension,ATORVASTATIN,1/12/2019,120/80,200,patient@example.com,098-765-4321
+ michael wilson ,40,Male,Asthma,NONE,1/15/2020,130/85,160,,555-555-5555
+ robert brown ,0,Male,Hypertension,LISINOPRIL,2/20/2020,120/80,NaN,name@hospital.org,nan
+ robert brown ,25,Female,Asthma,ALBUTEROL,3/25/2019,130/85,NaN,name@hospital.org,nan
+ robert brown ,0,Other,Asthma,ATORVASTATIN,4/5/2018,110/70,220,contact@domain.com,098-765-4321
+ robert brown ,70,Male,Asthma,METFORMIN,1/15/2020,140/90,220,contact@domain.com,098-765-4321
+ robert brown ,60,Female,Diabetes,LISINOPRIL,3/25/2019,110/70,160,,098-765-4321
+ robert brown ,40,Male,Diabetes,METFORMIN,1/15/2020,110/70,180,,555-555-5555
+ robert brown ,60,Other,Asthma,ATORVASTATIN,4/5/2018,0,220,nan,123-456-7890
+ robert brown ,35,Other,Heart Disease,LISINOPRIL,2/20/2020,120/80,200,name@hospital.org,098-765-4321
+ robert brown ,35,Female,Heart Disease,METFORMIN,1/12/2019,130/85,220,name@hospital.org,123-456-7890
+ robert brown ,0,Other,Heart Disease,ATORVASTATIN,1/15/2020,110/70,220,contact@domain.com, 
+ robert brown ,70,Female,Asthma,ATORVASTATIN,2/20/2020,140/90,NaN,, 
+ robert brown ,35,Female,Asthma,LISINOPRIL,1/15/2020,120/80,220,nan,123-456-7890
+ robert brown ,25,Male,None,ALBUTEROL,1/12/2019,110/70,200,contact@domain.com,123-456-7890
+ robert brown ,25,Female,Heart Disease,ATORVASTATIN,1/12/2019,0,NaN,,555-555-5555
+ robert brown ,25,Female,None,NONE,1/15/2020,110/70,180,,555-555-5555
+ robert brown ,60,Other,None,NONE,4/5/2018,0,200,name@hospital.org,555-555-5555
+ robert brown ,40,Female,Diabetes,ATORVASTATIN,4/5/2018,120/80,180,name@hospital.org,098-765-4321
+ robert brown ,40,Other,Diabetes,ATORVASTATIN,4/5/2018,140/90,NaN,patient@example.com,nan
+ robert brown ,40,Female,Diabetes,METFORMIN,2/20/2020,120/80,NaN,patient@example.com,555-555-5555
+ robert brown ,35,Female,Heart Disease,ATORVASTATIN,1/15/2020,140/90,220,patient@example.com,098-765-4321
+ robert brown ,70,Female,Asthma,ALBUTEROL,1/12/2019,130/85,NaN,patient@example.com,123-456-7890
+ robert brown ,70,Male,Heart Disease,ALBUTEROL,1/15/2020,120/80,160,patient@example.com,nan
+ robert brown ,25,Male,None,METFORMIN,3/25/2019,110/70,160,patient@example.com, 
+ robert brown ,40,Female,None,LISINOPRIL,1/15/2020,140/90,NaN,,nan
+ robert brown ,60,Female,None,ALBUTEROL,1/15/2020,0,160,, 
+ robert brown ,40,Female,Hypertension,ALBUTEROL,2/20/2020,140/90,200,patient@example.com,123-456-7890
+ robert brown ,60,Female,Hypertension,NONE,1/15/2020,120/80,160,name@hospital.org,098-765-4321
+ robert brown ,35,Other,Heart Disease,ALBUTEROL,3/25/2019,140/90,180,patient@example.com,555-555-5555
+ robert brown ,35,Female,Diabetes,ALBUTEROL,3/25/2019,130/85,160,,nan
+ robert brown ,25,Other,Heart Disease,NONE,3/25/2019,140/90,200,nan,555-555-5555
+ robert brown ,25,Male,Diabetes,ATORVASTATIN,1/15/2020,0,180,,123-456-7890
+ robert brown ,25,Female,None,ALBUTEROL,2/20/2020,120/80,200,contact@domain.com, 
+ robert brown ,35,Female,Hypertension,NONE,3/25/2019,0,NaN,,098-765-4321
+ robert brown ,40,Female,Heart Disease,ATORVASTATIN,1/12/2019,0,180,contact@domain.com,555-555-5555
+ robert brown ,70,Male,Diabetes,METFORMIN,1/12/2019,140/90,200,name@hospital.org,098-765-4321
+ robert brown ,35,Female,Hypertension,METFORMIN,4/5/2018,0,NaN,patient@example.com,555-555-5555
+ robert brown ,25,Other,Hypertension,LISINOPRIL,1/12/2019,140/90,NaN,, 
+ robert brown ,40,Female,Asthma,ATORVASTATIN,1/12/2019,130/85,220,contact@domain.com,123-456-7890
+ robert brown ,40,Female,None,NONE,4/5/2018,120/80,180,contact@domain.com,098-765-4321
+ robert brown ,40,Male,Hypertension,LISINOPRIL,3/25/2019,120/80,220,nan,123-456-7890
+ robert brown ,40,Other,Hypertension,NONE,2/20/2020,110/70,180,nan,nan
+ robert brown ,40,Other,Hypertension,ATORVASTATIN,2/20/2020,0,160,,098-765-4321
+ robert brown ,60,Male,Heart Disease,ATORVASTATIN,4/5/2018,140/90,160,contact@domain.com,123-456-7890
+ robert brown ,70,Female,Heart Disease,ATORVASTATIN,3/25/2019,130/85,160,nan, 
+ robert brown ,35,Male,Heart Disease,LISINOPRIL,1/12/2019,120/80,NaN,name@hospital.org,nan
+ robert brown ,60,Female,Heart Disease,NONE,1/15/2020,0,200,contact@domain.com,098-765-4321
+ robert brown ,35,Other,Hypertension,METFORMIN,1/15/2020,140/90,220,nan,nan
+ robert brown ,70,Male,None,LISINOPRIL,2/20/2020,140/90,160,, 
+ robert brown ,0,Other,Asthma,ALBUTEROL,4/5/2018,0,NaN,name@hospital.org,nan
+ robert brown ,25,Male,Asthma,ATORVASTATIN,1/15/2020,110/70,200,,555-555-5555
+ robert brown ,70,Male,Heart Disease,METFORMIN,1/12/2019,140/90,180,,098-765-4321
+ robert brown ,40,Other,None,LISINOPRIL,4/5/2018,140/90,NaN,contact@domain.com,123-456-7890
+ robert brown ,35,Other,Hypertension,LISINOPRIL,4/5/2018,120/80,220,name@hospital.org,555-555-5555
+ robert brown ,35,Male,Diabetes,ATORVASTATIN,3/25/2019,140/90,200,patient@example.com,555-555-5555
+ robert brown ,70,Other,Heart Disease,ALBUTEROL,1/15/2020,120/80,200,patient@example.com, 
+ robert brown ,25,Male,Diabetes,NONE,1/15/2020,140/90,220,name@hospital.org,555-555-5555
+ robert brown ,60,Male,Asthma,NONE,4/5/2018,130/85,220,patient@example.com,123-456-7890
+ robert brown ,40,Female,None,ATORVASTATIN,4/5/2018,130/85,220,patient@example.com,555-555-5555
+ robert brown ,60,Female,None,LISINOPRIL,3/25/2019,110/70,220,contact@domain.com,nan
+ robert brown ,40,Female,Heart Disease,LISINOPRIL,3/25/2019,0,180,patient@example.com,098-765-4321
+ robert brown ,0,Female,Asthma,ATORVASTATIN,4/5/2018,0,220,patient@example.com,123-456-7890
+ robert brown ,0,Other,Hypertension,ALBUTEROL,3/25/2019,140/90,160,name@hospital.org,555-555-5555
+ robert brown ,0,Male,Heart Disease,LISINOPRIL,3/25/2019,110/70,200,patient@example.com,555-555-5555
+ robert brown ,70,Female,Diabetes,METFORMIN,4/5/2018,120/80,160,name@hospital.org, 
+ robert brown ,40,Other,Asthma,LISINOPRIL,1/15/2020,120/80,NaN,name@hospital.org,nan
+ robert brown ,60,Male,Diabetes,ATORVASTATIN,3/25/2019,140/90,NaN,patient@example.com,nan
+ robert brown ,60,Male,Heart Disease,NONE,1/12/2019,110/70,220,contact@domain.com, 
+ robert brown ,25,Male,Heart Disease,ATORVASTATIN,2/20/2020,140/90,200,,098-765-4321
+ robert brown ,25,Female,Hypertension,ATORVASTATIN,1/12/2019,120/80,180,nan,123-456-7890
+ robert brown ,0,Male,Diabetes,NONE,1/15/2020,140/90,NaN,nan, 
+ robert brown ,60,Other,Asthma,LISINOPRIL,1/15/2020,110/70,NaN,patient@example.com,555-555-5555
+ robert brown ,0,Male,None,LISINOPRIL,1/15/2020,140/90,200,,123-456-7890
+ robert brown ,70,Male,None,NONE,4/5/2018,140/90,NaN,contact@domain.com,098-765-4321
+ robert brown ,70,Other,Diabetes,ATORVASTATIN,4/5/2018,0,200,patient@example.com,123-456-7890
+ robert brown ,0,Male,Asthma,LISINOPRIL,1/15/2020,0,160,patient@example.com, 
+ robert brown ,40,Male,Asthma,ALBUTEROL,3/25/2019,140/90,180,, 
+ robert brown ,25,Female,Heart Disease,METFORMIN,4/5/2018,130/85,200,contact@domain.com,098-765-4321
+ robert brown ,60,Other,None,METFORMIN,1/12/2019,140/90,180,,123-456-7890
+ robert brown ,70,Male,Diabetes,ALBUTEROL,2/20/2020,110/70,NaN,patient@example.com, 
+ robert brown ,70,Male,Diabetes,LISINOPRIL,3/25/2019,110/70,NaN,patient@example.com,098-765-4321
+ robert brown ,40,Female,Heart Disease,ALBUTEROL,3/25/2019,140/90,200,contact@domain.com,123-456-7890
+ robert brown ,70,Other,None,NONE,3/25/2019,110/70,160,patient@example.com,098-765-4321
+ robert brown ,35,Female,Asthma,ALBUTEROL,1/12/2019,140/90,180,,123-456-7890
+ robert brown ,35,Male,Hypertension,NONE,1/15/2020,120/80,160,contact@domain.com,555-555-5555
+ robert brown ,25,Female,Hypertension,ALBUTEROL,4/5/2018,130/85,160,,123-456-7890
+ robert brown ,35,Male,Heart Disease,ATORVASTATIN,1/12/2019,140/90,220,,123-456-7890
+ robert brown ,40,Other,Asthma,NONE,2/20/2020,130/85,160,,098-765-4321
+ robert brown ,70,Male,None,ALBUTEROL,1/12/2019,110/70,NaN,contact@domain.com,123-456-7890
+ robert brown ,25,Male,Hypertension,LISINOPRIL,1/15/2020,110/70,200,name@hospital.org,nan
+ robert brown ,70,Other,None,ATORVASTATIN,4/5/2018,130/85,220,contact@domain.com, 
+ robert brown ,40,Other,Diabetes,NONE,3/25/2019,130/85,180,contact@domain.com,123-456-7890
+ robert brown ,25,Female,Hypertension,METFORMIN,3/25/2019,140/90,180,, 
+ robert brown ,25,Female,Diabetes,METFORMIN,2/20/2020,0,200,contact@domain.com,098-765-4321
+ robert brown ,60,Male,Diabetes,METFORMIN,2/20/2020,140/90,NaN,,123-456-7890
+ robert brown ,35,Male,None,LISINOPRIL,1/12/2019,0,160,contact@domain.com,123-456-7890
+ robert brown ,0,Other,Heart Disease,METFORMIN,4/5/2018,140/90,NaN,name@hospital.org,098-765-4321
+ robert brown ,40,Male,Heart Disease,ALBUTEROL,3/25/2019,110/70,180,name@hospital.org,nan
+ sarah johnson ,70,Female,Hypertension,ALBUTEROL,1/12/2019,130/85,220,,nan
+ sarah johnson ,25,Other,Diabetes,NONE,1/15/2020,120/80,NaN,name@hospital.org,098-765-4321
+ sarah johnson ,60,Male,Diabetes,METFORMIN,4/5/2018,120/80,160,nan,555-555-5555
+ sarah johnson ,0,Other,Diabetes,ATORVASTATIN,3/25/2019,140/90,160,nan,555-555-5555
+ sarah johnson ,35,Male,Asthma,METFORMIN,2/20/2020,130/85,200,contact@domain.com,nan
+ sarah johnson ,25,Male,Heart Disease,METFORMIN,3/25/2019,140/90,NaN,nan,123-456-7890
+ sarah johnson ,40,Male,Diabetes,ALBUTEROL,2/20/2020,140/90,NaN,nan,nan
+ sarah johnson ,60,Other,Diabetes,ATORVASTATIN,1/15/2020,120/80,180,contact@domain.com,nan
+ sarah johnson ,40,Male,Heart Disease,METFORMIN,4/5/2018,0,160,patient@example.com,123-456-7890
+ sarah johnson ,60,Female,Diabetes,ALBUTEROL,3/25/2019,110/70,220,contact@domain.com,nan
+ sarah johnson ,40,Female,Asthma,METFORMIN,1/12/2019,0,220,contact@domain.com,nan
+ sarah johnson ,0,Female,Asthma,ATORVASTATIN,3/25/2019,120/80,180,patient@example.com,098-765-4321
+ sarah johnson ,25,Male,None,LISINOPRIL,1/15/2020,110/70,160,name@hospital.org,123-456-7890
+ sarah johnson ,40,Other,Hypertension,METFORMIN,1/12/2019,110/70,160,contact@domain.com,123-456-7890
+ sarah johnson ,70,Male,Diabetes,ATORVASTATIN,1/12/2019,110/70,200,patient@example.com,123-456-7890
+ sarah johnson ,35,Male,Heart Disease,LISINOPRIL,1/12/2019,110/70,160,nan,nan
+ sarah johnson ,40,Female,Asthma,ATORVASTATIN,4/5/2018,140/90,160,name@hospital.org,098-765-4321
+ sarah johnson ,40,Male,Diabetes,LISINOPRIL,1/12/2019,120/80,NaN,,123-456-7890
+ sarah johnson ,60,Female,None,ATORVASTATIN,2/20/2020,140/90,220,patient@example.com,098-765-4321
+ sarah johnson ,35,Male,None,ATORVASTATIN,3/25/2019,120/80,160,patient@example.com,098-765-4321
+ sarah johnson ,70,Female,Heart Disease,ATORVASTATIN,2/20/2020,0,160,nan, 
+ sarah johnson ,60,Male,Hypertension,ATORVASTATIN,1/12/2019,110/70,NaN,name@hospital.org,123-456-7890
+ sarah johnson ,35,Male,Hypertension,NONE,3/25/2019,140/90,180,patient@example.com,nan
+ sarah johnson ,40,Female,Heart Disease,LISINOPRIL,2/20/2020,120/80,220,contact@domain.com,555-555-5555
+ sarah johnson ,40,Female,Diabetes,LISINOPRIL,4/5/2018,130/85,160,name@hospital.org,nan
+ sarah johnson ,35,Male,Heart Disease,ATORVASTATIN,4/5/2018,110/70,NaN,patient@example.com, 
+ sarah johnson ,25,Other,Diabetes,LISINOPRIL,4/5/2018,140/90,160,,555-555-5555
+ sarah johnson ,35,Female,Heart Disease,LISINOPRIL,4/5/2018,110/70,NaN,,nan
+ sarah johnson ,35,Female,Asthma,LISINOPRIL,4/5/2018,0,NaN,patient@example.com,nan
+ sarah johnson ,35,Male,Diabetes,ATORVASTATIN,1/15/2020,110/70,200,nan,555-555-5555
+ sarah johnson ,25,Female,Asthma,ATORVASTATIN,2/20/2020,120/80,160,nan,123-456-7890
+ sarah johnson ,0,Female,Diabetes,METFORMIN,4/5/2018,110/70,220,contact@domain.com,555-555-5555
+ sarah johnson ,35,Other,Heart Disease,ATORVASTATIN,4/5/2018,110/70,160,contact@domain.com,123-456-7890
+ sarah johnson ,60,Male,Heart Disease,LISINOPRIL,1/12/2019,120/80,200,nan, 
+ sarah johnson ,25,Male,Hypertension,NONE,3/25/2019,110/70,200,patient@example.com,nan
+ sarah johnson ,60,Female,Asthma,NONE,1/15/2020,140/90,200,contact@domain.com,098-765-4321
+ sarah johnson ,25,Male,None,METFORMIN,2/20/2020,140/90,220,name@hospital.org,555-555-5555
+ sarah johnson ,35,Other,Hypertension,LISINOPRIL,3/25/2019,0,160,patient@example.com,123-456-7890
+ sarah johnson ,0,Other,None,ATORVASTATIN,4/5/2018,120/80,220,patient@example.com, 
+ sarah johnson ,35,Male,Hypertension,ATORVASTATIN,1/15/2020,110/70,220,contact@domain.com,555-555-5555
+ sarah johnson ,25,Male,None,ATORVASTATIN,2/20/2020,110/70,NaN,patient@example.com, 
+ sarah johnson ,0,Female,Hypertension,ATORVASTATIN,1/12/2019,130/85,220,,nan
+ sarah johnson ,40,Female,Hypertension,LISINOPRIL,1/15/2020,130/85,200,patient@example.com,555-555-5555
+ sarah johnson ,70,Other,None,NONE,4/5/2018,110/70,160,name@hospital.org, 
+ sarah johnson ,0,Female,Diabetes,ATORVASTATIN,1/12/2019,140/90,NaN,name@hospital.org, 
+ sarah johnson ,40,Male,Asthma,ATORVASTATIN,2/20/2020,120/80,200,nan,098-765-4321
+ sarah johnson ,70,Other,Hypertension,NONE,1/12/2019,110/70,NaN,patient@example.com,123-456-7890
+ sarah johnson ,25,Female,Hypertension,METFORMIN,3/25/2019,140/90,NaN,nan,123-456-7890
+ sarah johnson ,40,Female,Hypertension,ALBUTEROL,3/25/2019,120/80,200,name@hospital.org,nan
+ sarah johnson ,40,Female,Diabetes,NONE,3/25/2019,130/85,220,patient@example.com,555-555-5555
+ sarah johnson ,25,Other,Asthma,ALBUTEROL,1/12/2019,120/80,NaN,contact@domain.com,098-765-4321
+ sarah johnson ,70,Male,Heart Disease,ATORVASTATIN,4/5/2018,130/85,180,nan,098-765-4321
+ sarah johnson ,70,Male,Asthma,ATORVASTATIN,4/5/2018,140/90,NaN,contact@domain.com,555-555-5555
+ sarah johnson ,35,Other,Hypertension,METFORMIN,3/25/2019,140/90,NaN,nan,123-456-7890
+ sarah johnson ,60,Female,Hypertension,ATORVASTATIN,1/15/2020,110/70,220,contact@domain.com,nan
+ sarah johnson ,0,Female,Heart Disease,NONE,2/20/2020,120/80,160,patient@example.com, 
+ sarah johnson ,35,Female,None,ATORVASTATIN,1/12/2019,120/80,160,name@hospital.org,123-456-7890
+ sarah johnson ,0,Male,Diabetes,METFORMIN,4/5/2018,130/85,NaN,name@hospital.org, 
+ sarah johnson ,70,Other,None,METFORMIN,1/12/2019,140/90,160,contact@domain.com,123-456-7890
+ sarah johnson ,35,Female,Asthma,METFORMIN,1/15/2020,120/80,200,patient@example.com,555-555-5555
+ sarah johnson ,70,Other,Heart Disease,ATORVASTATIN,1/12/2019,0,NaN,name@hospital.org,nan
+ sarah johnson ,40,Female,Diabetes,ALBUTEROL,2/20/2020,130/85,220,nan,nan
+ sarah johnson ,40,Other,Diabetes,METFORMIN,1/12/2019,110/70,180,name@hospital.org, 
+ sarah johnson ,35,Female,None,LISINOPRIL,2/20/2020,0,200,contact@domain.com,098-765-4321
+ sarah johnson ,70,Female,Asthma,ALBUTEROL,3/25/2019,110/70,NaN,contact@domain.com, 
+ sarah johnson ,0,Female,Heart Disease,ATORVASTATIN,1/12/2019,130/85,200,patient@example.com,123-456-7890
+ sarah johnson ,40,Female,Diabetes,METFORMIN,4/5/2018,120/80,220,name@hospital.org,123-456-7890
+ sarah johnson ,35,Male,Hypertension,ALBUTEROL,1/15/2020,0,180,,nan
+ sarah johnson ,40,Other,Heart Disease,NONE,2/20/2020,110/70,NaN,patient@example.com,nan
+ sarah johnson ,0,Other,Hypertension,METFORMIN,4/5/2018,120/80,180,,nan
+ sarah johnson ,60,Other,Heart Disease,METFORMIN,1/15/2020,110/70,180,contact@domain.com, 
+ sarah johnson ,60,Female,Diabetes,NONE,4/5/2018,130/85,NaN,,123-456-7890
+ sarah johnson ,40,Female,Hypertension,NONE,4/5/2018,110/70,NaN,name@hospital.org,555-555-5555
+ sarah johnson ,0,Male,Asthma,LISINOPRIL,4/5/2018,140/90,200,,123-456-7890
+ sarah johnson ,35,Other,None,ATORVASTATIN,1/15/2020,140/90,200,patient@example.com,123-456-7890
+ sarah johnson ,40,Male,Hypertension,NONE,4/5/2018,130/85,200,name@hospital.org, 
+ sarah johnson ,25,Female,None,METFORMIN,2/20/2020,0,180,patient@example.com,098-765-4321
+ sarah johnson ,40,Female,None,LISINOPRIL,3/25/2019,130/85,220,patient@example.com,098-765-4321
+ sarah johnson ,25,Female,Asthma,METFORMIN,1/12/2019,130/85,220,contact@domain.com, 
+ sarah johnson ,60,Female,None,METFORMIN,4/5/2018,130/85,200,name@hospital.org,123-456-7890
+ sarah johnson ,0,Male,Asthma,ATORVASTATIN,4/5/2018,0,160,contact@domain.com, 
+ sarah johnson ,25,Other,Hypertension,NONE,3/25/2019,130/85,200,patient@example.com, 
+ sarah johnson ,60,Female,None,NONE,1/15/2020,110/70,180,patient@example.com, 
+ sarah johnson ,25,Male,Diabetes,NONE,4/5/2018,0,NaN,contact@domain.com,123-456-7890
+ sarah johnson ,70,Other,Hypertension,ATORVASTATIN,3/25/2019,110/70,NaN,, 
+ sarah johnson ,35,Other,Diabetes,ALBUTEROL,1/15/2020,110/70,220,contact@domain.com,555-555-5555
+ sarah johnson ,40,Male,Heart Disease,LISINOPRIL,4/5/2018,110/70,200,patient@example.com,555-555-5555
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
