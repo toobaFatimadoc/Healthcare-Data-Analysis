@@ -1,0 +1,893 @@
+Patient Name,Age,Gender,Condition,Medication,Visit Date,Blood Pressure,Cholesterol,Email,Phone Number
+David Lee,25,Other,Heart Disease,Metformin,2020-01-15,140/90,200,name@hospital.org,555-555-5555
+David Lee,Not recorded,Female,Asthma,None,2020-02-20,110/70,180,Not provided,Not provided
+David Lee,60,Other,Not recorded,None,2020-02-20,Not recorded,Not recorded,name@hospital.org,Not provided
+David Lee,70,Male,Asthma,Albuterol,2018-04-05,110/70,220,name@hospital.org,Not provided
+David Lee,25,Female,Not recorded,Lisinopril,2020-02-20,130/85,Not recorded,name@hospital.org,123-456-7890
+David Lee,40,Female,Hypertension,Metformin,2018-04-05,140/90,180,contact@domain.com,Not provided
+David Lee,70,Other,Heart Disease,None,2020-01-15,110/70,220,name@hospital.org,Not provided
+David Lee,35,Female,Not recorded,None,2019-03-25,120/80,Not recorded,Not provided,Not provided
+David Lee,70,Male,Diabetes,Lisinopril,2019-03-25,Not recorded,180,Not provided,Not provided
+David Lee,25,Other,Hypertension,Atorvastatin,2018-04-05,130/85,220,name@hospital.org,123-456-7890
+David Lee,70,Other,Heart Disease,Metformin,2020-02-20,120/80,200,Not provided,123-456-7890
+David Lee,35,Other,Asthma,Metformin,2018-04-05,Not recorded,160,Not provided,555-555-5555
+David Lee,40,Male,Asthma,None,2020-01-15,140/90,220,Not provided,123-456-7890
+David Lee,40,Male,Diabetes,Atorvastatin,2019-01-12,140/90,220,Not provided,Not provided
+David Lee,Not recorded,Female,Diabetes,Atorvastatin,2019-01-12,110/70,180,patient@example.com,Not provided
+David Lee,35,Female,Asthma,Metformin,2019-03-25,Not recorded,Not recorded,Not provided,555-555-5555
+David Lee,35,Other,Asthma,Albuterol,2018-04-05,130/85,180,contact@domain.com,123-456-7890
+David Lee,70,Other,Diabetes,Atorvastatin,2020-02-20,120/80,Not recorded,Not provided,Not provided
+David Lee,70,Female,Not recorded,Atorvastatin,2020-02-20,120/80,Not recorded,name@hospital.org,Not provided
+David Lee,Not recorded,Other,Asthma,Lisinopril,2020-01-15,130/85,220,contact@domain.com,Not provided
+David Lee,25,Other,Not recorded,None,2020-01-15,130/85,160,contact@domain.com,123-456-7890
+David Lee,Not recorded,Male,Asthma,Albuterol,2020-02-20,140/90,200,Not provided,123-456-7890
+David Lee,40,Male,Hypertension,Atorvastatin,2019-03-25,110/70,180,contact@domain.com,Not provided
+David Lee,40,Female,Asthma,Atorvastatin,2019-03-25,110/70,220,contact@domain.com,Not provided
+David Lee,25,Other,Heart Disease,None,2020-02-20,Not recorded,200,contact@domain.com,Not provided
+David Lee,60,Other,Diabetes,Albuterol,2018-04-05,140/90,180,contact@domain.com,Not provided
+David Lee,40,Female,Hypertension,Atorvastatin,2019-03-25,130/85,220,Not provided,123-456-7890
+David Lee,60,Female,Diabetes,None,2019-01-12,120/80,160,name@hospital.org,Not provided
+David Lee,60,Other,Heart Disease,Lisinopril,2018-04-05,Not recorded,180,Not provided,098-765-4321
+David Lee,60,Female,Asthma,Metformin,2020-01-15,120/80,220,patient@example.com,555-555-5555
+David Lee,35,Other,Not recorded,None,2020-02-20,120/80,Not recorded,name@hospital.org,Not provided
+David Lee,35,Male,Not recorded,Lisinopril,2019-03-25,110/70,160,Not provided,Not provided
+David Lee,60,Female,Not recorded,Metformin,2018-04-05,120/80,180,Not provided,Not provided
+David Lee,60,Other,Heart Disease,Albuterol,2018-04-05,110/70,Not recorded,Not provided,098-765-4321
+David Lee,40,Female,Diabetes,Metformin,2020-01-15,110/70,160,Not provided,098-765-4321
+David Lee,60,Other,Asthma,Albuterol,2020-02-20,130/85,160,patient@example.com,555-555-5555
+David Lee,40,Female,Heart Disease,Lisinopril,2019-01-12,Not recorded,160,Not provided,555-555-5555
+David Lee,60,Female,Heart Disease,Lisinopril,2020-01-15,Not recorded,180,name@hospital.org,123-456-7890
+David Lee,Not recorded,Male,Diabetes,Lisinopril,2018-04-05,140/90,180,patient@example.com,098-765-4321
+David Lee,60,Male,Heart Disease,Metformin,2020-02-20,120/80,160,Not provided,123-456-7890
+David Lee,25,Male,Heart Disease,Metformin,2020-01-15,110/70,160,name@hospital.org,Not provided
+David Lee,35,Female,Not recorded,Atorvastatin,2020-02-20,140/90,200,contact@domain.com,123-456-7890
+David Lee,35,Male,Diabetes,Albuterol,2020-01-15,140/90,160,name@hospital.org,Not provided
+David Lee,40,Other,Not recorded,Albuterol,2019-01-12,120/80,Not recorded,Not provided,555-555-5555
+David Lee,Not recorded,Other,Not recorded,Metformin,2020-02-20,Not recorded,200,Not provided,098-765-4321
+David Lee,25,Other,Heart Disease,Atorvastatin,2019-03-25,110/70,220,name@hospital.org,Not provided
+David Lee,25,Other,Asthma,Metformin,2020-02-20,120/80,180,contact@domain.com,555-555-5555
+David Lee,40,Other,Not recorded,Metformin,2020-02-20,130/85,180,Not provided,Not provided
+David Lee,35,Male,Hypertension,None,2019-03-25,120/80,Not recorded,patient@example.com,123-456-7890
+David Lee,25,Female,Asthma,Metformin,2018-04-05,120/80,220,Not provided,Not provided
+David Lee,25,Male,Diabetes,Albuterol,2019-03-25,120/80,160,Not provided,Not provided
+David Lee,35,Female,Diabetes,Albuterol,2019-03-25,120/80,220,Not provided,123-456-7890
+David Lee,35,Other,Heart Disease,Metformin,2019-01-12,Not recorded,220,name@hospital.org,098-765-4321
+David Lee,40,Male,Diabetes,Albuterol,2019-03-25,130/85,180,Not provided,123-456-7890
+David Lee,70,Female,Not recorded,Albuterol,2019-01-12,130/85,220,patient@example.com,555-555-5555
+David Lee,35,Other,Not recorded,Lisinopril,2019-01-12,110/70,180,Not provided,Not provided
+David Lee,70,Male,Hypertension,None,2020-01-15,130/85,160,patient@example.com,555-555-5555
+David Lee,60,Other,Not recorded,Albuterol,2019-03-25,130/85,Not recorded,Not provided,098-765-4321
+David Lee,40,Other,Asthma,Lisinopril,2019-03-25,Not recorded,Not recorded,Not provided,123-456-7890
+David Lee,40,Male,Diabetes,Metformin,2018-04-05,130/85,Not recorded,patient@example.com,555-555-5555
+David Lee,Not recorded,Other,Not recorded,Albuterol,2019-03-25,Not recorded,180,contact@domain.com,555-555-5555
+David Lee,25,Male,Hypertension,Lisinopril,2020-01-15,Not recorded,Not recorded,Not provided,Not provided
+David Lee,25,Other,Hypertension,None,2020-01-15,Not recorded,200,contact@domain.com,555-555-5555
+David Lee,35,Other,Hypertension,Atorvastatin,2018-04-05,130/85,180,contact@domain.com,123-456-7890
+David Lee,Not recorded,Female,Heart Disease,Lisinopril,2020-02-20,110/70,180,patient@example.com,123-456-7890
+David Lee,70,Male,Not recorded,Lisinopril,2018-04-05,Not recorded,160,Not provided,Not provided
+David Lee,70,Male,Not recorded,Metformin,2018-04-05,Not recorded,160,patient@example.com,Not provided
+David Lee,Not recorded,Male,Diabetes,Atorvastatin,2020-02-20,110/70,180,name@hospital.org,123-456-7890
+David Lee,70,Male,Not recorded,Albuterol,2020-01-15,Not recorded,200,Not provided,Not provided
+David Lee,70,Female,Hypertension,Albuterol,2020-02-20,140/90,220,contact@domain.com,123-456-7890
+David Lee,70,Female,Diabetes,Albuterol,2020-01-15,110/70,180,patient@example.com,Not provided
+David Lee,40,Male,Hypertension,None,2019-01-12,130/85,180,contact@domain.com,Not provided
+David Lee,40,Female,Hypertension,Albuterol,2020-02-20,140/90,160,Not provided,Not provided
+David Lee,Not recorded,Male,Heart Disease,Metformin,2019-03-25,110/70,160,name@hospital.org,098-765-4321
+David Lee,70,Other,Asthma,Metformin,2020-01-15,Not recorded,Not recorded,patient@example.com,123-456-7890
+David Lee,Not recorded,Female,Asthma,Lisinopril,2019-01-12,140/90,220,patient@example.com,Not provided
+David Lee,70,Female,Heart Disease,Metformin,2019-03-25,140/90,160,Not provided,Not provided
+David Lee,Not recorded,Female,Diabetes,Metformin,2019-01-12,140/90,200,name@hospital.org,Not provided
+David Lee,Not recorded,Female,Not recorded,Metformin,2020-02-20,110/70,200,Not provided,555-555-5555
+David Lee,Not recorded,Male,Heart Disease,Lisinopril,2020-01-15,110/70,Not recorded,Not provided,Not provided
+David Lee,Not recorded,Other,Diabetes,Lisinopril,2019-01-12,120/80,160,contact@domain.com,555-555-5555
+David Lee,70,Male,Asthma,None,2019-01-12,130/85,160,Not provided,123-456-7890
+David Lee,35,Female,Hypertension,Atorvastatin,2020-02-20,120/80,160,name@hospital.org,Not provided
+Emily Davis,Not recorded,Male,Diabetes,None,2018-04-05,120/80,200,Not provided,Not provided
+Emily Davis,25,Male,Asthma,Atorvastatin,2018-04-05,120/80,200,Not provided,Not provided
+Emily Davis,25,Other,Hypertension,None,2018-04-05,130/85,160,name@hospital.org,Not provided
+Emily Davis,25,Male,Heart Disease,Atorvastatin,2018-04-05,120/80,Not recorded,name@hospital.org,123-456-7890
+Emily Davis,35,Female,Heart Disease,None,2018-04-05,140/90,220,Not provided,Not provided
+Emily Davis,40,Male,Not recorded,Atorvastatin,2019-01-12,110/70,180,name@hospital.org,123-456-7890
+Emily Davis,35,Other,Heart Disease,Metformin,2018-04-05,120/80,220,Not provided,555-555-5555
+Emily Davis,70,Male,Diabetes,None,2018-04-05,110/70,200,Not provided,Not provided
+Emily Davis,25,Other,Heart Disease,None,2018-04-05,130/85,180,name@hospital.org,Not provided
+Emily Davis,60,Male,Diabetes,Albuterol,2019-01-12,140/90,220,contact@domain.com,Not provided
+Emily Davis,25,Female,Asthma,Albuterol,2020-01-15,110/70,Not recorded,contact@domain.com,123-456-7890
+Emily Davis,60,Other,Hypertension,None,2019-01-12,Not recorded,180,Not provided,Not provided
+Emily Davis,35,Female,Hypertension,Albuterol,2019-03-25,110/70,Not recorded,Not provided,098-765-4321
+Emily Davis,70,Other,Not recorded,Lisinopril,2019-03-25,110/70,180,name@hospital.org,Not provided
+Emily Davis,Not recorded,Male,Hypertension,Lisinopril,2020-02-20,110/70,220,Not provided,123-456-7890
+Emily Davis,35,Other,Heart Disease,None,2019-01-12,140/90,220,contact@domain.com,Not provided
+Emily Davis,35,Male,Hypertension,Atorvastatin,2020-02-20,120/80,160,patient@example.com,Not provided
+Emily Davis,25,Female,Not recorded,Atorvastatin,2020-02-20,130/85,Not recorded,Not provided,123-456-7890
+Emily Davis,60,Other,Not recorded,Lisinopril,2019-01-12,120/80,180,name@hospital.org,555-555-5555
+Emily Davis,60,Male,Not recorded,Metformin,2020-02-20,Not recorded,160,Not provided,Not provided
+Emily Davis,40,Male,Asthma,Atorvastatin,2020-02-20,110/70,180,contact@domain.com,555-555-5555
+Emily Davis,40,Male,Hypertension,Lisinopril,2019-03-25,120/80,160,patient@example.com,123-456-7890
+Emily Davis,70,Other,Heart Disease,Albuterol,2019-03-25,110/70,200,contact@domain.com,123-456-7890
+Emily Davis,Not recorded,Other,Asthma,Metformin,2020-02-20,Not recorded,160,Not provided,Not provided
+Emily Davis,70,Female,Hypertension,Atorvastatin,2018-04-05,130/85,Not recorded,patient@example.com,Not provided
+Emily Davis,35,Female,Heart Disease,Albuterol,2020-01-15,140/90,Not recorded,Not provided,555-555-5555
+Emily Davis,35,Other,Asthma,Metformin,2020-01-15,110/70,160,patient@example.com,123-456-7890
+Emily Davis,70,Female,Diabetes,Metformin,2019-01-12,140/90,Not recorded,Not provided,123-456-7890
+Emily Davis,40,Male,Heart Disease,Albuterol,2018-04-05,140/90,180,Not provided,555-555-5555
+Emily Davis,60,Male,Heart Disease,Atorvastatin,2020-02-20,120/80,160,Not provided,Not provided
+Emily Davis,Not recorded,Other,Diabetes,Albuterol,2020-02-20,140/90,220,Not provided,Not provided
+Emily Davis,60,Female,Hypertension,Metformin,2019-01-12,110/70,220,name@hospital.org,098-765-4321
+Emily Davis,25,Other,Asthma,None,2018-04-05,130/85,160,Not provided,123-456-7890
+Emily Davis,60,Male,Hypertension,Albuterol,2019-01-12,Not recorded,Not recorded,patient@example.com,098-765-4321
+Emily Davis,70,Female,Heart Disease,None,2018-04-05,130/85,160,contact@domain.com,123-456-7890
+Emily Davis,60,Other,Heart Disease,Albuterol,2020-02-20,Not recorded,160,contact@domain.com,555-555-5555
+Emily Davis,40,Female,Not recorded,Lisinopril,2019-01-12,140/90,200,patient@example.com,Not provided
+Emily Davis,40,Male,Diabetes,Lisinopril,2019-01-12,140/90,Not recorded,Not provided,098-765-4321
+Emily Davis,35,Other,Heart Disease,Lisinopril,2019-01-12,Not recorded,200,Not provided,098-765-4321
+Emily Davis,60,Female,Heart Disease,Metformin,2018-04-05,120/80,180,patient@example.com,098-765-4321
+Emily Davis,Not recorded,Female,Diabetes,None,2020-01-15,110/70,200,patient@example.com,123-456-7890
+Emily Davis,60,Female,Heart Disease,None,2018-04-05,110/70,220,patient@example.com,098-765-4321
+Emily Davis,40,Male,Heart Disease,Atorvastatin,2020-02-20,140/90,160,Not provided,Not provided
+Emily Davis,35,Male,Not recorded,Atorvastatin,2018-04-05,140/90,220,contact@domain.com,Not provided
+Emily Davis,60,Male,Diabetes,Lisinopril,2018-04-05,120/80,180,patient@example.com,Not provided
+Emily Davis,25,Male,Heart Disease,Albuterol,2018-04-05,110/70,Not recorded,Not provided,Not provided
+Emily Davis,Not recorded,Male,Asthma,Atorvastatin,2019-01-12,120/80,Not recorded,contact@domain.com,Not provided
+Emily Davis,40,Other,Heart Disease,Atorvastatin,2019-03-25,130/85,200,Not provided,555-555-5555
+Emily Davis,60,Male,Asthma,Atorvastatin,2019-01-12,120/80,180,contact@domain.com,Not provided
+Emily Davis,40,Female,Not recorded,Metformin,2018-04-05,130/85,Not recorded,name@hospital.org,Not provided
+Emily Davis,35,Female,Heart Disease,Lisinopril,2019-03-25,130/85,Not recorded,Not provided,Not provided
+Emily Davis,60,Male,Heart Disease,None,2018-04-05,110/70,160,Not provided,123-456-7890
+Emily Davis,35,Female,Diabetes,Metformin,2019-01-12,110/70,Not recorded,patient@example.com,123-456-7890
+Emily Davis,70,Other,Hypertension,Atorvastatin,2018-04-05,Not recorded,160,Not provided,Not provided
+Emily Davis,35,Female,Asthma,Atorvastatin,2019-01-12,130/85,Not recorded,Not provided,Not provided
+Emily Davis,40,Female,Diabetes,None,2019-01-12,Not recorded,220,contact@domain.com,123-456-7890
+Emily Davis,70,Other,Diabetes,Atorvastatin,2018-04-05,120/80,Not recorded,contact@domain.com,098-765-4321
+Emily Davis,60,Other,Hypertension,Albuterol,2020-01-15,140/90,200,contact@domain.com,123-456-7890
+Emily Davis,70,Female,Not recorded,None,2020-02-20,Not recorded,200,patient@example.com,Not provided
+Emily Davis,70,Female,Hypertension,Albuterol,2020-02-20,110/70,180,Not provided,555-555-5555
+Emily Davis,Not recorded,Other,Hypertension,Atorvastatin,2019-03-25,140/90,160,name@hospital.org,Not provided
+Emily Davis,40,Other,Not recorded,None,2019-01-12,140/90,180,patient@example.com,098-765-4321
+Emily Davis,70,Female,Asthma,Albuterol,2020-02-20,130/85,180,patient@example.com,098-765-4321
+Emily Davis,40,Male,Hypertension,Atorvastatin,2018-04-05,110/70,180,contact@domain.com,098-765-4321
+Emily Davis,Not recorded,Male,Hypertension,None,2018-04-05,140/90,220,Not provided,555-555-5555
+Emily Davis,60,Female,Hypertension,Lisinopril,2019-01-12,140/90,160,contact@domain.com,098-765-4321
+Emily Davis,70,Other,Heart Disease,None,2020-01-15,120/80,180,Not provided,123-456-7890
+Emily Davis,35,Other,Not recorded,Albuterol,2020-02-20,140/90,200,patient@example.com,555-555-5555
+Emily Davis,Not recorded,Other,Asthma,Atorvastatin,2019-01-12,140/90,160,patient@example.com,555-555-5555
+Emily Davis,Not recorded,Female,Heart Disease,Atorvastatin,2018-04-05,110/70,160,patient@example.com,123-456-7890
+Emily Davis,Not recorded,Other,Heart Disease,Albuterol,2019-03-25,130/85,Not recorded,Not provided,098-765-4321
+Emily Davis,40,Other,Hypertension,Atorvastatin,2020-01-15,130/85,200,contact@domain.com,Not provided
+Emily Davis,35,Male,Hypertension,Metformin,2020-02-20,120/80,220,contact@domain.com,123-456-7890
+Emily Davis,Not recorded,Female,Diabetes,Lisinopril,2019-01-12,140/90,Not recorded,patient@example.com,Not provided
+Emily Davis,40,Male,Diabetes,Albuterol,2018-04-05,Not recorded,200,Not provided,098-765-4321
+Emily Davis,60,Other,Diabetes,Albuterol,2019-03-25,120/80,200,contact@domain.com,123-456-7890
+Emily Davis,70,Other,Asthma,Albuterol,2019-01-12,110/70,Not recorded,patient@example.com,098-765-4321
+Emily Davis,60,Other,Not recorded,Metformin,2020-01-15,120/80,220,patient@example.com,098-765-4321
+Emily Davis,25,Female,Asthma,Atorvastatin,2020-01-15,Not recorded,200,Not provided,Not provided
+Emily Davis,70,Female,Heart Disease,Metformin,2020-02-20,130/85,Not recorded,contact@domain.com,Not provided
+Emily Davis,35,Female,Asthma,Metformin,2020-02-20,Not recorded,200,name@hospital.org,Not provided
+Emily Davis,Not recorded,Female,Asthma,Metformin,2019-01-12,140/90,200,contact@domain.com,Not provided
+Emily Davis,Not recorded,Female,Heart Disease,Albuterol,2019-03-25,110/70,160,contact@domain.com,555-555-5555
+Emily Davis,40,Other,Not recorded,Lisinopril,2019-01-12,110/70,200,name@hospital.org,123-456-7890
+Emily Davis,60,Other,Not recorded,Albuterol,2020-02-20,Not recorded,160,Not provided,123-456-7890
+Emily Davis,60,Male,Hypertension,Atorvastatin,2019-03-25,110/70,Not recorded,name@hospital.org,555-555-5555
+James Taylor,60,Male,Not recorded,Atorvastatin,2020-02-20,Not recorded,220,Not provided,123-456-7890
+James Taylor,25,Female,Not recorded,None,2020-01-15,140/90,200,Not provided,098-765-4321
+James Taylor,25,Female,Asthma,Lisinopril,2020-01-15,110/70,200,contact@domain.com,Not provided
+James Taylor,60,Male,Hypertension,Lisinopril,2019-01-12,Not recorded,200,patient@example.com,Not provided
+James Taylor,35,Male,Diabetes,Albuterol,2018-04-05,Not recorded,200,Not provided,123-456-7890
+James Taylor,70,Female,Not recorded,Albuterol,2019-01-12,110/70,180,contact@domain.com,123-456-7890
+James Taylor,Not recorded,Female,Asthma,None,2019-01-12,Not recorded,Not recorded,contact@domain.com,123-456-7890
+James Taylor,25,Female,Not recorded,Metformin,2019-01-12,140/90,220,name@hospital.org,123-456-7890
+James Taylor,Not recorded,Male,Heart Disease,Atorvastatin,2020-01-15,140/90,200,Not provided,123-456-7890
+James Taylor,70,Female,Heart Disease,Albuterol,2020-02-20,130/85,200,Not provided,Not provided
+James Taylor,60,Male,Heart Disease,Atorvastatin,2020-01-15,120/80,220,contact@domain.com,555-555-5555
+James Taylor,35,Other,Heart Disease,Metformin,2019-01-12,Not recorded,200,Not provided,555-555-5555
+James Taylor,70,Other,Diabetes,None,2020-01-15,140/90,Not recorded,Not provided,Not provided
+James Taylor,25,Other,Asthma,Metformin,2019-01-12,Not recorded,160,contact@domain.com,Not provided
+James Taylor,35,Female,Not recorded,Metformin,2018-04-05,Not recorded,200,Not provided,123-456-7890
+James Taylor,70,Male,Asthma,None,2018-04-05,Not recorded,Not recorded,name@hospital.org,Not provided
+James Taylor,60,Female,Diabetes,Atorvastatin,2019-03-25,140/90,200,Not provided,098-765-4321
+James Taylor,40,Other,Not recorded,Albuterol,2018-04-05,120/80,160,name@hospital.org,Not provided
+James Taylor,60,Male,Heart Disease,None,2018-04-05,Not recorded,180,contact@domain.com,123-456-7890
+James Taylor,Not recorded,Male,Not recorded,Lisinopril,2019-01-12,110/70,180,name@hospital.org,Not provided
+James Taylor,Not recorded,Male,Not recorded,None,2019-03-25,120/80,160,name@hospital.org,Not provided
+James Taylor,70,Female,Not recorded,None,2020-01-15,120/80,200,Not provided,Not provided
+James Taylor,40,Other,Diabetes,Atorvastatin,2020-01-15,110/70,220,contact@domain.com,098-765-4321
+James Taylor,25,Male,Not recorded,None,2019-01-12,140/90,220,Not provided,098-765-4321
+James Taylor,40,Male,Heart Disease,Albuterol,2020-02-20,130/85,200,patient@example.com,098-765-4321
+James Taylor,60,Other,Asthma,Atorvastatin,2020-01-15,130/85,Not recorded,Not provided,555-555-5555
+James Taylor,60,Other,Hypertension,Albuterol,2020-01-15,110/70,180,patient@example.com,123-456-7890
+James Taylor,35,Female,Asthma,Atorvastatin,2019-03-25,110/70,220,name@hospital.org,555-555-5555
+James Taylor,70,Other,Asthma,Metformin,2019-03-25,Not recorded,Not recorded,patient@example.com,123-456-7890
+James Taylor,60,Male,Diabetes,Lisinopril,2019-03-25,130/85,200,Not provided,123-456-7890
+James Taylor,25,Other,Heart Disease,Atorvastatin,2020-02-20,120/80,160,patient@example.com,555-555-5555
+James Taylor,Not recorded,Female,Asthma,Atorvastatin,2019-01-12,130/85,160,contact@domain.com,Not provided
+James Taylor,40,Other,Diabetes,Albuterol,2019-01-12,Not recorded,160,name@hospital.org,123-456-7890
+James Taylor,70,Other,Not recorded,Metformin,2019-03-25,130/85,180,patient@example.com,123-456-7890
+James Taylor,35,Male,Hypertension,Albuterol,2020-01-15,110/70,200,Not provided,098-765-4321
+James Taylor,70,Other,Diabetes,Atorvastatin,2019-03-25,140/90,Not recorded,Not provided,098-765-4321
+James Taylor,Not recorded,Male,Not recorded,Metformin,2019-03-25,140/90,200,contact@domain.com,123-456-7890
+James Taylor,60,Other,Not recorded,Albuterol,2020-02-20,130/85,Not recorded,name@hospital.org,555-555-5555
+James Taylor,40,Male,Hypertension,Metformin,2019-01-12,130/85,200,contact@domain.com,555-555-5555
+James Taylor,70,Male,Hypertension,Metformin,2020-02-20,130/85,200,contact@domain.com,Not provided
+James Taylor,35,Female,Heart Disease,Atorvastatin,2018-04-05,120/80,180,name@hospital.org,123-456-7890
+James Taylor,60,Male,Asthma,None,2019-01-12,120/80,Not recorded,Not provided,098-765-4321
+James Taylor,Not recorded,Female,Not recorded,Lisinopril,2020-01-15,Not recorded,Not recorded,patient@example.com,Not provided
+James Taylor,60,Other,Heart Disease,None,2020-01-15,130/85,160,name@hospital.org,Not provided
+James Taylor,70,Other,Hypertension,Atorvastatin,2019-01-12,140/90,160,patient@example.com,098-765-4321
+James Taylor,60,Male,Diabetes,Atorvastatin,2019-03-25,140/90,200,contact@domain.com,098-765-4321
+James Taylor,Not recorded,Female,Heart Disease,Albuterol,2018-04-05,110/70,180,Not provided,Not provided
+James Taylor,25,Female,Not recorded,Albuterol,2020-01-15,140/90,160,Not provided,555-555-5555
+James Taylor,40,Female,Hypertension,Albuterol,2019-01-12,140/90,200,Not provided,Not provided
+James Taylor,25,Male,Diabetes,Lisinopril,2018-04-05,110/70,Not recorded,contact@domain.com,Not provided
+James Taylor,60,Female,Asthma,Lisinopril,2019-01-12,Not recorded,Not recorded,name@hospital.org,555-555-5555
+James Taylor,70,Female,Hypertension,Metformin,2019-03-25,110/70,200,patient@example.com,098-765-4321
+James Taylor,40,Other,Asthma,Albuterol,2019-03-25,140/90,200,contact@domain.com,555-555-5555
+James Taylor,35,Male,Diabetes,Lisinopril,2020-02-20,130/85,Not recorded,contact@domain.com,555-555-5555
+James Taylor,60,Other,Asthma,None,2019-03-25,140/90,220,Not provided,Not provided
+James Taylor,35,Other,Heart Disease,Atorvastatin,2020-01-15,140/90,160,name@hospital.org,Not provided
+James Taylor,25,Other,Hypertension,None,2020-02-20,Not recorded,180,contact@domain.com,Not provided
+James Taylor,25,Other,Diabetes,Albuterol,2019-03-25,130/85,180,Not provided,098-765-4321
+James Taylor,70,Female,Diabetes,Albuterol,2018-04-05,140/90,Not recorded,Not provided,Not provided
+James Taylor,40,Female,Diabetes,Lisinopril,2020-02-20,130/85,Not recorded,name@hospital.org,Not provided
+James Taylor,25,Other,Heart Disease,Metformin,2020-02-20,110/70,180,contact@domain.com,123-456-7890
+James Taylor,Not recorded,Male,Diabetes,Atorvastatin,2019-01-12,130/85,Not recorded,Not provided,123-456-7890
+James Taylor,70,Male,Heart Disease,Atorvastatin,2018-04-05,Not recorded,220,Not provided,Not provided
+James Taylor,Not recorded,Other,Not recorded,Lisinopril,2019-03-25,110/70,160,Not provided,123-456-7890
+James Taylor,35,Other,Hypertension,Atorvastatin,2018-04-05,140/90,220,Not provided,Not provided
+James Taylor,60,Male,Asthma,Albuterol,2020-01-15,130/85,160,name@hospital.org,555-555-5555
+James Taylor,35,Other,Not recorded,Lisinopril,2019-03-25,120/80,180,Not provided,555-555-5555
+James Taylor,60,Female,Diabetes,Metformin,2018-04-05,130/85,200,Not provided,Not provided
+James Taylor,35,Other,Diabetes,Lisinopril,2020-02-20,140/90,180,contact@domain.com,Not provided
+James Taylor,Not recorded,Other,Asthma,Metformin,2019-01-12,130/85,Not recorded,Not provided,Not provided
+James Taylor,Not recorded,Female,Not recorded,None,2019-01-12,110/70,160,contact@domain.com,123-456-7890
+James Taylor,25,Female,Asthma,Albuterol,2020-01-15,130/85,220,patient@example.com,Not provided
+James Taylor,Not recorded,Male,Heart Disease,Albuterol,2020-02-20,120/80,160,Not provided,555-555-5555
+James Taylor,40,Male,Not recorded,Atorvastatin,2019-03-25,Not recorded,180,Not provided,555-555-5555
+James Taylor,25,Female,Diabetes,None,2020-01-15,130/85,220,Not provided,123-456-7890
+James Taylor,40,Female,Heart Disease,Metformin,2018-04-05,110/70,Not recorded,name@hospital.org,555-555-5555
+James Taylor,35,Female,Diabetes,Lisinopril,2019-01-12,110/70,Not recorded,contact@domain.com,555-555-5555
+James Taylor,Not recorded,Female,Asthma,Albuterol,2018-04-05,130/85,180,contact@domain.com,555-555-5555
+James Taylor,40,Other,Not recorded,Atorvastatin,2019-03-25,130/85,220,Not provided,098-765-4321
+James Taylor,40,Male,Diabetes,Atorvastatin,2020-02-20,120/80,220,Not provided,123-456-7890
+Jane Smith,60,Female,Asthma,Albuterol,2020-02-20,120/80,200,Not provided,Not provided
+Jane Smith,70,Male,Heart Disease,None,2019-03-25,110/70,160,contact@domain.com,Not provided
+Jane Smith,Not recorded,Female,Diabetes,Metformin,2020-01-15,110/70,220,contact@domain.com,123-456-7890
+Jane Smith,40,Other,Hypertension,Metformin,2019-01-12,120/80,180,name@hospital.org,555-555-5555
+Jane Smith,40,Female,Asthma,Atorvastatin,2020-02-20,110/70,200,Not provided,555-555-5555
+Jane Smith,35,Female,Hypertension,Albuterol,2020-01-15,140/90,160,name@hospital.org,555-555-5555
+Jane Smith,35,Male,Asthma,Lisinopril,2018-04-05,130/85,200,Not provided,123-456-7890
+Jane Smith,Not recorded,Male,Asthma,Metformin,2019-03-25,Not recorded,180,Not provided,Not provided
+Jane Smith,60,Female,Diabetes,Atorvastatin,2020-02-20,120/80,220,patient@example.com,098-765-4321
+Jane Smith,25,Other,Heart Disease,Atorvastatin,2018-04-05,130/85,220,name@hospital.org,123-456-7890
+Jane Smith,35,Male,Not recorded,Albuterol,2020-02-20,110/70,160,Not provided,Not provided
+Jane Smith,Not recorded,Male,Not recorded,Metformin,2019-01-12,110/70,220,name@hospital.org,098-765-4321
+Jane Smith,35,Other,Heart Disease,Albuterol,2020-02-20,130/85,220,Not provided,123-456-7890
+Jane Smith,70,Male,Diabetes,Lisinopril,2019-03-25,110/70,220,name@hospital.org,555-555-5555
+Jane Smith,70,Male,Not recorded,Albuterol,2019-03-25,110/70,200,Not provided,098-765-4321
+Jane Smith,25,Other,Heart Disease,Lisinopril,2020-01-15,Not recorded,200,contact@domain.com,Not provided
+Jane Smith,Not recorded,Male,Diabetes,Atorvastatin,2019-03-25,140/90,200,name@hospital.org,123-456-7890
+Jane Smith,40,Male,Heart Disease,Metformin,2019-03-25,120/80,200,patient@example.com,098-765-4321
+Jane Smith,35,Female,Diabetes,Metformin,2018-04-05,Not recorded,160,Not provided,098-765-4321
+Jane Smith,Not recorded,Male,Asthma,Atorvastatin,2020-02-20,110/70,160,contact@domain.com,098-765-4321
+Jane Smith,25,Male,Hypertension,Lisinopril,2020-02-20,140/90,220,patient@example.com,098-765-4321
+Jane Smith,60,Female,Heart Disease,Atorvastatin,2020-02-20,Not recorded,180,name@hospital.org,098-765-4321
+Jane Smith,35,Female,Asthma,Lisinopril,2019-01-12,Not recorded,220,name@hospital.org,Not provided
+Jane Smith,70,Male,Hypertension,Albuterol,2019-03-25,130/85,160,Not provided,Not provided
+Jane Smith,25,Male,Asthma,Lisinopril,2019-03-25,110/70,220,name@hospital.org,Not provided
+Jane Smith,70,Female,Diabetes,Atorvastatin,2020-02-20,Not recorded,160,name@hospital.org,Not provided
+Jane Smith,25,Male,Not recorded,Albuterol,2018-04-05,140/90,Not recorded,Not provided,123-456-7890
+Jane Smith,40,Male,Heart Disease,Albuterol,2019-03-25,140/90,Not recorded,Not provided,Not provided
+Jane Smith,70,Female,Heart Disease,None,2019-03-25,140/90,Not recorded,Not provided,555-555-5555
+Jane Smith,Not recorded,Female,Hypertension,Metformin,2019-03-25,140/90,200,Not provided,Not provided
+Jane Smith,70,Other,Not recorded,Albuterol,2020-01-15,140/90,Not recorded,Not provided,555-555-5555
+Jane Smith,40,Female,Asthma,Lisinopril,2020-02-20,110/70,180,Not provided,Not provided
+Jane Smith,25,Male,Asthma,None,2019-03-25,120/80,200,name@hospital.org,Not provided
+Jane Smith,40,Male,Not recorded,Metformin,2018-04-05,130/85,Not recorded,Not provided,123-456-7890
+Jane Smith,25,Male,Asthma,Metformin,2020-02-20,110/70,200,contact@domain.com,Not provided
+Jane Smith,35,Male,Asthma,Metformin,2019-01-12,130/85,160,Not provided,555-555-5555
+Jane Smith,35,Other,Heart Disease,Atorvastatin,2020-02-20,110/70,220,name@hospital.org,123-456-7890
+Jane Smith,60,Other,Heart Disease,Metformin,2020-02-20,120/80,160,Not provided,098-765-4321
+Jane Smith,Not recorded,Other,Hypertension,None,2020-01-15,120/80,200,Not provided,Not provided
+Jane Smith,60,Other,Not recorded,Albuterol,2019-01-12,130/85,180,name@hospital.org,Not provided
+Jane Smith,Not recorded,Female,Diabetes,Albuterol,2020-02-20,130/85,180,contact@domain.com,098-765-4321
+Jane Smith,60,Male,Heart Disease,Atorvastatin,2018-04-05,110/70,200,contact@domain.com,Not provided
+Jane Smith,40,Male,Not recorded,None,2018-04-05,120/80,200,Not provided,Not provided
+Jane Smith,35,Female,Not recorded,None,2019-03-25,130/85,160,patient@example.com,Not provided
+Jane Smith,60,Male,Heart Disease,Albuterol,2019-01-12,140/90,200,Not provided,Not provided
+Jane Smith,70,Female,Not recorded,None,2019-01-12,110/70,220,name@hospital.org,098-765-4321
+Jane Smith,60,Female,Not recorded,Atorvastatin,2018-04-05,120/80,160,contact@domain.com,555-555-5555
+Jane Smith,60,Female,Not recorded,Albuterol,2018-04-05,140/90,200,Not provided,555-555-5555
+Jane Smith,35,Male,Asthma,Atorvastatin,2018-04-05,130/85,Not recorded,contact@domain.com,123-456-7890
+Jane Smith,Not recorded,Female,Asthma,Atorvastatin,2019-01-12,140/90,220,name@hospital.org,123-456-7890
+Jane Smith,70,Female,Heart Disease,Metformin,2019-03-25,110/70,180,Not provided,555-555-5555
+Jane Smith,25,Other,Hypertension,Albuterol,2018-04-05,110/70,Not recorded,Not provided,Not provided
+Jane Smith,25,Male,Asthma,Albuterol,2019-03-25,130/85,Not recorded,name@hospital.org,123-456-7890
+Jane Smith,Not recorded,Female,Not recorded,Lisinopril,2019-03-25,120/80,160,contact@domain.com,Not provided
+Jane Smith,70,Other,Hypertension,Metformin,2019-03-25,Not recorded,200,Not provided,Not provided
+Jane Smith,60,Female,Not recorded,Lisinopril,2019-01-12,140/90,200,contact@domain.com,098-765-4321
+Jane Smith,70,Other,Asthma,Albuterol,2019-03-25,120/80,160,Not provided,Not provided
+Jane Smith,25,Other,Hypertension,None,2019-01-12,110/70,Not recorded,patient@example.com,098-765-4321
+Jane Smith,25,Male,Diabetes,None,2019-01-12,110/70,Not recorded,Not provided,098-765-4321
+Jane Smith,40,Male,Heart Disease,Lisinopril,2020-02-20,130/85,200,Not provided,Not provided
+Jane Smith,35,Other,Hypertension,Albuterol,2019-01-12,Not recorded,200,name@hospital.org,123-456-7890
+Jane Smith,35,Male,Heart Disease,Lisinopril,2019-03-25,120/80,180,patient@example.com,123-456-7890
+Jane Smith,40,Other,Diabetes,Lisinopril,2019-03-25,110/70,220,Not provided,Not provided
+Jane Smith,35,Female,Hypertension,Metformin,2019-01-12,110/70,220,contact@domain.com,555-555-5555
+Jane Smith,40,Male,Hypertension,Atorvastatin,2019-03-25,140/90,200,name@hospital.org,Not provided
+Jane Smith,70,Male,Hypertension,Atorvastatin,2020-02-20,Not recorded,160,Not provided,098-765-4321
+Jane Smith,Not recorded,Female,Hypertension,Lisinopril,2020-02-20,140/90,200,Not provided,Not provided
+Jane Smith,70,Female,Hypertension,None,2018-04-05,120/80,200,Not provided,123-456-7890
+Jane Smith,60,Other,Heart Disease,None,2019-03-25,110/70,200,Not provided,098-765-4321
+Jane Smith,70,Other,Diabetes,None,2018-04-05,140/90,160,contact@domain.com,Not provided
+Jane Smith,35,Female,Heart Disease,Atorvastatin,2019-01-12,110/70,160,name@hospital.org,Not provided
+Jane Smith,40,Other,Diabetes,Atorvastatin,2019-01-12,120/80,220,Not provided,Not provided
+Jane Smith,40,Female,Asthma,Albuterol,2019-01-12,130/85,200,patient@example.com,Not provided
+Jane Smith,40,Female,Diabetes,Metformin,2020-01-15,Not recorded,Not recorded,Not provided,Not provided
+John Doe,25,Male,Asthma,Lisinopril,2020-01-15,140/90,200,contact@domain.com,098-765-4321
+John Doe,40,Male,Hypertension,Atorvastatin,2020-02-20,120/80,200,contact@domain.com,Not provided
+John Doe,35,Other,Asthma,Metformin,2020-02-20,130/85,180,contact@domain.com,Not provided
+John Doe,25,Female,Hypertension,Metformin,2019-01-12,Not recorded,180,Not provided,098-765-4321
+John Doe,60,Male,Heart Disease,Lisinopril,2018-04-05,Not recorded,180,contact@domain.com,Not provided
+John Doe,70,Other,Not recorded,Albuterol,2018-04-05,120/80,220,Not provided,555-555-5555
+John Doe,70,Female,Asthma,Lisinopril,2019-03-25,Not recorded,220,contact@domain.com,098-765-4321
+John Doe,70,Male,Diabetes,None,2020-01-15,130/85,Not recorded,Not provided,Not provided
+John Doe,70,Other,Heart Disease,Atorvastatin,2019-01-12,130/85,Not recorded,contact@domain.com,555-555-5555
+John Doe,60,Male,Asthma,Albuterol,2020-01-15,120/80,220,contact@domain.com,098-765-4321
+John Doe,40,Male,Heart Disease,Lisinopril,2019-03-25,Not recorded,Not recorded,patient@example.com,123-456-7890
+John Doe,Not recorded,Female,Not recorded,Metformin,2020-01-15,120/80,180,contact@domain.com,Not provided
+John Doe,60,Male,Heart Disease,Atorvastatin,2019-01-12,Not recorded,160,Not provided,555-555-5555
+John Doe,Not recorded,Male,Hypertension,None,2019-03-25,Not recorded,220,name@hospital.org,123-456-7890
+John Doe,35,Female,Asthma,Metformin,2020-01-15,120/80,160,patient@example.com,123-456-7890
+John Doe,40,Male,Not recorded,Lisinopril,2019-03-25,130/85,180,name@hospital.org,555-555-5555
+John Doe,60,Other,Heart Disease,Lisinopril,2019-03-25,140/90,200,Not provided,123-456-7890
+John Doe,70,Male,Asthma,Albuterol,2018-04-05,Not recorded,200,name@hospital.org,123-456-7890
+John Doe,40,Other,Asthma,Metformin,2020-02-20,120/80,220,contact@domain.com,123-456-7890
+John Doe,60,Female,Asthma,Atorvastatin,2018-04-05,140/90,Not recorded,name@hospital.org,098-765-4321
+John Doe,Not recorded,Male,Heart Disease,Lisinopril,2019-01-12,140/90,180,contact@domain.com,555-555-5555
+John Doe,25,Other,Diabetes,Metformin,2020-02-20,130/85,180,Not provided,098-765-4321
+John Doe,25,Other,Asthma,Atorvastatin,2019-01-12,120/80,160,patient@example.com,Not provided
+John Doe,70,Female,Heart Disease,None,2020-02-20,Not recorded,180,Not provided,Not provided
+John Doe,25,Other,Not recorded,Albuterol,2020-02-20,110/70,Not recorded,contact@domain.com,Not provided
+John Doe,25,Female,Diabetes,Lisinopril,2018-04-05,110/70,Not recorded,name@hospital.org,Not provided
+John Doe,35,Female,Heart Disease,Metformin,2020-02-20,Not recorded,220,Not provided,098-765-4321
+John Doe,Not recorded,Other,Not recorded,None,2020-01-15,140/90,160,patient@example.com,Not provided
+John Doe,40,Other,Hypertension,Lisinopril,2018-04-05,140/90,180,contact@domain.com,Not provided
+John Doe,35,Female,Not recorded,Lisinopril,2020-02-20,130/85,200,Not provided,Not provided
+John Doe,70,Other,Diabetes,Metformin,2019-01-12,140/90,180,Not provided,123-456-7890
+John Doe,60,Female,Asthma,Lisinopril,2020-01-15,130/85,Not recorded,contact@domain.com,Not provided
+John Doe,Not recorded,Male,Hypertension,Metformin,2019-03-25,120/80,Not recorded,Not provided,098-765-4321
+John Doe,35,Other,Hypertension,Metformin,2020-01-15,130/85,180,name@hospital.org,123-456-7890
+John Doe,25,Male,Heart Disease,Lisinopril,2018-04-05,130/85,Not recorded,contact@domain.com,555-555-5555
+John Doe,25,Male,Not recorded,Lisinopril,2019-01-12,Not recorded,180,patient@example.com,Not provided
+John Doe,40,Male,Diabetes,Atorvastatin,2019-03-25,120/80,180,Not provided,098-765-4321
+John Doe,25,Other,Diabetes,Lisinopril,2019-03-25,130/85,220,patient@example.com,098-765-4321
+John Doe,35,Other,Not recorded,None,2020-01-15,120/80,220,Not provided,555-555-5555
+John Doe,40,Male,Diabetes,Metformin,2019-01-12,120/80,180,patient@example.com,Not provided
+John Doe,Not recorded,Other,Heart Disease,None,2019-01-12,120/80,Not recorded,Not provided,555-555-5555
+John Doe,25,Male,Hypertension,Albuterol,2019-01-12,Not recorded,200,name@hospital.org,Not provided
+John Doe,35,Female,Hypertension,None,2018-04-05,140/90,180,contact@domain.com,Not provided
+John Doe,Not recorded,Female,Not recorded,Albuterol,2019-03-25,140/90,Not recorded,Not provided,Not provided
+John Doe,40,Male,Not recorded,None,2020-02-20,110/70,Not recorded,Not provided,Not provided
+John Doe,35,Female,Not recorded,None,2019-03-25,140/90,160,name@hospital.org,Not provided
+John Doe,60,Female,Not recorded,Metformin,2018-04-05,120/80,220,contact@domain.com,555-555-5555
+John Doe,60,Female,Diabetes,None,2018-04-05,130/85,Not recorded,name@hospital.org,123-456-7890
+John Doe,25,Male,Diabetes,None,2018-04-05,130/85,200,patient@example.com,098-765-4321
+John Doe,70,Other,Hypertension,Albuterol,2019-03-25,Not recorded,Not recorded,name@hospital.org,555-555-5555
+John Doe,60,Other,Heart Disease,Atorvastatin,2020-02-20,130/85,200,patient@example.com,123-456-7890
+John Doe,70,Male,Hypertension,None,2020-02-20,120/80,200,contact@domain.com,098-765-4321
+John Doe,Not recorded,Female,Not recorded,None,2019-03-25,120/80,180,patient@example.com,123-456-7890
+John Doe,70,Other,Heart Disease,None,2020-02-20,110/70,Not recorded,patient@example.com,Not provided
+John Doe,60,Female,Not recorded,Lisinopril,2018-04-05,110/70,180,patient@example.com,555-555-5555
+John Doe,40,Male,Asthma,Metformin,2020-01-15,110/70,180,Not provided,123-456-7890
+John Doe,35,Male,Not recorded,None,2020-02-20,120/80,160,patient@example.com,123-456-7890
+John Doe,70,Male,Asthma,Atorvastatin,2018-04-05,120/80,180,Not provided,123-456-7890
+John Doe,Not recorded,Male,Not recorded,None,2020-01-15,Not recorded,160,Not provided,123-456-7890
+John Doe,35,Male,Not recorded,Lisinopril,2020-02-20,Not recorded,220,Not provided,098-765-4321
+John Doe,60,Male,Heart Disease,Albuterol,2019-01-12,120/80,220,contact@domain.com,Not provided
+John Doe,40,Male,Hypertension,None,2019-01-12,130/85,200,name@hospital.org,123-456-7890
+John Doe,25,Other,Not recorded,None,2019-01-12,130/85,Not recorded,name@hospital.org,123-456-7890
+John Doe,35,Other,Asthma,None,2019-01-12,140/90,Not recorded,Not provided,Not provided
+John Doe,60,Male,Hypertension,Albuterol,2019-03-25,Not recorded,200,Not provided,Not provided
+John Doe,40,Other,Hypertension,Albuterol,2018-04-05,110/70,Not recorded,name@hospital.org,555-555-5555
+John Doe,35,Male,Asthma,Lisinopril,2019-01-12,140/90,200,name@hospital.org,Not provided
+John Doe,70,Female,Asthma,Atorvastatin,2018-04-05,110/70,220,Not provided,098-765-4321
+John Doe,Not recorded,Female,Hypertension,Albuterol,2019-03-25,120/80,160,Not provided,123-456-7890
+John Doe,40,Male,Not recorded,Atorvastatin,2020-01-15,110/70,Not recorded,contact@domain.com,555-555-5555
+John Doe,Not recorded,Other,Not recorded,Albuterol,2020-01-15,130/85,Not recorded,name@hospital.org,098-765-4321
+John Doe,35,Female,Diabetes,Atorvastatin,2019-03-25,140/90,200,name@hospital.org,123-456-7890
+John Doe,Not recorded,Other,Diabetes,Lisinopril,2020-01-15,130/85,Not recorded,patient@example.com,Not provided
+John Doe,Not recorded,Female,Diabetes,Atorvastatin,2019-03-25,120/80,Not recorded,contact@domain.com,123-456-7890
+John Doe,35,Female,Heart Disease,None,2020-01-15,130/85,220,Not provided,555-555-5555
+John Doe,25,Other,Diabetes,Albuterol,2019-01-12,120/80,180,contact@domain.com,Not provided
+John Doe,Not recorded,Female,Not recorded,Lisinopril,2020-02-20,130/85,180,Not provided,Not provided
+John Doe,35,Male,Hypertension,Atorvastatin,2020-01-15,Not recorded,180,Not provided,555-555-5555
+John Doe,25,Other,Heart Disease,None,2019-01-12,130/85,160,patient@example.com,123-456-7890
+John Doe,40,Male,Asthma,Lisinopril,2019-03-25,140/90,160,name@hospital.org,123-456-7890
+John Doe,25,Other,Asthma,None,2020-02-20,130/85,160,Not provided,123-456-7890
+John Doe,60,Female,Hypertension,Atorvastatin,2018-04-05,110/70,Not recorded,Not provided,555-555-5555
+John Doe,40,Male,Asthma,Albuterol,2018-04-05,140/90,220,Not provided,Not provided
+John Doe,25,Male,Asthma,None,2020-01-15,120/80,Not recorded,patient@example.com,098-765-4321
+John Doe,Not recorded,Female,Asthma,Lisinopril,2020-02-20,140/90,180,Not provided,Not provided
+John Doe,70,Male,Diabetes,Lisinopril,2020-02-20,110/70,180,patient@example.com,098-765-4321
+John Doe,40,Female,Not recorded,Lisinopril,2019-03-25,110/70,180,Not provided,123-456-7890
+John Doe,70,Female,Asthma,Albuterol,2020-02-20,110/70,160,contact@domain.com,098-765-4321
+John Doe,25,Male,Hypertension,Atorvastatin,2020-01-15,Not recorded,220,Not provided,Not provided
+John Doe,40,Male,Not recorded,Metformin,2019-01-12,140/90,Not recorded,patient@example.com,098-765-4321
+John Doe,25,Male,Diabetes,Lisinopril,2019-01-12,130/85,200,Not provided,123-456-7890
+John Doe,70,Male,Hypertension,Metformin,2018-04-05,110/70,220,Not provided,555-555-5555
+John Doe,25,Female,Not recorded,Atorvastatin,2020-02-20,Not recorded,200,contact@domain.com,098-765-4321
+John Doe,70,Male,Diabetes,Atorvastatin,2020-01-15,140/90,180,contact@domain.com,123-456-7890
+John Doe,70,Male,Asthma,None,2020-01-15,140/90,200,name@hospital.org,123-456-7890
+John Doe,70,Other,Heart Disease,Albuterol,2020-02-20,120/80,160,Not provided,555-555-5555
+John Doe,Not recorded,Male,Heart Disease,None,2019-01-12,Not recorded,180,contact@domain.com,098-765-4321
+John Doe,60,Other,Hypertension,None,2020-02-20,Not recorded,220,name@hospital.org,555-555-5555
+John Doe,Not recorded,Other,Asthma,Lisinopril,2019-01-12,120/80,Not recorded,Not provided,123-456-7890
+John Doe,60,Male,Heart Disease,None,2018-04-05,130/85,Not recorded,patient@example.com,098-765-4321
+John Doe,70,Other,Asthma,Atorvastatin,2020-02-20,120/80,180,patient@example.com,Not provided
+John Doe,25,Female,Heart Disease,Atorvastatin,2020-02-20,110/70,180,contact@domain.com,Not provided
+John Doe,35,Other,Not recorded,Atorvastatin,2019-03-25,140/90,220,contact@domain.com,123-456-7890
+John Doe,25,Male,Not recorded,Albuterol,2020-02-20,130/85,180,Not provided,Not provided
+Laura Martinez,35,Other,Asthma,Metformin,2019-01-12,110/70,160,contact@domain.com,Not provided
+Laura Martinez,60,Other,Heart Disease,None,2020-01-15,140/90,180,name@hospital.org,Not provided
+Laura Martinez,Not recorded,Male,Not recorded,Atorvastatin,2020-02-20,130/85,200,name@hospital.org,Not provided
+Laura Martinez,40,Male,Diabetes,Albuterol,2019-03-25,140/90,180,Not provided,123-456-7890
+Laura Martinez,70,Female,Asthma,Metformin,2019-03-25,130/85,160,contact@domain.com,098-765-4321
+Laura Martinez,40,Male,Heart Disease,Metformin,2019-01-12,130/85,160,patient@example.com,Not provided
+Laura Martinez,25,Other,Hypertension,Metformin,2019-03-25,130/85,220,Not provided,123-456-7890
+Laura Martinez,60,Other,Diabetes,Metformin,2020-01-15,130/85,220,Not provided,555-555-5555
+Laura Martinez,40,Female,Asthma,Albuterol,2019-01-12,140/90,200,contact@domain.com,Not provided
+Laura Martinez,25,Other,Diabetes,Metformin,2019-01-12,130/85,Not recorded,patient@example.com,Not provided
+Laura Martinez,Not recorded,Male,Heart Disease,Albuterol,2020-01-15,110/70,180,contact@domain.com,123-456-7890
+Laura Martinez,25,Female,Heart Disease,Metformin,2019-03-25,Not recorded,Not recorded,Not provided,Not provided
+Laura Martinez,25,Male,Hypertension,Atorvastatin,2019-03-25,130/85,160,patient@example.com,Not provided
+Laura Martinez,35,Other,Heart Disease,Atorvastatin,2018-04-05,130/85,220,patient@example.com,Not provided
+Laura Martinez,40,Other,Hypertension,Metformin,2020-02-20,140/90,200,patient@example.com,555-555-5555
+Laura Martinez,40,Other,Not recorded,Atorvastatin,2019-01-12,120/80,Not recorded,contact@domain.com,Not provided
+Laura Martinez,25,Male,Asthma,Atorvastatin,2020-01-15,Not recorded,220,name@hospital.org,Not provided
+Laura Martinez,35,Female,Asthma,Atorvastatin,2019-03-25,120/80,180,name@hospital.org,Not provided
+Laura Martinez,40,Other,Asthma,Metformin,2019-01-12,130/85,180,Not provided,555-555-5555
+Laura Martinez,25,Female,Diabetes,Lisinopril,2020-01-15,130/85,200,patient@example.com,123-456-7890
+Laura Martinez,25,Female,Asthma,Metformin,2019-01-12,110/70,160,patient@example.com,098-765-4321
+Laura Martinez,70,Other,Heart Disease,Albuterol,2020-02-20,140/90,200,Not provided,098-765-4321
+Laura Martinez,60,Female,Diabetes,Albuterol,2019-01-12,120/80,220,contact@domain.com,Not provided
+Laura Martinez,70,Other,Diabetes,Metformin,2019-03-25,110/70,200,Not provided,123-456-7890
+Laura Martinez,60,Female,Diabetes,Metformin,2018-04-05,120/80,Not recorded,patient@example.com,098-765-4321
+Laura Martinez,70,Female,Not recorded,None,2019-03-25,Not recorded,180,contact@domain.com,Not provided
+Laura Martinez,70,Female,Not recorded,Metformin,2019-01-12,130/85,Not recorded,Not provided,098-765-4321
+Laura Martinez,Not recorded,Female,Asthma,Lisinopril,2020-01-15,120/80,220,name@hospital.org,Not provided
+Laura Martinez,25,Other,Diabetes,Atorvastatin,2019-01-12,140/90,180,patient@example.com,Not provided
+Laura Martinez,Not recorded,Male,Diabetes,None,2020-02-20,120/80,Not recorded,contact@domain.com,098-765-4321
+Laura Martinez,Not recorded,Other,Diabetes,None,2020-01-15,140/90,160,Not provided,555-555-5555
+Laura Martinez,Not recorded,Male,Hypertension,Metformin,2020-02-20,140/90,220,Not provided,123-456-7890
+Laura Martinez,40,Female,Asthma,Metformin,2019-03-25,140/90,220,Not provided,Not provided
+Laura Martinez,Not recorded,Female,Hypertension,Metformin,2019-01-12,Not recorded,180,contact@domain.com,Not provided
+Laura Martinez,25,Other,Asthma,Atorvastatin,2019-01-12,110/70,Not recorded,contact@domain.com,Not provided
+Laura Martinez,Not recorded,Female,Asthma,Atorvastatin,2019-01-12,120/80,220,name@hospital.org,098-765-4321
+Laura Martinez,40,Other,Heart Disease,Lisinopril,2019-03-25,110/70,180,Not provided,Not provided
+Laura Martinez,60,Male,Diabetes,Metformin,2019-03-25,120/80,180,Not provided,098-765-4321
+Laura Martinez,40,Female,Asthma,None,2018-04-05,110/70,160,Not provided,555-555-5555
+Laura Martinez,Not recorded,Male,Asthma,None,2019-01-12,130/85,160,name@hospital.org,555-555-5555
+Laura Martinez,60,Other,Not recorded,Lisinopril,2019-01-12,110/70,200,contact@domain.com,555-555-5555
+Laura Martinez,40,Male,Not recorded,Metformin,2018-04-05,Not recorded,Not recorded,Not provided,123-456-7890
+Laura Martinez,25,Other,Not recorded,None,2018-04-05,130/85,160,contact@domain.com,098-765-4321
+Laura Martinez,70,Female,Diabetes,Metformin,2019-01-12,140/90,Not recorded,Not provided,098-765-4321
+Laura Martinez,60,Female,Not recorded,None,2018-04-05,120/80,220,contact@domain.com,Not provided
+Laura Martinez,35,Other,Not recorded,Lisinopril,2020-02-20,140/90,Not recorded,Not provided,123-456-7890
+Laura Martinez,40,Female,Heart Disease,Metformin,2020-01-15,140/90,Not recorded,contact@domain.com,123-456-7890
+Laura Martinez,25,Male,Heart Disease,Atorvastatin,2018-04-05,140/90,180,contact@domain.com,555-555-5555
+Laura Martinez,35,Female,Diabetes,Metformin,2019-01-12,130/85,160,name@hospital.org,098-765-4321
+Laura Martinez,35,Male,Hypertension,None,2018-04-05,130/85,180,patient@example.com,123-456-7890
+Laura Martinez,35,Male,Asthma,Lisinopril,2019-01-12,Not recorded,Not recorded,contact@domain.com,Not provided
+Laura Martinez,25,Other,Diabetes,Lisinopril,2019-01-12,Not recorded,160,Not provided,555-555-5555
+Laura Martinez,35,Female,Hypertension,Metformin,2019-03-25,110/70,160,name@hospital.org,Not provided
+Laura Martinez,40,Other,Not recorded,Albuterol,2019-03-25,140/90,200,contact@domain.com,098-765-4321
+Laura Martinez,60,Female,Heart Disease,Metformin,2019-03-25,140/90,160,patient@example.com,123-456-7890
+Laura Martinez,35,Female,Heart Disease,Lisinopril,2018-04-05,130/85,Not recorded,Not provided,Not provided
+Laura Martinez,Not recorded,Other,Not recorded,None,2019-03-25,130/85,220,Not provided,Not provided
+Laura Martinez,60,Other,Asthma,Lisinopril,2020-02-20,140/90,200,Not provided,555-555-5555
+Laura Martinez,35,Other,Not recorded,Metformin,2020-01-15,120/80,180,name@hospital.org,123-456-7890
+Laura Martinez,25,Female,Heart Disease,Atorvastatin,2019-03-25,120/80,Not recorded,contact@domain.com,098-765-4321
+Laura Martinez,60,Female,Diabetes,Lisinopril,2019-01-12,Not recorded,Not recorded,patient@example.com,123-456-7890
+Laura Martinez,25,Male,Diabetes,Lisinopril,2019-01-12,120/80,Not recorded,name@hospital.org,Not provided
+Laura Martinez,25,Other,Not recorded,Atorvastatin,2020-01-15,130/85,Not recorded,Not provided,Not provided
+Laura Martinez,40,Other,Diabetes,Metformin,2018-04-05,Not recorded,Not recorded,name@hospital.org,Not provided
+Laura Martinez,35,Female,Asthma,Lisinopril,2019-01-12,130/85,Not recorded,patient@example.com,123-456-7890
+Laura Martinez,25,Other,Diabetes,None,2020-01-15,130/85,180,name@hospital.org,555-555-5555
+Laura Martinez,Not recorded,Other,Heart Disease,None,2018-04-05,110/70,220,patient@example.com,123-456-7890
+Laura Martinez,35,Female,Heart Disease,Metformin,2020-02-20,120/80,Not recorded,Not provided,555-555-5555
+Laura Martinez,Not recorded,Male,Hypertension,None,2019-01-12,Not recorded,Not recorded,Not provided,123-456-7890
+Laura Martinez,70,Female,Heart Disease,Albuterol,2019-01-12,Not recorded,Not recorded,Not provided,Not provided
+Laura Martinez,60,Other,Hypertension,Lisinopril,2020-01-15,140/90,160,Not provided,Not provided
+Laura Martinez,70,Other,Asthma,Metformin,2020-01-15,140/90,160,Not provided,098-765-4321
+Laura Martinez,35,Male,Diabetes,Metformin,2020-02-20,110/70,160,name@hospital.org,123-456-7890
+Laura Martinez,40,Male,Not recorded,Albuterol,2020-01-15,140/90,220,contact@domain.com,Not provided
+Laura Martinez,40,Other,Heart Disease,Metformin,2018-04-05,120/80,180,patient@example.com,Not provided
+Laura Martinez,60,Male,Diabetes,Albuterol,2019-01-12,Not recorded,160,name@hospital.org,123-456-7890
+Laura Martinez,70,Male,Asthma,Metformin,2020-01-15,130/85,220,contact@domain.com,555-555-5555
+Laura Martinez,40,Male,Asthma,Atorvastatin,2018-04-05,130/85,220,contact@domain.com,555-555-5555
+Laura Martinez,35,Female,Asthma,Albuterol,2019-03-25,130/85,220,name@hospital.org,123-456-7890
+Laura Martinez,40,Other,Heart Disease,None,2019-03-25,Not recorded,220,patient@example.com,Not provided
+Laura Martinez,70,Female,Not recorded,Albuterol,2019-01-12,110/70,160,Not provided,555-555-5555
+Laura Martinez,60,Male,Hypertension,Atorvastatin,2020-01-15,110/70,160,contact@domain.com,123-456-7890
+Laura Martinez,60,Male,Hypertension,Albuterol,2018-04-05,140/90,Not recorded,contact@domain.com,098-765-4321
+Laura Martinez,60,Male,Heart Disease,Atorvastatin,2020-01-15,120/80,180,patient@example.com,Not provided
+Laura Martinez,70,Female,Diabetes,Atorvastatin,2019-01-12,120/80,160,contact@domain.com,098-765-4321
+Laura Martinez,70,Female,Asthma,Lisinopril,2020-01-15,Not recorded,Not recorded,contact@domain.com,555-555-5555
+Laura Martinez,60,Other,Hypertension,None,2018-04-05,120/80,160,patient@example.com,123-456-7890
+Laura Martinez,40,Male,Heart Disease,Albuterol,2020-01-15,130/85,180,Not provided,123-456-7890
+Laura Martinez,35,Female,Diabetes,Lisinopril,2020-01-15,110/70,220,name@hospital.org,Not provided
+Mary Clark,Not recorded,Male,Hypertension,Metformin,2019-03-25,140/90,180,Not provided,Not provided
+Mary Clark,70,Male,Asthma,None,2019-01-12,130/85,220,Not provided,555-555-5555
+Mary Clark,70,Male,Heart Disease,Metformin,2020-02-20,130/85,160,name@hospital.org,Not provided
+Mary Clark,25,Other,Heart Disease,Metformin,2020-01-15,110/70,180,name@hospital.org,098-765-4321
+Mary Clark,Not recorded,Other,Diabetes,Albuterol,2019-01-12,Not recorded,200,Not provided,555-555-5555
+Mary Clark,35,Male,Asthma,Lisinopril,2019-01-12,110/70,160,Not provided,098-765-4321
+Mary Clark,70,Other,Hypertension,Lisinopril,2020-02-20,110/70,180,patient@example.com,Not provided
+Mary Clark,25,Female,Not recorded,Metformin,2020-01-15,140/90,Not recorded,name@hospital.org,123-456-7890
+Mary Clark,25,Male,Heart Disease,Albuterol,2019-03-25,140/90,220,name@hospital.org,123-456-7890
+Mary Clark,60,Other,Diabetes,Albuterol,2019-01-12,Not recorded,180,contact@domain.com,098-765-4321
+Mary Clark,60,Male,Diabetes,None,2020-02-20,Not recorded,160,patient@example.com,123-456-7890
+Mary Clark,40,Other,Diabetes,Lisinopril,2020-02-20,Not recorded,180,contact@domain.com,555-555-5555
+Mary Clark,40,Female,Heart Disease,Atorvastatin,2019-01-12,130/85,Not recorded,name@hospital.org,Not provided
+Mary Clark,Not recorded,Female,Not recorded,Lisinopril,2019-03-25,Not recorded,160,Not provided,555-555-5555
+Mary Clark,35,Other,Diabetes,Metformin,2020-02-20,130/85,220,contact@domain.com,123-456-7890
+Mary Clark,70,Male,Not recorded,None,2020-02-20,Not recorded,220,Not provided,Not provided
+Mary Clark,Not recorded,Male,Not recorded,Lisinopril,2018-04-05,Not recorded,160,patient@example.com,123-456-7890
+Mary Clark,40,Female,Not recorded,Lisinopril,2018-04-05,130/85,200,name@hospital.org,Not provided
+Mary Clark,70,Male,Diabetes,Lisinopril,2019-01-12,140/90,220,Not provided,555-555-5555
+Mary Clark,60,Other,Diabetes,Metformin,2020-02-20,140/90,Not recorded,Not provided,555-555-5555
+Mary Clark,40,Male,Not recorded,Atorvastatin,2019-03-25,140/90,180,name@hospital.org,Not provided
+Mary Clark,35,Male,Diabetes,Metformin,2019-03-25,130/85,Not recorded,name@hospital.org,Not provided
+Mary Clark,60,Female,Not recorded,None,2019-01-12,130/85,Not recorded,Not provided,098-765-4321
+Mary Clark,40,Female,Not recorded,None,2018-04-05,Not recorded,200,Not provided,098-765-4321
+Mary Clark,60,Female,Asthma,Albuterol,2019-01-12,120/80,220,patient@example.com,123-456-7890
+Mary Clark,70,Female,Heart Disease,None,2019-01-12,120/80,200,name@hospital.org,Not provided
+Mary Clark,25,Female,Hypertension,None,2018-04-05,140/90,160,name@hospital.org,123-456-7890
+Mary Clark,40,Other,Not recorded,None,2020-02-20,120/80,Not recorded,patient@example.com,098-765-4321
+Mary Clark,70,Other,Asthma,Atorvastatin,2020-02-20,120/80,200,contact@domain.com,555-555-5555
+Mary Clark,40,Other,Asthma,Atorvastatin,2018-04-05,130/85,160,Not provided,123-456-7890
+Mary Clark,70,Male,Diabetes,Albuterol,2020-02-20,130/85,180,patient@example.com,555-555-5555
+Mary Clark,35,Female,Asthma,None,2019-01-12,120/80,160,patient@example.com,Not provided
+Mary Clark,40,Other,Not recorded,Albuterol,2020-02-20,140/90,200,contact@domain.com,098-765-4321
+Mary Clark,70,Male,Not recorded,Metformin,2019-01-12,120/80,200,Not provided,098-765-4321
+Mary Clark,70,Female,Asthma,None,2020-02-20,110/70,180,patient@example.com,Not provided
+Mary Clark,60,Other,Heart Disease,Metformin,2018-04-05,120/80,180,name@hospital.org,098-765-4321
+Mary Clark,40,Other,Hypertension,Lisinopril,2019-01-12,120/80,220,name@hospital.org,123-456-7890
+Mary Clark,70,Male,Heart Disease,None,2020-02-20,120/80,200,name@hospital.org,Not provided
+Mary Clark,25,Female,Asthma,None,2020-02-20,110/70,180,patient@example.com,Not provided
+Mary Clark,25,Male,Heart Disease,Lisinopril,2018-04-05,Not recorded,180,patient@example.com,Not provided
+Mary Clark,40,Other,Asthma,Lisinopril,2018-04-05,140/90,220,Not provided,123-456-7890
+Mary Clark,70,Male,Not recorded,Albuterol,2019-03-25,130/85,160,Not provided,Not provided
+Mary Clark,25,Male,Heart Disease,Metformin,2018-04-05,140/90,160,name@hospital.org,Not provided
+Mary Clark,60,Other,Not recorded,None,2020-02-20,110/70,220,Not provided,Not provided
+Mary Clark,60,Male,Diabetes,Lisinopril,2020-01-15,120/80,160,Not provided,098-765-4321
+Mary Clark,Not recorded,Female,Asthma,Atorvastatin,2020-01-15,110/70,160,name@hospital.org,098-765-4321
+Mary Clark,25,Female,Asthma,Metformin,2020-02-20,140/90,180,patient@example.com,123-456-7890
+Mary Clark,70,Male,Heart Disease,Atorvastatin,2020-02-20,130/85,200,Not provided,098-765-4321
+Mary Clark,25,Other,Hypertension,Lisinopril,2020-01-15,140/90,Not recorded,Not provided,555-555-5555
+Mary Clark,25,Other,Asthma,Albuterol,2020-02-20,Not recorded,200,patient@example.com,123-456-7890
+Mary Clark,35,Female,Diabetes,Metformin,2019-01-12,Not recorded,Not recorded,Not provided,098-765-4321
+Mary Clark,70,Female,Heart Disease,Lisinopril,2019-01-12,140/90,200,Not provided,Not provided
+Mary Clark,60,Male,Hypertension,Albuterol,2019-01-12,Not recorded,160,patient@example.com,555-555-5555
+Mary Clark,40,Other,Diabetes,Albuterol,2019-01-12,140/90,180,Not provided,555-555-5555
+Mary Clark,60,Other,Heart Disease,Lisinopril,2018-04-05,120/80,Not recorded,contact@domain.com,123-456-7890
+Mary Clark,25,Female,Heart Disease,Metformin,2019-03-25,140/90,160,Not provided,123-456-7890
+Mary Clark,35,Female,Heart Disease,Atorvastatin,2019-03-25,130/85,200,contact@domain.com,555-555-5555
+Mary Clark,60,Male,Not recorded,Atorvastatin,2019-03-25,140/90,200,contact@domain.com,Not provided
+Mary Clark,40,Female,Heart Disease,Albuterol,2019-01-12,110/70,Not recorded,Not provided,123-456-7890
+Mary Clark,70,Male,Diabetes,None,2020-01-15,130/85,200,contact@domain.com,098-765-4321
+Mary Clark,60,Other,Not recorded,Atorvastatin,2018-04-05,Not recorded,200,Not provided,098-765-4321
+Mary Clark,Not recorded,Male,Not recorded,None,2020-02-20,120/80,160,name@hospital.org,123-456-7890
+Mary Clark,Not recorded,Male,Diabetes,Atorvastatin,2019-01-12,140/90,220,Not provided,098-765-4321
+Mary Clark,35,Female,Heart Disease,None,2020-01-15,120/80,200,name@hospital.org,Not provided
+Mary Clark,Not recorded,Male,Diabetes,Lisinopril,2020-02-20,140/90,160,name@hospital.org,123-456-7890
+Mary Clark,35,Male,Heart Disease,Metformin,2018-04-05,110/70,Not recorded,Not provided,Not provided
+Mary Clark,35,Female,Diabetes,Albuterol,2020-02-20,140/90,160,contact@domain.com,555-555-5555
+Mary Clark,25,Male,Not recorded,Atorvastatin,2020-01-15,130/85,180,Not provided,Not provided
+Mary Clark,40,Female,Hypertension,Albuterol,2019-03-25,140/90,180,Not provided,Not provided
+Mary Clark,Not recorded,Other,Diabetes,Metformin,2020-02-20,120/80,200,Not provided,555-555-5555
+Mary Clark,40,Other,Heart Disease,Albuterol,2018-04-05,140/90,180,contact@domain.com,098-765-4321
+Mary Clark,35,Other,Heart Disease,None,2019-01-12,140/90,160,contact@domain.com,Not provided
+Mary Clark,25,Female,Hypertension,Metformin,2020-02-20,130/85,220,patient@example.com,123-456-7890
+Mary Clark,25,Male,Asthma,Lisinopril,2020-02-20,110/70,180,patient@example.com,098-765-4321
+Mary Clark,Not recorded,Other,Heart Disease,None,2019-03-25,130/85,220,Not provided,123-456-7890
+Mary Clark,40,Male,Asthma,Atorvastatin,2019-03-25,140/90,160,Not provided,098-765-4321
+Mary Clark,40,Female,Diabetes,Albuterol,2018-04-05,120/80,220,patient@example.com,098-765-4321
+Mary Clark,25,Male,Hypertension,Lisinopril,2020-02-20,140/90,Not recorded,contact@domain.com,555-555-5555
+Mary Clark,25,Male,Hypertension,None,2018-04-05,120/80,160,name@hospital.org,555-555-5555
+Mary Clark,Not recorded,Other,Diabetes,Lisinopril,2020-01-15,110/70,200,Not provided,098-765-4321
+Mary Clark,Not recorded,Male,Asthma,None,2019-01-12,110/70,180,patient@example.com,555-555-5555
+Mary Clark,25,Female,Not recorded,Lisinopril,2020-02-20,130/85,Not recorded,name@hospital.org,123-456-7890
+Mary Clark,Not recorded,Male,Heart Disease,Albuterol,2019-01-12,130/85,200,patient@example.com,123-456-7890
+Mary Clark,40,Male,Diabetes,None,2019-03-25,140/90,Not recorded,Not provided,Not provided
+Mary Clark,60,Female,Not recorded,Atorvastatin,2019-03-25,Not recorded,200,Not provided,Not provided
+Mary Clark,35,Male,Not recorded,Lisinopril,2020-01-15,110/70,180,contact@domain.com,Not provided
+Mary Clark,60,Female,Heart Disease,Atorvastatin,2019-03-25,130/85,Not recorded,Not provided,123-456-7890
+Mary Clark,Not recorded,Male,Heart Disease,Metformin,2019-01-12,140/90,180,contact@domain.com,098-765-4321
+Mary Clark,60,Other,Hypertension,Albuterol,2020-02-20,120/80,180,Not provided,555-555-5555
+Mary Clark,70,Male,Hypertension,Lisinopril,2020-01-15,120/80,160,name@hospital.org,123-456-7890
+Mary Clark,Not recorded,Female,Asthma,Metformin,2020-01-15,Not recorded,220,contact@domain.com,Not provided
+Mary Clark,Not recorded,Male,Asthma,Metformin,2020-02-20,140/90,220,name@hospital.org,Not provided
+Mary Clark,35,Other,Heart Disease,Metformin,2018-04-05,110/70,Not recorded,patient@example.com,098-765-4321
+Mary Clark,60,Other,Hypertension,Lisinopril,2020-02-20,Not recorded,200,Not provided,555-555-5555
+Mary Clark,70,Female,Asthma,Atorvastatin,2019-03-25,110/70,160,patient@example.com,123-456-7890
+Mary Clark,70,Other,Asthma,Albuterol,2019-03-25,110/70,Not recorded,name@hospital.org,Not provided
+Mary Clark,40,Other,Not recorded,Lisinopril,2020-01-15,Not recorded,160,Not provided,123-456-7890
+Michael Wilson,Not recorded,Male,Diabetes,Albuterol,2020-01-15,110/70,Not recorded,name@hospital.org,555-555-5555
+Michael Wilson,40,Female,Not recorded,Albuterol,2020-02-20,140/90,220,patient@example.com,555-555-5555
+Michael Wilson,35,Female,Heart Disease,Atorvastatin,2019-03-25,110/70,180,Not provided,123-456-7890
+Michael Wilson,35,Male,Hypertension,Lisinopril,2018-04-05,120/80,180,Not provided,Not provided
+Michael Wilson,35,Female,Hypertension,Atorvastatin,2020-02-20,110/70,180,name@hospital.org,Not provided
+Michael Wilson,60,Other,Heart Disease,Atorvastatin,2019-01-12,140/90,Not recorded,Not provided,123-456-7890
+Michael Wilson,25,Male,Not recorded,Metformin,2020-02-20,110/70,220,name@hospital.org,Not provided
+Michael Wilson,Not recorded,Female,Asthma,None,2020-02-20,120/80,160,patient@example.com,123-456-7890
+Michael Wilson,60,Male,Diabetes,Metformin,2019-01-12,140/90,220,patient@example.com,098-765-4321
+Michael Wilson,70,Female,Diabetes,None,2019-01-12,120/80,Not recorded,Not provided,555-555-5555
+Michael Wilson,70,Other,Diabetes,None,2020-01-15,110/70,Not recorded,name@hospital.org,555-555-5555
+Michael Wilson,Not recorded,Female,Not recorded,Metformin,2019-03-25,140/90,Not recorded,name@hospital.org,098-765-4321
+Michael Wilson,35,Female,Diabetes,Albuterol,2020-01-15,120/80,200,Not provided,098-765-4321
+Michael Wilson,25,Male,Heart Disease,Metformin,2019-01-12,Not recorded,160,patient@example.com,098-765-4321
+Michael Wilson,Not recorded,Other,Heart Disease,None,2020-02-20,Not recorded,200,Not provided,555-555-5555
+Michael Wilson,70,Female,Asthma,Lisinopril,2018-04-05,130/85,Not recorded,Not provided,098-765-4321
+Michael Wilson,70,Other,Hypertension,Lisinopril,2020-01-15,120/80,Not recorded,name@hospital.org,Not provided
+Michael Wilson,35,Other,Hypertension,Albuterol,2020-02-20,140/90,Not recorded,Not provided,098-765-4321
+Michael Wilson,25,Male,Diabetes,Albuterol,2018-04-05,110/70,160,Not provided,123-456-7890
+Michael Wilson,60,Male,Not recorded,Albuterol,2018-04-05,120/80,160,Not provided,Not provided
+Michael Wilson,25,Male,Diabetes,Metformin,2018-04-05,120/80,200,Not provided,Not provided
+Michael Wilson,25,Female,Hypertension,Lisinopril,2020-02-20,Not recorded,160,patient@example.com,098-765-4321
+Michael Wilson,25,Other,Asthma,Lisinopril,2018-04-05,Not recorded,200,contact@domain.com,555-555-5555
+Michael Wilson,25,Female,Hypertension,Atorvastatin,2018-04-05,120/80,180,patient@example.com,123-456-7890
+Michael Wilson,35,Female,Asthma,Metformin,2018-04-05,Not recorded,180,Not provided,Not provided
+Michael Wilson,Not recorded,Male,Not recorded,Metformin,2020-01-15,110/70,180,Not provided,555-555-5555
+Michael Wilson,70,Male,Not recorded,Atorvastatin,2018-04-05,140/90,200,Not provided,Not provided
+Michael Wilson,35,Other,Asthma,Albuterol,2018-04-05,140/90,180,contact@domain.com,555-555-5555
+Michael Wilson,35,Female,Heart Disease,Metformin,2018-04-05,140/90,Not recorded,name@hospital.org,123-456-7890
+Michael Wilson,25,Male,Hypertension,Lisinopril,2020-02-20,Not recorded,220,contact@domain.com,555-555-5555
+Michael Wilson,Not recorded,Female,Heart Disease,Albuterol,2020-01-15,140/90,220,patient@example.com,Not provided
+Michael Wilson,60,Other,Asthma,None,2020-01-15,120/80,220,Not provided,555-555-5555
+Michael Wilson,35,Other,Asthma,Metformin,2019-03-25,Not recorded,160,Not provided,Not provided
+Michael Wilson,Not recorded,Other,Diabetes,Lisinopril,2020-01-15,110/70,180,patient@example.com,Not provided
+Michael Wilson,70,Male,Heart Disease,Atorvastatin,2019-03-25,120/80,Not recorded,contact@domain.com,098-765-4321
+Michael Wilson,60,Female,Asthma,Atorvastatin,2020-02-20,140/90,220,name@hospital.org,098-765-4321
+Michael Wilson,70,Male,Diabetes,None,2020-01-15,140/90,200,Not provided,555-555-5555
+Michael Wilson,Not recorded,Other,Hypertension,Atorvastatin,2020-01-15,110/70,160,contact@domain.com,555-555-5555
+Michael Wilson,35,Other,Hypertension,Lisinopril,2019-01-12,120/80,180,name@hospital.org,098-765-4321
+Michael Wilson,60,Male,Heart Disease,Atorvastatin,2018-04-05,110/70,180,Not provided,123-456-7890
+Michael Wilson,40,Female,Heart Disease,Metformin,2019-01-12,130/85,160,contact@domain.com,123-456-7890
+Michael Wilson,25,Female,Diabetes,None,2020-02-20,140/90,220,patient@example.com,123-456-7890
+Michael Wilson,60,Male,Hypertension,Metformin,2018-04-05,130/85,200,name@hospital.org,Not provided
+Michael Wilson,Not recorded,Female,Diabetes,Albuterol,2019-03-25,130/85,220,Not provided,555-555-5555
+Michael Wilson,Not recorded,Male,Hypertension,Atorvastatin,2019-03-25,140/90,Not recorded,patient@example.com,Not provided
+Michael Wilson,60,Other,Diabetes,Lisinopril,2020-01-15,140/90,220,patient@example.com,Not provided
+Michael Wilson,25,Male,Diabetes,Lisinopril,2019-03-25,110/70,Not recorded,Not provided,555-555-5555
+Michael Wilson,60,Other,Diabetes,Metformin,2019-03-25,Not recorded,180,patient@example.com,123-456-7890
+Michael Wilson,40,Other,Asthma,None,2020-01-15,140/90,200,Not provided,123-456-7890
+Michael Wilson,60,Female,Hypertension,Lisinopril,2019-03-25,130/85,220,patient@example.com,Not provided
+Michael Wilson,35,Male,Diabetes,Lisinopril,2020-01-15,130/85,200,Not provided,098-765-4321
+Michael Wilson,70,Female,Hypertension,Metformin,2020-02-20,140/90,200,Not provided,098-765-4321
+Michael Wilson,25,Other,Not recorded,None,2020-02-20,Not recorded,220,Not provided,098-765-4321
+Michael Wilson,Not recorded,Male,Heart Disease,Albuterol,2019-03-25,140/90,220,patient@example.com,555-555-5555
+Michael Wilson,60,Female,Asthma,Lisinopril,2018-04-05,110/70,220,Not provided,Not provided
+Michael Wilson,60,Female,Hypertension,None,2020-01-15,120/80,160,patient@example.com,Not provided
+Michael Wilson,70,Male,Not recorded,Albuterol,2020-02-20,140/90,180,Not provided,098-765-4321
+Michael Wilson,70,Male,Asthma,Lisinopril,2018-04-05,110/70,180,patient@example.com,123-456-7890
+Michael Wilson,Not recorded,Other,Hypertension,Metformin,2019-03-25,Not recorded,220,patient@example.com,555-555-5555
+Michael Wilson,40,Male,Heart Disease,Atorvastatin,2020-01-15,Not recorded,Not recorded,contact@domain.com,Not provided
+Michael Wilson,60,Female,Diabetes,Atorvastatin,2020-02-20,110/70,160,patient@example.com,Not provided
+Michael Wilson,35,Male,Asthma,Lisinopril,2020-01-15,110/70,220,Not provided,555-555-5555
+Michael Wilson,Not recorded,Male,Asthma,Lisinopril,2019-03-25,130/85,160,patient@example.com,Not provided
+Michael Wilson,60,Other,Not recorded,None,2018-04-05,Not recorded,160,name@hospital.org,Not provided
+Michael Wilson,35,Female,Asthma,None,2020-02-20,140/90,220,contact@domain.com,Not provided
+Michael Wilson,40,Male,Hypertension,Lisinopril,2020-01-15,110/70,200,name@hospital.org,Not provided
+Michael Wilson,70,Female,Asthma,None,2020-01-15,120/80,220,contact@domain.com,098-765-4321
+Michael Wilson,40,Female,Diabetes,Atorvastatin,2020-01-15,120/80,200,patient@example.com,555-555-5555
+Michael Wilson,60,Female,Asthma,Metformin,2020-02-20,Not recorded,180,name@hospital.org,123-456-7890
+Michael Wilson,40,Male,Not recorded,Albuterol,2019-03-25,130/85,Not recorded,Not provided,Not provided
+Michael Wilson,Not recorded,Male,Asthma,None,2019-03-25,110/70,200,name@hospital.org,555-555-5555
+Michael Wilson,70,Female,Asthma,Atorvastatin,2019-03-25,Not recorded,220,contact@domain.com,123-456-7890
+Michael Wilson,25,Female,Heart Disease,Metformin,2019-03-25,140/90,200,contact@domain.com,Not provided
+Michael Wilson,70,Other,Asthma,Lisinopril,2020-02-20,110/70,Not recorded,name@hospital.org,555-555-5555
+Michael Wilson,35,Other,Asthma,Atorvastatin,2018-04-05,140/90,200,Not provided,Not provided
+Michael Wilson,25,Female,Asthma,Albuterol,2020-02-20,140/90,200,Not provided,Not provided
+Michael Wilson,70,Other,Asthma,None,2018-04-05,110/70,180,Not provided,Not provided
+Michael Wilson,25,Other,Not recorded,Albuterol,2020-02-20,140/90,Not recorded,patient@example.com,098-765-4321
+Michael Wilson,70,Other,Heart Disease,Metformin,2018-04-05,120/80,160,contact@domain.com,Not provided
+Michael Wilson,40,Female,Not recorded,None,2020-01-15,110/70,200,contact@domain.com,098-765-4321
+Michael Wilson,70,Other,Asthma,Albuterol,2018-04-05,120/80,Not recorded,patient@example.com,098-765-4321
+Michael Wilson,40,Male,Hypertension,Metformin,2018-04-05,Not recorded,180,patient@example.com,Not provided
+Michael Wilson,Not recorded,Male,Heart Disease,Lisinopril,2018-04-05,120/80,220,contact@domain.com,Not provided
+Michael Wilson,60,Female,Not recorded,None,2020-01-15,Not recorded,200,contact@domain.com,555-555-5555
+Michael Wilson,25,Male,Asthma,None,2019-03-25,120/80,220,patient@example.com,555-555-5555
+Michael Wilson,25,Female,Heart Disease,Atorvastatin,2019-03-25,130/85,160,contact@domain.com,Not provided
+Michael Wilson,Not recorded,Female,Diabetes,Metformin,2020-02-20,140/90,Not recorded,Not provided,123-456-7890
+Michael Wilson,35,Female,Hypertension,Lisinopril,2020-02-20,110/70,Not recorded,contact@domain.com,098-765-4321
+Michael Wilson,25,Female,Heart Disease,Albuterol,2019-01-12,120/80,200,Not provided,Not provided
+Michael Wilson,Not recorded,Other,Heart Disease,Albuterol,2020-01-15,110/70,160,contact@domain.com,555-555-5555
+Michael Wilson,35,Male,Hypertension,None,2020-01-15,130/85,200,patient@example.com,098-765-4321
+Michael Wilson,Not recorded,Other,Diabetes,Albuterol,2019-03-25,Not recorded,200,name@hospital.org,123-456-7890
+Michael Wilson,70,Female,Diabetes,Atorvastatin,2019-01-12,120/80,200,name@hospital.org,Not provided
+Michael Wilson,60,Male,Hypertension,Atorvastatin,2019-01-12,120/80,200,patient@example.com,098-765-4321
+Michael Wilson,40,Male,Asthma,None,2020-01-15,130/85,160,Not provided,555-555-5555
+Robert Brown,Not recorded,Male,Hypertension,Lisinopril,2020-02-20,120/80,Not recorded,name@hospital.org,Not provided
+Robert Brown,25,Female,Asthma,Albuterol,2019-03-25,130/85,Not recorded,name@hospital.org,Not provided
+Robert Brown,Not recorded,Other,Asthma,Atorvastatin,2018-04-05,110/70,220,contact@domain.com,098-765-4321
+Robert Brown,70,Male,Asthma,Metformin,2020-01-15,140/90,220,contact@domain.com,098-765-4321
+Robert Brown,60,Female,Diabetes,Lisinopril,2019-03-25,110/70,160,Not provided,098-765-4321
+Robert Brown,40,Male,Diabetes,Metformin,2020-01-15,110/70,180,Not provided,555-555-5555
+Robert Brown,60,Other,Asthma,Atorvastatin,2018-04-05,Not recorded,220,Not provided,123-456-7890
+Robert Brown,35,Other,Heart Disease,Lisinopril,2020-02-20,120/80,200,name@hospital.org,098-765-4321
+Robert Brown,35,Female,Heart Disease,Metformin,2019-01-12,130/85,220,name@hospital.org,123-456-7890
+Robert Brown,Not recorded,Other,Heart Disease,Atorvastatin,2020-01-15,110/70,220,contact@domain.com,Not provided
+Robert Brown,70,Female,Asthma,Atorvastatin,2020-02-20,140/90,Not recorded,Not provided,Not provided
+Robert Brown,35,Female,Asthma,Lisinopril,2020-01-15,120/80,220,Not provided,123-456-7890
+Robert Brown,25,Male,Not recorded,Albuterol,2019-01-12,110/70,200,contact@domain.com,123-456-7890
+Robert Brown,25,Female,Heart Disease,Atorvastatin,2019-01-12,Not recorded,Not recorded,Not provided,555-555-5555
+Robert Brown,25,Female,Not recorded,None,2020-01-15,110/70,180,Not provided,555-555-5555
+Robert Brown,60,Other,Not recorded,None,2018-04-05,Not recorded,200,name@hospital.org,555-555-5555
+Robert Brown,40,Female,Diabetes,Atorvastatin,2018-04-05,120/80,180,name@hospital.org,098-765-4321
+Robert Brown,40,Other,Diabetes,Atorvastatin,2018-04-05,140/90,Not recorded,patient@example.com,Not provided
+Robert Brown,40,Female,Diabetes,Metformin,2020-02-20,120/80,Not recorded,patient@example.com,555-555-5555
+Robert Brown,35,Female,Heart Disease,Atorvastatin,2020-01-15,140/90,220,patient@example.com,098-765-4321
+Robert Brown,70,Female,Asthma,Albuterol,2019-01-12,130/85,Not recorded,patient@example.com,123-456-7890
+Robert Brown,70,Male,Heart Disease,Albuterol,2020-01-15,120/80,160,patient@example.com,Not provided
+Robert Brown,25,Male,Not recorded,Metformin,2019-03-25,110/70,160,patient@example.com,Not provided
+Robert Brown,40,Female,Not recorded,Lisinopril,2020-01-15,140/90,Not recorded,Not provided,Not provided
+Robert Brown,60,Female,Not recorded,Albuterol,2020-01-15,Not recorded,160,Not provided,Not provided
+Robert Brown,40,Female,Hypertension,Albuterol,2020-02-20,140/90,200,patient@example.com,123-456-7890
+Robert Brown,60,Female,Hypertension,None,2020-01-15,120/80,160,name@hospital.org,098-765-4321
+Robert Brown,35,Other,Heart Disease,Albuterol,2019-03-25,140/90,180,patient@example.com,555-555-5555
+Robert Brown,35,Female,Diabetes,Albuterol,2019-03-25,130/85,160,Not provided,Not provided
+Robert Brown,25,Other,Heart Disease,None,2019-03-25,140/90,200,Not provided,555-555-5555
+Robert Brown,25,Male,Diabetes,Atorvastatin,2020-01-15,Not recorded,180,Not provided,123-456-7890
+Robert Brown,25,Female,Not recorded,Albuterol,2020-02-20,120/80,200,contact@domain.com,Not provided
+Robert Brown,35,Female,Hypertension,None,2019-03-25,Not recorded,Not recorded,Not provided,098-765-4321
+Robert Brown,40,Female,Heart Disease,Atorvastatin,2019-01-12,Not recorded,180,contact@domain.com,555-555-5555
+Robert Brown,70,Male,Diabetes,Metformin,2019-01-12,140/90,200,name@hospital.org,098-765-4321
+Robert Brown,35,Female,Hypertension,Metformin,2018-04-05,Not recorded,Not recorded,patient@example.com,555-555-5555
+Robert Brown,25,Other,Hypertension,Lisinopril,2019-01-12,140/90,Not recorded,Not provided,Not provided
+Robert Brown,40,Female,Asthma,Atorvastatin,2019-01-12,130/85,220,contact@domain.com,123-456-7890
+Robert Brown,40,Female,Not recorded,None,2018-04-05,120/80,180,contact@domain.com,098-765-4321
+Robert Brown,40,Male,Hypertension,Lisinopril,2019-03-25,120/80,220,Not provided,123-456-7890
+Robert Brown,40,Other,Hypertension,None,2020-02-20,110/70,180,Not provided,Not provided
+Robert Brown,40,Other,Hypertension,Atorvastatin,2020-02-20,Not recorded,160,Not provided,098-765-4321
+Robert Brown,60,Male,Heart Disease,Atorvastatin,2018-04-05,140/90,160,contact@domain.com,123-456-7890
+Robert Brown,70,Female,Heart Disease,Atorvastatin,2019-03-25,130/85,160,Not provided,Not provided
+Robert Brown,35,Male,Heart Disease,Lisinopril,2019-01-12,120/80,Not recorded,name@hospital.org,Not provided
+Robert Brown,60,Female,Heart Disease,None,2020-01-15,Not recorded,200,contact@domain.com,098-765-4321
+Robert Brown,35,Other,Hypertension,Metformin,2020-01-15,140/90,220,Not provided,Not provided
+Robert Brown,70,Male,Not recorded,Lisinopril,2020-02-20,140/90,160,Not provided,Not provided
+Robert Brown,Not recorded,Other,Asthma,Albuterol,2018-04-05,Not recorded,Not recorded,name@hospital.org,Not provided
+Robert Brown,25,Male,Asthma,Atorvastatin,2020-01-15,110/70,200,Not provided,555-555-5555
+Robert Brown,70,Male,Heart Disease,Metformin,2019-01-12,140/90,180,Not provided,098-765-4321
+Robert Brown,40,Other,Not recorded,Lisinopril,2018-04-05,140/90,Not recorded,contact@domain.com,123-456-7890
+Robert Brown,35,Other,Hypertension,Lisinopril,2018-04-05,120/80,220,name@hospital.org,555-555-5555
+Robert Brown,35,Male,Diabetes,Atorvastatin,2019-03-25,140/90,200,patient@example.com,555-555-5555
+Robert Brown,70,Other,Heart Disease,Albuterol,2020-01-15,120/80,200,patient@example.com,Not provided
+Robert Brown,25,Male,Diabetes,None,2020-01-15,140/90,220,name@hospital.org,555-555-5555
+Robert Brown,60,Male,Asthma,None,2018-04-05,130/85,220,patient@example.com,123-456-7890
+Robert Brown,40,Female,Not recorded,Atorvastatin,2018-04-05,130/85,220,patient@example.com,555-555-5555
+Robert Brown,60,Female,Not recorded,Lisinopril,2019-03-25,110/70,220,contact@domain.com,Not provided
+Robert Brown,40,Female,Heart Disease,Lisinopril,2019-03-25,Not recorded,180,patient@example.com,098-765-4321
+Robert Brown,Not recorded,Female,Asthma,Atorvastatin,2018-04-05,Not recorded,220,patient@example.com,123-456-7890
+Robert Brown,Not recorded,Other,Hypertension,Albuterol,2019-03-25,140/90,160,name@hospital.org,555-555-5555
+Robert Brown,Not recorded,Male,Heart Disease,Lisinopril,2019-03-25,110/70,200,patient@example.com,555-555-5555
+Robert Brown,70,Female,Diabetes,Metformin,2018-04-05,120/80,160,name@hospital.org,Not provided
+Robert Brown,40,Other,Asthma,Lisinopril,2020-01-15,120/80,Not recorded,name@hospital.org,Not provided
+Robert Brown,60,Male,Diabetes,Atorvastatin,2019-03-25,140/90,Not recorded,patient@example.com,Not provided
+Robert Brown,60,Male,Heart Disease,None,2019-01-12,110/70,220,contact@domain.com,Not provided
+Robert Brown,25,Male,Heart Disease,Atorvastatin,2020-02-20,140/90,200,Not provided,098-765-4321
+Robert Brown,25,Female,Hypertension,Atorvastatin,2019-01-12,120/80,180,Not provided,123-456-7890
+Robert Brown,Not recorded,Male,Diabetes,None,2020-01-15,140/90,Not recorded,Not provided,Not provided
+Robert Brown,60,Other,Asthma,Lisinopril,2020-01-15,110/70,Not recorded,patient@example.com,555-555-5555
+Robert Brown,Not recorded,Male,Not recorded,Lisinopril,2020-01-15,140/90,200,Not provided,123-456-7890
+Robert Brown,70,Male,Not recorded,None,2018-04-05,140/90,Not recorded,contact@domain.com,098-765-4321
+Robert Brown,70,Other,Diabetes,Atorvastatin,2018-04-05,Not recorded,200,patient@example.com,123-456-7890
+Robert Brown,Not recorded,Male,Asthma,Lisinopril,2020-01-15,Not recorded,160,patient@example.com,Not provided
+Robert Brown,40,Male,Asthma,Albuterol,2019-03-25,140/90,180,Not provided,Not provided
+Robert Brown,25,Female,Heart Disease,Metformin,2018-04-05,130/85,200,contact@domain.com,098-765-4321
+Robert Brown,60,Other,Not recorded,Metformin,2019-01-12,140/90,180,Not provided,123-456-7890
+Robert Brown,70,Male,Diabetes,Albuterol,2020-02-20,110/70,Not recorded,patient@example.com,Not provided
+Robert Brown,70,Male,Diabetes,Lisinopril,2019-03-25,110/70,Not recorded,patient@example.com,098-765-4321
+Robert Brown,40,Female,Heart Disease,Albuterol,2019-03-25,140/90,200,contact@domain.com,123-456-7890
+Robert Brown,70,Other,Not recorded,None,2019-03-25,110/70,160,patient@example.com,098-765-4321
+Robert Brown,35,Female,Asthma,Albuterol,2019-01-12,140/90,180,Not provided,123-456-7890
+Robert Brown,35,Male,Hypertension,None,2020-01-15,120/80,160,contact@domain.com,555-555-5555
+Robert Brown,25,Female,Hypertension,Albuterol,2018-04-05,130/85,160,Not provided,123-456-7890
+Robert Brown,35,Male,Heart Disease,Atorvastatin,2019-01-12,140/90,220,Not provided,123-456-7890
+Robert Brown,40,Other,Asthma,None,2020-02-20,130/85,160,Not provided,098-765-4321
+Robert Brown,70,Male,Not recorded,Albuterol,2019-01-12,110/70,Not recorded,contact@domain.com,123-456-7890
+Robert Brown,25,Male,Hypertension,Lisinopril,2020-01-15,110/70,200,name@hospital.org,Not provided
+Robert Brown,70,Other,Not recorded,Atorvastatin,2018-04-05,130/85,220,contact@domain.com,Not provided
+Robert Brown,40,Other,Diabetes,None,2019-03-25,130/85,180,contact@domain.com,123-456-7890
+Robert Brown,25,Female,Hypertension,Metformin,2019-03-25,140/90,180,Not provided,Not provided
+Robert Brown,25,Female,Diabetes,Metformin,2020-02-20,Not recorded,200,contact@domain.com,098-765-4321
+Robert Brown,60,Male,Diabetes,Metformin,2020-02-20,140/90,Not recorded,Not provided,123-456-7890
+Robert Brown,35,Male,Not recorded,Lisinopril,2019-01-12,Not recorded,160,contact@domain.com,123-456-7890
+Robert Brown,Not recorded,Other,Heart Disease,Metformin,2018-04-05,140/90,Not recorded,name@hospital.org,098-765-4321
+Robert Brown,40,Male,Heart Disease,Albuterol,2019-03-25,110/70,180,name@hospital.org,Not provided
+Sarah Johnson,70,Female,Hypertension,Albuterol,2019-01-12,130/85,220,Not provided,Not provided
+Sarah Johnson,25,Other,Diabetes,None,2020-01-15,120/80,Not recorded,name@hospital.org,098-765-4321
+Sarah Johnson,60,Male,Diabetes,Metformin,2018-04-05,120/80,160,Not provided,555-555-5555
+Sarah Johnson,Not recorded,Other,Diabetes,Atorvastatin,2019-03-25,140/90,160,Not provided,555-555-5555
+Sarah Johnson,35,Male,Asthma,Metformin,2020-02-20,130/85,200,contact@domain.com,Not provided
+Sarah Johnson,25,Male,Heart Disease,Metformin,2019-03-25,140/90,Not recorded,Not provided,123-456-7890
+Sarah Johnson,40,Male,Diabetes,Albuterol,2020-02-20,140/90,Not recorded,Not provided,Not provided
+Sarah Johnson,60,Other,Diabetes,Atorvastatin,2020-01-15,120/80,180,contact@domain.com,Not provided
+Sarah Johnson,40,Male,Heart Disease,Metformin,2018-04-05,Not recorded,160,patient@example.com,123-456-7890
+Sarah Johnson,60,Female,Diabetes,Albuterol,2019-03-25,110/70,220,contact@domain.com,Not provided
+Sarah Johnson,40,Female,Asthma,Metformin,2019-01-12,Not recorded,220,contact@domain.com,Not provided
+Sarah Johnson,Not recorded,Female,Asthma,Atorvastatin,2019-03-25,120/80,180,patient@example.com,098-765-4321
+Sarah Johnson,25,Male,Not recorded,Lisinopril,2020-01-15,110/70,160,name@hospital.org,123-456-7890
+Sarah Johnson,40,Other,Hypertension,Metformin,2019-01-12,110/70,160,contact@domain.com,123-456-7890
+Sarah Johnson,70,Male,Diabetes,Atorvastatin,2019-01-12,110/70,200,patient@example.com,123-456-7890
+Sarah Johnson,35,Male,Heart Disease,Lisinopril,2019-01-12,110/70,160,Not provided,Not provided
+Sarah Johnson,40,Female,Asthma,Atorvastatin,2018-04-05,140/90,160,name@hospital.org,098-765-4321
+Sarah Johnson,40,Male,Diabetes,Lisinopril,2019-01-12,120/80,Not recorded,Not provided,123-456-7890
+Sarah Johnson,60,Female,Not recorded,Atorvastatin,2020-02-20,140/90,220,patient@example.com,098-765-4321
+Sarah Johnson,35,Male,Not recorded,Atorvastatin,2019-03-25,120/80,160,patient@example.com,098-765-4321
+Sarah Johnson,70,Female,Heart Disease,Atorvastatin,2020-02-20,Not recorded,160,Not provided,Not provided
+Sarah Johnson,60,Male,Hypertension,Atorvastatin,2019-01-12,110/70,Not recorded,name@hospital.org,123-456-7890
+Sarah Johnson,35,Male,Hypertension,None,2019-03-25,140/90,180,patient@example.com,Not provided
+Sarah Johnson,40,Female,Heart Disease,Lisinopril,2020-02-20,120/80,220,contact@domain.com,555-555-5555
+Sarah Johnson,40,Female,Diabetes,Lisinopril,2018-04-05,130/85,160,name@hospital.org,Not provided
+Sarah Johnson,35,Male,Heart Disease,Atorvastatin,2018-04-05,110/70,Not recorded,patient@example.com,Not provided
+Sarah Johnson,25,Other,Diabetes,Lisinopril,2018-04-05,140/90,160,Not provided,555-555-5555
+Sarah Johnson,35,Female,Heart Disease,Lisinopril,2018-04-05,110/70,Not recorded,Not provided,Not provided
+Sarah Johnson,35,Female,Asthma,Lisinopril,2018-04-05,Not recorded,Not recorded,patient@example.com,Not provided
+Sarah Johnson,35,Male,Diabetes,Atorvastatin,2020-01-15,110/70,200,Not provided,555-555-5555
+Sarah Johnson,25,Female,Asthma,Atorvastatin,2020-02-20,120/80,160,Not provided,123-456-7890
+Sarah Johnson,Not recorded,Female,Diabetes,Metformin,2018-04-05,110/70,220,contact@domain.com,555-555-5555
+Sarah Johnson,35,Other,Heart Disease,Atorvastatin,2018-04-05,110/70,160,contact@domain.com,123-456-7890
+Sarah Johnson,60,Male,Heart Disease,Lisinopril,2019-01-12,120/80,200,Not provided,Not provided
+Sarah Johnson,25,Male,Hypertension,None,2019-03-25,110/70,200,patient@example.com,Not provided
+Sarah Johnson,60,Female,Asthma,None,2020-01-15,140/90,200,contact@domain.com,098-765-4321
+Sarah Johnson,25,Male,Not recorded,Metformin,2020-02-20,140/90,220,name@hospital.org,555-555-5555
+Sarah Johnson,35,Other,Hypertension,Lisinopril,2019-03-25,Not recorded,160,patient@example.com,123-456-7890
+Sarah Johnson,Not recorded,Other,Not recorded,Atorvastatin,2018-04-05,120/80,220,patient@example.com,Not provided
+Sarah Johnson,35,Male,Hypertension,Atorvastatin,2020-01-15,110/70,220,contact@domain.com,555-555-5555
+Sarah Johnson,25,Male,Not recorded,Atorvastatin,2020-02-20,110/70,Not recorded,patient@example.com,Not provided
+Sarah Johnson,Not recorded,Female,Hypertension,Atorvastatin,2019-01-12,130/85,220,Not provided,Not provided
+Sarah Johnson,40,Female,Hypertension,Lisinopril,2020-01-15,130/85,200,patient@example.com,555-555-5555
+Sarah Johnson,70,Other,Not recorded,None,2018-04-05,110/70,160,name@hospital.org,Not provided
+Sarah Johnson,Not recorded,Female,Diabetes,Atorvastatin,2019-01-12,140/90,Not recorded,name@hospital.org,Not provided
+Sarah Johnson,40,Male,Asthma,Atorvastatin,2020-02-20,120/80,200,Not provided,098-765-4321
+Sarah Johnson,70,Other,Hypertension,None,2019-01-12,110/70,Not recorded,patient@example.com,123-456-7890
+Sarah Johnson,25,Female,Hypertension,Metformin,2019-03-25,140/90,Not recorded,Not provided,123-456-7890
+Sarah Johnson,40,Female,Hypertension,Albuterol,2019-03-25,120/80,200,name@hospital.org,Not provided
+Sarah Johnson,40,Female,Diabetes,None,2019-03-25,130/85,220,patient@example.com,555-555-5555
+Sarah Johnson,25,Other,Asthma,Albuterol,2019-01-12,120/80,Not recorded,contact@domain.com,098-765-4321
+Sarah Johnson,70,Male,Heart Disease,Atorvastatin,2018-04-05,130/85,180,Not provided,098-765-4321
+Sarah Johnson,70,Male,Asthma,Atorvastatin,2018-04-05,140/90,Not recorded,contact@domain.com,555-555-5555
+Sarah Johnson,35,Other,Hypertension,Metformin,2019-03-25,140/90,Not recorded,Not provided,123-456-7890
+Sarah Johnson,60,Female,Hypertension,Atorvastatin,2020-01-15,110/70,220,contact@domain.com,Not provided
+Sarah Johnson,Not recorded,Female,Heart Disease,None,2020-02-20,120/80,160,patient@example.com,Not provided
+Sarah Johnson,35,Female,Not recorded,Atorvastatin,2019-01-12,120/80,160,name@hospital.org,123-456-7890
+Sarah Johnson,Not recorded,Male,Diabetes,Metformin,2018-04-05,130/85,Not recorded,name@hospital.org,Not provided
+Sarah Johnson,70,Other,Not recorded,Metformin,2019-01-12,140/90,160,contact@domain.com,123-456-7890
+Sarah Johnson,35,Female,Asthma,Metformin,2020-01-15,120/80,200,patient@example.com,555-555-5555
+Sarah Johnson,70,Other,Heart Disease,Atorvastatin,2019-01-12,Not recorded,Not recorded,name@hospital.org,Not provided
+Sarah Johnson,40,Female,Diabetes,Albuterol,2020-02-20,130/85,220,Not provided,Not provided
+Sarah Johnson,40,Other,Diabetes,Metformin,2019-01-12,110/70,180,name@hospital.org,Not provided
+Sarah Johnson,35,Female,Not recorded,Lisinopril,2020-02-20,Not recorded,200,contact@domain.com,098-765-4321
+Sarah Johnson,70,Female,Asthma,Albuterol,2019-03-25,110/70,Not recorded,contact@domain.com,Not provided
+Sarah Johnson,Not recorded,Female,Heart Disease,Atorvastatin,2019-01-12,130/85,200,patient@example.com,123-456-7890
+Sarah Johnson,40,Female,Diabetes,Metformin,2018-04-05,120/80,220,name@hospital.org,123-456-7890
+Sarah Johnson,35,Male,Hypertension,Albuterol,2020-01-15,Not recorded,180,Not provided,Not provided
+Sarah Johnson,40,Other,Heart Disease,None,2020-02-20,110/70,Not recorded,patient@example.com,Not provided
+Sarah Johnson,Not recorded,Other,Hypertension,Metformin,2018-04-05,120/80,180,Not provided,Not provided
+Sarah Johnson,60,Other,Heart Disease,Metformin,2020-01-15,110/70,180,contact@domain.com,Not provided
+Sarah Johnson,60,Female,Diabetes,None,2018-04-05,130/85,Not recorded,Not provided,123-456-7890
+Sarah Johnson,40,Female,Hypertension,None,2018-04-05,110/70,Not recorded,name@hospital.org,555-555-5555
+Sarah Johnson,Not recorded,Male,Asthma,Lisinopril,2018-04-05,140/90,200,Not provided,123-456-7890
+Sarah Johnson,35,Other,Not recorded,Atorvastatin,2020-01-15,140/90,200,patient@example.com,123-456-7890
+Sarah Johnson,40,Male,Hypertension,None,2018-04-05,130/85,200,name@hospital.org,Not provided
+Sarah Johnson,25,Female,Not recorded,Metformin,2020-02-20,Not recorded,180,patient@example.com,098-765-4321
+Sarah Johnson,40,Female,Not recorded,Lisinopril,2019-03-25,130/85,220,patient@example.com,098-765-4321
+Sarah Johnson,25,Female,Asthma,Metformin,2019-01-12,130/85,220,contact@domain.com,Not provided
+Sarah Johnson,60,Female,Not recorded,Metformin,2018-04-05,130/85,200,name@hospital.org,123-456-7890
+Sarah Johnson,Not recorded,Male,Asthma,Atorvastatin,2018-04-05,Not recorded,160,contact@domain.com,Not provided
+Sarah Johnson,25,Other,Hypertension,None,2019-03-25,130/85,200,patient@example.com,Not provided
+Sarah Johnson,60,Female,Not recorded,None,2020-01-15,110/70,180,patient@example.com,Not provided
+Sarah Johnson,25,Male,Diabetes,None,2018-04-05,Not recorded,Not recorded,contact@domain.com,123-456-7890
+Sarah Johnson,70,Other,Hypertension,Atorvastatin,2019-03-25,110/70,Not recorded,Not provided,Not provided
+Sarah Johnson,35,Other,Diabetes,Albuterol,2020-01-15,110/70,220,contact@domain.com,555-555-5555
+Sarah Johnson,40,Male,Heart Disease,Lisinopril,2018-04-05,110/70,200,patient@example.com,555-555-5555
